@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-11-29T01:16:32.845Z",
+  "rescuedAt": "2026-11-29T13:24:39.139Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,19 +12,19 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 344,
+      "count": 329,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 794,
+      "count": 775,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 52,
+      "count": 50,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 15,
+      "count": 17,
       "error": ""
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "Địa danh Ayun Pa",
       "success": true,
-      "count": 19,
+      "count": 18,
       "error": ""
     },
     {
@@ -66,13 +66,13 @@
     {
       "name": "Địa danh Chư Păh",
       "success": true,
-      "count": 13,
+      "count": 12,
       "error": ""
     },
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 16,
+      "count": 12,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 16,
+      "count": 13,
       "error": ""
     },
     {
@@ -114,19 +114,19 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 41,
+      "count": 40,
       "error": ""
     },
     {
       "name": "Địa danh Ia Grai",
       "success": true,
-      "count": 18,
+      "count": 17,
       "error": ""
     },
     {
       "name": "Địa danh Ia Pa",
       "success": true,
-      "count": 9,
+      "count": 6,
       "error": ""
     },
     {
@@ -144,7 +144,7 @@
     {
       "name": "Địa danh Krông Pa",
       "success": true,
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 125,
+      "count": 119,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 90,
+      "count": 88,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 92,
+      "count": 84,
       "error": ""
     },
     {
@@ -198,13 +198,13 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 55,
+      "count": 54,
       "error": ""
     },
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 53,
+      "count": 52,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 25,
+      "count": 23,
       "error": ""
     },
     {
@@ -270,26 +270,26 @@
     {
       "name": "Địa danh Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
       "name": "Địa danh Bệnh viện Sản Nhi tỉnh Gia Lai",
       "success": true,
-      "count": 4,
+      "count": 3,
       "error": ""
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1832,
-  "acceptedCount": 65,
-  "rejectedCount": 1767,
+  "candidateCount": 1778,
+  "acceptedCount": 59,
+  "rejectedCount": 1719,
   "rejectedReasons": {
-    "excluded:tu van": 543,
-    "excluded:xay dung": 525,
-    "insufficient-medical-context": 445,
-    "excluded:xay lap": 76,
-    "excluded:sua chua": 57,
+    "excluded:tu van": 523,
+    "excluded:xay dung": 517,
+    "insufficient-medical-context": 432,
+    "excluded:xay lap": 72,
+    "excluded:sua chua": 54,
     "excluded:thuc pham": 20,
     "excluded:cai tao": 15,
     "excluded:tham dinh": 11,
@@ -948,6 +948,30 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600620411",
+      "name": "SCL2027-XL/17: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZHA& TBA khu vực An Khê năm 2027",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600621073",
+      "name": "SCL2027-XL/18: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZTA khu vực An Khê năm 2027",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
       "notifyNo": "IB2600613936",
       "name": "Gói thầu số 6: Cung cấp và vận chuyển VTTB nhị thứ, thiết bị thông tin và Scada (bao gồm lắp đặt và TNHC thiết bị thông tin, Scada)",
       "investor": "TỔNG CÔNG TY TRUYỀN TẢI ĐIỆN QUỐC GIA",
@@ -1369,28 +1393,6 @@
       "notifyNo": "IB2600616977",
       "name": "Gói thầu số 02/2027/XL - Thi công xây dựng công trình",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607695",
-      "name": "Gói thầu số 01/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600617325",
-      "name": "Thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Ban Quản lý phường Quy Nhơn",
       "accepted": false,
       "score": -100,
       "reason": "excluded:xay dung",

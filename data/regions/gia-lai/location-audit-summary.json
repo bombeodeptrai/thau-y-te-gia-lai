@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-11-29T01:15:43.894Z",
+  "auditedAt": "2026-11-29T13:23:54.260Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 794,
+      "count": 775,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 52,
+      "count": 50,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 15,
+      "count": 17,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
     {
       "term": "Ayun Pa",
       "success": true,
-      "count": 19,
+      "count": 18,
       "error": ""
     },
     {
@@ -56,13 +56,13 @@
     {
       "term": "Chư Păh",
       "success": true,
-      "count": 13,
+      "count": 12,
       "error": ""
     },
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 16,
+      "count": 12,
       "error": ""
     },
     {
@@ -74,7 +74,7 @@
     {
       "term": "Chư Pưh",
       "success": true,
-      "count": 16,
+      "count": 13,
       "error": ""
     },
     {
@@ -104,19 +104,19 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 41,
+      "count": 40,
       "error": ""
     },
     {
       "term": "Ia Grai",
       "success": true,
-      "count": 18,
+      "count": 17,
       "error": ""
     },
     {
       "term": "Ia Pa",
       "success": true,
-      "count": 9,
+      "count": 6,
       "error": ""
     },
     {
@@ -134,7 +134,7 @@
     {
       "term": "Krông Pa",
       "success": true,
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 125,
+      "count": 119,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 90,
+      "count": 88,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 92,
+      "count": 84,
       "error": ""
     },
     {
@@ -188,13 +188,13 @@
     {
       "term": "Tuy Phước",
       "success": true,
-      "count": 55,
+      "count": 54,
       "error": ""
     },
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 53,
+      "count": 52,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 25,
+      "count": 23,
       "error": ""
     },
     {
@@ -260,26 +260,26 @@
     {
       "term": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
       "term": "Bệnh viện Sản Nhi tỉnh Gia Lai",
       "success": true,
-      "count": 4,
+      "count": 3,
       "error": ""
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1769,
-  "acceptedCount": 58,
-  "rejectedCount": 1711,
+  "candidateCount": 1717,
+  "acceptedCount": 52,
+  "rejectedCount": 1665,
   "rejectedReasons": {
-    "excluded:tu van": 542,
-    "excluded:xay dung": 514,
-    "insufficient-medical-context": 417,
-    "excluded:xay lap": 68,
-    "excluded:sua chua": 56,
+    "excluded:tu van": 522,
+    "excluded:xay dung": 506,
+    "insufficient-medical-context": 406,
+    "excluded:xay lap": 64,
+    "excluded:sua chua": 53,
     "excluded:thuc pham": 20,
     "excluded:cai tao": 15,
     "excluded:tham dinh": 11,
@@ -641,71 +641,6 @@
       ]
     },
     {
-      "notifyNo": "DC2600087574",
-      "name": "Mua sắm linh kiện thay thế sử dụng cho thiết bị y tế thuộc Trung tâm Kiểm soát bệnh tật tỉnh Gia Lai",
-      "investor": "Trung tâm Kiểm soát bệnh tật tỉnh Gia Lai",
-      "accepted": true,
-      "score": 235,
-      "reason": "explicit-medical-title+medical-investor+medical-drug-supply",
-      "matched": [
-        "thiet bi y te",
-        "trung tam kiem soat benh tat",
-        "thuoc",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600544991",
-      "name": "Mua sắm vật tư y tế, hoá chất thông thường",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": true,
-      "score": 200,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle",
-      "matched": [
-        "vat tu y te",
-        "benh vien",
-        "da khoa",
-        "hoa chat",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600584970",
-      "name": "Đầu tư, mua sắm Thiết bị y tế chuyên dùng phục vụ Đơn vị điều trị dịch vụ - Bệnh viện Đa khoa Gia Lai",
-      "investor": "Bệnh viện Đa khoa Gia Lai",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "thiet bi y te",
-        "benh vien",
-        "da khoa",
-        "mua",
-        "mua sam",
-        "dieu tri"
-      ]
-    },
-    {
-      "notifyNo": "IB2600595778",
-      "name": "Mua sắm bổ sung vật tư y tế và hóa chất sử dụng cho chương trình ngoại kiểm tra chất lượng xét nghiệm của Bệnh viện Sản - Nhi tỉnh Gia Lai giai đoạn 2026-2028.",
-      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
-      "accepted": true,
-      "score": 255,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle",
-      "matched": [
-        "vat tu y te",
-        "benh vien",
-        "hoa chat",
-        "xet nghiem",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
       "notifyNo": "IB2600620191",
       "name": "Gói thầu số 1: Sửa chữa Thiết bị y tế năm 2026",
       "investor": "TRUNG TÂM Y TẾ PLEIKU",
@@ -914,9 +849,97 @@
         "hoa chat",
         "sinh pham"
       ]
+    },
+    {
+      "notifyNo": "IB2600606477",
+      "name": "Mua sắm thuốc Generic bổ sung lần 1 năm 2026",
+      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
+      "accepted": true,
+      "score": 125,
+      "reason": "medical-investor+medical-drug-supply",
+      "matched": [
+        "benh vien",
+        "thuoc",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600584097",
+      "name": "Gói thầu số 1: Vật tư, công cụ, dụng cụ y tế, sinh phẩm chẩn đoán in vitro mua sắm năm 2027-2028",
+      "investor": "Trung tâm Y tế Quy Nhơn",
+      "accepted": true,
+      "score": 255,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle",
+      "matched": [
+        "sinh pham chan doan",
+        "chan doan in vitro",
+        "dung cu y te",
+        "trung tam y te",
+        "sinh pham",
+        "chan doan",
+        "in vitro",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600589465",
+      "name": "Gói thầu số 2: Hóa chất, vật tư dùng trong xét nghiệm mua sắm năm 2027-2028",
+      "investor": "Trung tâm Y tế Quy Nhơn",
+      "accepted": true,
+      "score": 155,
+      "reason": "medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle",
+      "matched": [
+        "trung tam y te",
+        "hoa chat",
+        "xet nghiem",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600619020",
+      "name": "Mua sắm thuốc Generic của Trung tâm Y tế An Nhơn năm 2026 - 2027 (12 tháng)",
+      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
+      "accepted": true,
+      "score": 125,
+      "reason": "medical-investor+medical-drug-supply",
+      "matched": [
+        "trung tam y te",
+        "thuoc",
+        "mua",
+        "mua sam"
+      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600620411",
+      "name": "SCL2027-XL/17: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZHA& TBA khu vực An Khê năm 2027",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600621073",
+      "name": "SCL2027-XL/18: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZTA khu vực An Khê năm 2027",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
     {
       "notifyNo": "DC2600166871",
       "name": "Tư vấn giám sát lắp đặt thiết bị",
@@ -1335,29 +1358,6 @@
       "reason": "insufficient-medical-context",
       "matched": [
         "mua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600144298",
-      "name": "Tư vấn khảo sát, lập Báo cáo kinh tế - kỹ thuật công trình: Trường Trung học cơ sở Phù Mỹ, hạng mục: Xây dựng mới thư viện và 04 phòng bộ môn 02 tầng và các hạng mục phụ trợ",
-      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600618674",
-      "name": "Tư vấn khảo sát, lập báo cáo nghiên cứu khả thi ĐTXD",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
       ]
     }
   ],
