@@ -1,9 +1,89 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 2,
+  "bidders": [
+    {
+      "id": "a74d218d-2348-4f30-b249-875a60ac9acb",
+      "contractorCode": "vn0313142700",
+      "taxCode": "0313142700",
+      "contractorName": "CÔNG TY TNHH DƯỢC PHẨM ATIPHARM",
+      "status": "won",
+      "lotNo": "PP2600504814",
+      "lotName": "CT01 (Húng chanh)",
+      "bidPrice": 2940000,
+      "finalPrice": 2940000,
+      "winningPrice": 2940000,
+      "reason": "",
+      "submittedAt": "2026-11-25T17:03:50.346",
+      "models": [
+        "CT01"
+      ]
+    },
+    {
+      "id": "c8c5a2ae-1940-4ca7-a31d-59959efef91e",
+      "contractorCode": "vn0314413449",
+      "taxCode": "0314413449",
+      "contractorName": "CÔNG TY CỔ PHẦN ĐẦU TƯ THƯƠNG MẠI KIẾN TẠO VIỆT",
+      "status": "won",
+      "lotNo": "PP2600504816",
+      "lotName": "CT03 (Trinh nữ hoàng cung)",
+      "bidPrice": 10350000,
+      "finalPrice": 10350000,
+      "winningPrice": 10350000,
+      "reason": "",
+      "submittedAt": "2026-11-25T17:03:50.346",
+      "models": [
+        "CT03"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "86a83e46-69cd-4fa2-ba7d-2d9611b6b6e2",
+      "name": "Trinh nữ ĐDV",
+      "model": "CT03\r\n",
+      "brand": "Trinh nữ ĐDV",
+      "manufacturer": "Công ty Cổ phần Dược phẩm Việt (Đông Dược Việt)",
+      "origin": "Việt Nam",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "Tên hoạt chất: : Trinh nữ hoàng cung, Tri mẫu, Hoàng Bá, Ích mẫu, Đào nhân, Trạch tả, Xích thược, Nhục quế;  nồng độ/hàm lượng: : 80mg; 666mg; 666mg; 666mg; 83mg; 830mg; 500mg; 8,3mg; Đường dùng: Uống ; Dạng bào chế: Viên nén bao phim; Quy cách:  Hộp 3 vỉ x 10 viên;  Nhóm 3 ; Hạn dùng/Tuổi thọ: 36 tháng; GĐKLH hoặc GPNK: TCT-00430-26",
+      "unit": "Viên",
+      "quantity": 3000,
+      "unitPrice": 3450,
+      "amount": 10350000,
+      "contractorCode": "vn0314413449",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN ĐẦU TƯ THƯƠNG MẠI KIẾN TẠO VIỆT"
+      ],
+      "lotNo": "",
+      "decisionNo": "218/QĐ-PHCN",
+      "decisionDate": "2026-11-25T17:03:49",
+      "resultPublishedDate": "2026-11-25T17:03:50"
+    },
+    {
+      "id": "b771d1e1-4c17-4c25-9e14-e0afdecb0299",
+      "name": "Thuốc ho Astemix",
+      "model": "CT01\r\n",
+      "brand": "Thuốc ho Astemix",
+      "manufacturer": "Công ty Cổ phần Dược phẩm An Thiên",
+      "origin": "Việt Nam",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "Tên hoạt chất: Húng chanh, Núc nác, Cineol; nồng độ/hàm lượng: (2500mg; 625mg; 4,415mg)/5ml; 60ml;  Đường dùng: Uống; Dạng bào chế: Cao lỏng; Quy cách: Hộp 1 chai 60ml; Nhóm 4; Hạn dùng: 24 tháng;  GĐKLH hoặc GPNK: 893100264900",
+      "unit": "Chai/Lọ ≥ 60ml",
+      "quantity": 100,
+      "unitPrice": 29400,
+      "amount": 2940000,
+      "contractorCode": "vn0313142700",
+      "winnerNames": [
+        "CÔNG TY TNHH DƯỢC PHẨM  ATIPHARM"
+      ],
+      "lotNo": "",
+      "decisionNo": "218/QĐ-PHCN",
+      "decisionDate": "2026-11-25T17:03:49",
+      "resultPublishedDate": "2026-11-25T17:03:50"
+    }
+  ],
   "requirements": {
     "total": 3,
     "items": [
@@ -123,5 +203,5 @@
     "disclosure": "public-structured-hsmt"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-22T22:46:00.208Z"
+  "fetchedAt": "2026-11-29T23:20:46.517Z"
 }

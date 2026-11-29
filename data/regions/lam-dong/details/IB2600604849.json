@@ -1,9 +1,95 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 1,
+  "bidders": [
+    {
+      "id": "399b33ca-6ceb-4564-9d70-47dde849e33e",
+      "contractorCode": "vn0309279420",
+      "taxCode": "0309279420",
+      "contractorName": "CÔNG TY TNHH THIẾT BỊ Y TẾ PHONG PHÚ",
+      "status": "lost",
+      "lotNo": "BP2600789060",
+      "lotName": "Gói 02: Mua sắm Đầu bóng X-Quang",
+      "bidPrice": 232400000,
+      "finalPrice": 232400000,
+      "winningPrice": 0,
+      "reason": "xếp hạng 2",
+      "submittedAt": "2026-11-25T11:02:23.722",
+      "models": []
+    },
+    {
+      "id": "b39e4346-a80f-437a-a883-29cd9307f5e7",
+      "contractorCode": "vn0316068237",
+      "taxCode": "0316068237",
+      "contractorName": "CÔNG TY TNHH THIẾT BỊ Y TẾ QUẢNG PHÚ",
+      "status": "lost",
+      "lotNo": "BP2600789060",
+      "lotName": "Gói 02: Mua sắm Đầu bóng X-Quang",
+      "bidPrice": 234900000,
+      "finalPrice": 234900000,
+      "winningPrice": 0,
+      "reason": "xếp hạng 3",
+      "submittedAt": "2026-11-25T11:02:23.722",
+      "models": []
+    },
+    {
+      "id": "0c6dca20-b537-427f-9f37-2a4b43113ead",
+      "contractorCode": "vn0317079471",
+      "taxCode": "0317079471",
+      "contractorName": "CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ Y TẾ HẢI NAM",
+      "status": "lost",
+      "lotNo": "BP2600789060",
+      "lotName": "Gói 02: Mua sắm Đầu bóng X-Quang",
+      "bidPrice": 235900000,
+      "finalPrice": 235900000,
+      "winningPrice": 0,
+      "reason": "xếp hạng 4",
+      "submittedAt": "2026-11-25T11:02:23.722",
+      "models": []
+    },
+    {
+      "id": "34eac9bd-9f9c-4d81-a9cf-260b07f46ba1",
+      "contractorCode": "vn0317850969",
+      "taxCode": "0317850969",
+      "contractorName": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ KỸ THUẬT TLT",
+      "status": "won",
+      "lotNo": "BP2600789060",
+      "lotName": "Gói 02: Mua sắm Đầu bóng X-Quang",
+      "bidPrice": 220999000,
+      "finalPrice": 220999000,
+      "winningPrice": 220990000,
+      "reason": "",
+      "submittedAt": "2026-11-25T11:02:23.722",
+      "models": [
+        "E7242FX"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "47a3db98-5b88-4f24-9581-a8a67a760d0d",
+      "name": "Đầu bóng X-quang thay thế cho máy X-quang kỹ thuật số DR đồng bộ, Model CMP200DR–DELWORKS",
+      "model": "E7242FX",
+      "brand": "Canon",
+      "manufacturer": "Canon",
+      "origin": "Nhật Bản",
+      "manufactureYear": "2026",
+      "specification": "Đầu bóng X-quang thay thế cho máy X-quang kỹ thuật số DR đồng bộ, Model CMP200DR–DELWORKS",
+      "unit": "Cái",
+      "quantity": 1,
+      "unitPrice": 220999000,
+      "amount": 220999000,
+      "contractorCode": "vn0317850969",
+      "winnerNames": [
+        "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ KỸ THUẬT TLT"
+      ],
+      "lotNo": "",
+      "decisionNo": "301/QĐ-BVPBT",
+      "decisionDate": "2026-11-25T11:02:22",
+      "resultPublishedDate": "2026-11-25T11:02:23"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -58,6 +144,6 @@
     "files": [],
     "disclosure": "public-structured-hsmt"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-22T22:50:31.117Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-11-29T23:23:53.255Z"
 }

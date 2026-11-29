@@ -1,40 +1,91 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 2,
   "bidders": [
     {
-      "id": "702ec501-8e87-475f-8e95-3be5fa19d566",
+      "id": "e891857d-ff67-4c9d-b46c-4268cca6a839",
       "contractorCode": "vn0301140748",
-      "taxCode": "",
+      "taxCode": "0301140748",
       "contractorName": "CÔNG TY TNHH DƯỢC PHẨM VÀ TRANG THIẾT BỊ Y TẾ HOÀNG ĐỨC",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600464147",
       "lotName": "Phospholipid chiết từ phổi lợn",
-      "bidPrice": 296641824,
+      "bidPrice": 195860000,
       "finalPrice": 195860000,
-      "winningPrice": 0,
+      "winningPrice": 195860000,
       "reason": "",
-      "submittedAt": "2026-11-09T10:16:42.599",
-      "models": []
+      "submittedAt": "2026-11-25T17:02:57.55",
+      "models": [
+        "Curosurf",
+        "Taxotere"
+      ]
     },
     {
-      "id": "1fccecc3-740a-4c38-9df7-5e6939ccf0a6",
+      "id": "301202a2-c9c4-4cf5-8a4a-b56521f69dcc",
       "contractorCode": "vn0301140748",
-      "taxCode": "",
+      "taxCode": "0301140748",
       "contractorName": "CÔNG TY TNHH DƯỢC PHẨM VÀ TRANG THIẾT BỊ Y TẾ HOÀNG ĐỨC",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600464148",
       "lotName": "Docetaxel khan (dưới dạng Docetaxel trihydrate)",
-      "bidPrice": 296641824,
+      "bidPrice": 100781824,
       "finalPrice": 100781824,
-      "winningPrice": 0,
+      "winningPrice": 100781824,
       "reason": "",
-      "submittedAt": "2026-11-09T10:16:42.599",
-      "models": []
+      "submittedAt": "2026-11-25T17:02:57.55",
+      "models": [
+        "Curosurf",
+        "Taxotere"
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "2600464147",
+      "name": "Curosurf",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "Ý",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Lọ",
+      "quantity": 14,
+      "unitPrice": 13990000,
+      "amount": 195860000,
+      "contractorCode": "vn0301140748",
+      "winnerNames": [
+        "CÔNG TY TNHH DƯỢC PHẨM VÀ TRANG THIẾT BỊ Y TẾ HOÀNG ĐỨC"
+      ],
+      "lotNo": "PP2600464147",
+      "decisionNo": "2722/QĐ-BVĐK",
+      "decisionDate": "2026-11-25T17:02:55",
+      "resultPublishedDate": "2026-11-25T17:02:57"
+    },
+    {
+      "id": "2600464148",
+      "name": "Taxotere",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "Đức",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Lọ",
+      "quantity": 16,
+      "unitPrice": 6298864,
+      "amount": 100781824,
+      "contractorCode": "vn0301140748",
+      "winnerNames": [
+        "CÔNG TY TNHH DƯỢC PHẨM VÀ TRANG THIẾT BỊ Y TẾ HOÀNG ĐỨC"
+      ],
+      "lotNo": "PP2600464148",
+      "decisionNo": "2722/QĐ-BVĐK",
+      "decisionDate": "2026-11-25T17:02:55",
+      "resultPublishedDate": "2026-11-25T17:02:57"
+    }
+  ],
   "requirements": {
     "total": 2,
     "items": [
@@ -70,5 +121,5 @@
     "disclosure": "official-captcha-required"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-22T22:35:31.001Z"
+  "fetchedAt": "2026-11-29T23:12:17.665Z"
 }

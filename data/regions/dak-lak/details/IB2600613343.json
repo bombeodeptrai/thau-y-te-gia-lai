@@ -1,9 +1,112 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 3,
+  "bidders": [
+    {
+      "id": "ab9eece1-1501-478f-9d31-705d14399d1b",
+      "contractorCode": "vn0304222357",
+      "taxCode": "0304222357",
+      "contractorName": "CÔNG TY TNHH THƯƠNG MẠI Y TẾ PHÚ GIA",
+      "status": "won",
+      "lotNo": "PP2600508276",
+      "lotName": "Phần lô thứ nhất: Sinh phẩm dùng cho xét nghiệm miễn dịch",
+      "bidPrice": 24923989,
+      "finalPrice": 24923989,
+      "winningPrice": 24923989,
+      "reason": "",
+      "submittedAt": "2026-11-27T16:05:43.116",
+      "models": [
+        "ESR114M + Z200",
+        "EIA-4505"
+      ]
+    },
+    {
+      "id": "159f34ef-c7e5-4822-8c8c-7d745bbca589",
+      "contractorCode": "vn0108892059",
+      "taxCode": "0108892059",
+      "contractorName": "CÔNG TY TNHH THIẾT BỊ KHOA HỌC VÀ CÔNG NGHỆ QMEDIC",
+      "status": "won",
+      "lotNo": "PP2600508277",
+      "lotName": "Phần lô thứ hai: Sinh phẩm dùng cho xét nghiệm sinh học phân tử",
+      "bidPrice": 146880000,
+      "finalPrice": 146880000,
+      "winningPrice": 146880000,
+      "reason": "",
+      "submittedAt": "2026-11-27T16:05:43.116",
+      "models": [
+        "52906"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "469709aa-b864-4ab8-81b5-8ae1c5547409",
+      "name": "Kít tách chiết ARN",
+      "model": "52906",
+      "brand": "QIAGEN GmbH",
+      "manufacturer": "QIAGEN GmbH",
+      "origin": "Đức",
+      "manufactureYear": "Năm 2025 trở về sau",
+      "specification": "Thành phần: Cột lọc: 250 chiếc; Ống thu hồi 2ml: 750 chiếc; Đệm AVL: 155 ml; Đệm AW1: 98 ml; Đệm AW2: 66 ml; Đệm AVE: 20 ml; Carrier RNA (poly A): 1550 µg, thể tích mẫu đầu vào 140 ul.\r\nMục đích sử dụng: Để tách chiết RNA vi rút từ huyết tương, huyết thanh, dịch cơ thể không có tế bào và chất nổi trên bề mặt nuôi cấy;\r\nQuy cách: 250 kit/hộp",
+      "unit": "Hộp",
+      "quantity": 4,
+      "unitPrice": 36720000,
+      "amount": 146880000,
+      "contractorCode": "vn0108892059",
+      "winnerNames": [
+        "CÔNG TY TNHH THIẾT BỊ KHOA HỌC VÀ CÔNG NGHỆ QMEDIC"
+      ],
+      "lotNo": "",
+      "decisionNo": "1012/QĐ-VTN",
+      "decisionDate": "2026-11-27T16:05:42",
+      "resultPublishedDate": "2026-11-27T16:05:43"
+    },
+    {
+      "id": "35a1461c-1813-42f7-b8eb-61858734ffb5",
+      "name": "Bộ kit ELISA xét nghiệm Dengue virus IgM Dung dịch RF đi kèm với bộ sinh phẩm",
+      "model": "ESR114M + Z200",
+      "brand": "SERION ELISA classic Dengue Virus + SERION RF Absorbent",
+      "manufacturer": "Serion",
+      "origin": "Đức",
+      "manufactureYear": "Năm 2025 trở về sau",
+      "specification": "Bộ dụng cụ hoàn chỉnh bao gồm một đĩa 96 giếng có thể tháo rời với tất cả thuốc thử và chất kiểm soát cần thiết.\r\nBao gồm:\r\n- STD: huyết thanh tiêu chuẩn (sẵn sàng sử dụng)\r\n- NEG: Huyết thanh kiểm soát âm tính (sẵn sàng sử dụng)\r\n- APC liên hợp IgA, IgG hoặc IgM kháng người (sẵn sàng sử dụng)\r\n- WASH: Dung dịch rửa đậm đặc 10X\r\n- DILB: Đệm pha loãng mẫu\r\n- STOP: Dung dịch dừng phản ứng\r\n- l pNPP Chất nền (sẵn sàng sử dụng)\r\nDung dịch RF đi kèm;\r\nQuy cách: 96 test/ hộp",
+      "unit": "Hộp",
+      "quantity": 1,
+      "unitPrice": 6743520,
+      "amount": 6743520,
+      "contractorCode": "vn0304222357",
+      "winnerNames": [
+        "CÔNG TY TNHH THƯƠNG MẠI Y TẾ PHÚ GIA"
+      ],
+      "lotNo": "",
+      "decisionNo": "1012/QĐ-VTN",
+      "decisionDate": "2026-11-27T16:05:42",
+      "resultPublishedDate": "2026-11-27T16:05:43"
+    },
+    {
+      "id": "c041f1b7-2ee3-4c99-9f2c-27d1b02fdfe0",
+      "name": "Bộ kit ELISA xét nghiệm IgM Viêm Não Nhật Bản",
+      "model": "EIA-4505",
+      "brand": "DRG",
+      "manufacturer": "DRG",
+      "origin": "Đức",
+      "manufactureYear": "Năm 2025 trở về sau",
+      "specification": "Bộ sản phẩm hoàn chỉnh bao gồm một đĩa 96 giếng có thể tháo rời với tất cả các thuốc thử và chất kiểm soát cần thiết. Bao gồm:\r\nDải Microtiter phủ IgM kháng người:96 Giếng\r\nDung dịch đệm pha loãng mẫu cho JE DetectIgM\r\nKháng nguyên JE sẵn sàng sử dụng (JERA) cho IgM\r\nKháng nguyên tế bào bình thường (NCA) sẵn sàng sử dụng cho IgM\r\nQuy cách: 96 test/ hộp",
+      "unit": "Hộp",
+      "quantity": 1,
+      "unitPrice": 18180469,
+      "amount": 18180469,
+      "contractorCode": "vn0304222357",
+      "winnerNames": [
+        "CÔNG TY TNHH THƯƠNG MẠI Y TẾ PHÚ GIA"
+      ],
+      "lotNo": "",
+      "decisionNo": "1012/QĐ-VTN",
+      "decisionDate": "2026-11-27T16:05:42",
+      "resultPublishedDate": "2026-11-27T16:05:43"
+    }
+  ],
   "requirements": {
     "total": 5,
     "items": [
@@ -253,5 +356,5 @@
     "disclosure": "public-structured-hsmt"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-22T22:45:57.595Z"
+  "fetchedAt": "2026-11-29T23:20:45.847Z"
 }

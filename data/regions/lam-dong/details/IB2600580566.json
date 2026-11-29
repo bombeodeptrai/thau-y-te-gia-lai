@@ -1,70 +1,159 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 4,
   "bidders": [
     {
-      "id": "75f958bb-a671-4173-9d9a-386e50a6b75e",
+      "id": "4d05f882-01e1-4565-9d13-cb2b25dcf445",
       "contractorCode": "vn5800000047",
-      "taxCode": "",
+      "taxCode": "5800000047",
       "contractorName": "CÔNG TY CP DƯỢC LÂM ĐỒNG (LADOPHAR)",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "PP2600440941",
       "lotName": "SINH PHẨM XÉT NGHIỆM",
       "bidPrice": 22680000,
       "finalPrice": 22680000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-11-10T08:01:48.912",
+      "reason": "Không đạt kỹ thuật",
+      "submittedAt": "2026-11-25T08:33:08.733",
       "models": []
     },
     {
-      "id": "131c5f32-2638-4b47-9837-96a02d6f09d4",
+      "id": "bcadab7a-fa03-40c5-9ae4-55c6ceb5308f",
       "contractorCode": "vn8136548817",
-      "taxCode": "",
+      "taxCode": "010190008599",
       "contractorName": "HỘ KINH DOANH TÊN CỬA HÀNG DỤNG CỤ Y KHOA THIÊN TRANG",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600440941",
       "lotName": "SINH PHẨM XÉT NGHIỆM",
       "bidPrice": 22680000,
       "finalPrice": 22680000,
-      "winningPrice": 0,
+      "winningPrice": 22680000,
       "reason": "",
-      "submittedAt": "2026-11-10T08:01:49.182",
-      "models": []
+      "submittedAt": "2026-11-25T08:33:08.733",
+      "models": [
+        "MOR-U11"
+      ]
     },
     {
-      "id": "c696e880-cb9c-49c2-97e8-af99bd063969",
+      "id": "4c576c1b-0289-475e-8e9b-a816e50d2ab1",
       "contractorCode": "vn0309075240",
-      "taxCode": "",
+      "taxCode": "096168009020",
       "contractorName": "HỘ KINH DOANH NGUYỄN KIM LIÊN CỬA HÀNG TRANG THIẾT BỊ Y TẾ HUY HOÀNG",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "PP2600440941",
       "lotName": "SINH PHẨM XÉT NGHIỆM",
-      "bidPrice": 315204000,
+      "bidPrice": 25704000,
       "finalPrice": 25704000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-11-10T08:01:49.453",
-      "models": []
+      "reason": "Xếp hạng II",
+      "submittedAt": "2026-11-25T08:33:08.733",
+      "models": [
+        "Model: Calibrex 520 Cat. No: 520.005"
+      ]
     },
     {
-      "id": "cf6f83d5-b37f-4b92-adb2-2f87f212954a",
+      "id": "bb6b791b-fa87-4e1e-84ec-8cbe1a4338d4",
       "contractorCode": "vn0309075240",
-      "taxCode": "",
+      "taxCode": "096168009020",
       "contractorName": "HỘ KINH DOANH NGUYỄN KIM LIÊN CỬA HÀNG TRANG THIẾT BỊ Y TẾ HUY HOÀNG",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600440942",
       "lotName": "THIẾT BỊ",
-      "bidPrice": 315204000,
+      "bidPrice": 289500000,
       "finalPrice": 289500000,
-      "winningPrice": 0,
+      "winningPrice": 289500000,
       "reason": "",
-      "submittedAt": "2026-11-10T08:01:49.453",
-      "models": []
+      "submittedAt": "2026-11-25T08:33:08.733",
+      "models": [
+        "Model: Calibrex 520 Cat. No: 520.005"
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "2600440942",
+      "name": "Bơm định liều thuốc Methadone",
+      "model": "Model: Calibrex 520 Cat. No: 520.005",
+      "brand": "Bơm định liều loại 1-5ml",
+      "manufacturer": "SOCOREX ISBA SA",
+      "origin": "Thụy Sĩ",
+      "manufactureYear": "2026",
+      "specification": "Chi tiết theo file \"DANH MỤC HÀNG HÓA DỰ THẦU (PHẦN ĐÁNH GIÁ VỀ KỸ THUẬT)\" đính kèm",
+      "unit": "Cái",
+      "quantity": 15,
+      "unitPrice": 0,
+      "amount": 289500000,
+      "contractorCode": "vn0309075240",
+      "winnerNames": [
+        "HỘ KINH DOANH NGUYỄN KIM LIÊN CỬA HÀNG TRANG THIẾT BỊ Y TẾ HUY HOÀNG"
+      ],
+      "lotNo": "PP2600440942",
+      "decisionNo": "759/QĐ-KSBT",
+      "decisionDate": "2026-11-25T08:33:06",
+      "resultPublishedDate": "2026-11-25T08:33:08"
+    },
+    {
+      "id": "2600440941",
+      "name": "Test Morphine",
+      "model": "MOR-U11",
+      "brand": "Fastep",
+      "manufacturer": "Assure Tech. (Hangzhou) Co., Ltd.;",
+      "origin": "Trung Quốc",
+      "manufactureYear": "2026 trở về sau",
+      "specification": "- Xét nghiệm sắc ký miễn dịch định tính, giả định phát hiện sự có mặt của morphine và thuốc phiện khác trong mẫu nước tiểu ở người. - Điểm ngưỡng giới hạn (ng/mL): 300 - Độ nhạy tương đối: > 99.9% - Độ đặc hiệu tương đối: > 99.9% - Độ chính xác: > 99.9%",
+      "unit": "Cái",
+      "quantity": 5400,
+      "unitPrice": 0,
+      "amount": 22680000,
+      "contractorCode": "vn8136548817",
+      "winnerNames": [
+        "HỘ KINH DOANH TÊN CỬA HÀNG DỤNG CỤ Y KHOA THIÊN TRANG"
+      ],
+      "lotNo": "PP2600440941",
+      "decisionNo": "759/QĐ-KSBT",
+      "decisionDate": "2026-11-25T08:33:06",
+      "resultPublishedDate": "2026-11-25T08:33:08"
+    },
+    {
+      "id": "aae4b783-3260-45f0-b382-76caebd82f79",
+      "name": "Test Morphine",
+      "model": "MOR-U11",
+      "brand": "Fastep",
+      "manufacturer": "Assure Tech. (Hangzhou) Co., Ltd.;",
+      "origin": "Trung Quốc",
+      "manufactureYear": "2026 trở về sau",
+      "specification": "- Xét nghiệm sắc ký miễn dịch định tính, giả định phát hiện sự có mặt của morphine và thuốc phiện khác trong mẫu nước tiểu ở người. - Điểm ngưỡng giới hạn (ng/mL): 300 - Độ nhạy tương đối: > 99.9% - Độ đặc hiệu tương đối: > 99.9% - Độ chính xác: > 99.9%",
+      "unit": "Cái",
+      "quantity": 5400,
+      "unitPrice": 4200,
+      "winnerNames": [
+        "HỘ KINH DOANH TÊN CỬA HÀNG DỤNG CỤ Y KHOA THIÊN TRANG"
+      ],
+      "decisionNo": "759/QĐ-KSBT",
+      "decisionDate": "2026-11-25T08:33:06",
+      "resultPublishedDate": "2026-11-25T08:33:08"
+    },
+    {
+      "id": "9b49238d-bbc1-4c72-b25d-0eb986947833",
+      "name": "Bơm định liều thuốc Methadone",
+      "model": "Model: Calibrex 520 Cat. No: 520.005",
+      "brand": "Bơm định liều loại 1-5ml",
+      "manufacturer": "SOCOREX ISBA SA",
+      "origin": "Thụy Sĩ",
+      "manufactureYear": "2026",
+      "specification": "Chi tiết theo file \"DANH MỤC HÀNG HÓA DỰ THẦU (PHẦN ĐÁNH GIÁ VỀ KỸ THUẬT)\" đính kèm",
+      "unit": "Cái",
+      "quantity": 15,
+      "unitPrice": 19300000,
+      "winnerNames": [
+        "HỘ KINH DOANH NGUYỄN KIM LIÊN CỬA HÀNG TRANG THIẾT BỊ Y TẾ HUY HOÀNG"
+      ],
+      "decisionNo": "759/QĐ-KSBT",
+      "decisionDate": "2026-11-25T08:33:06",
+      "resultPublishedDate": "2026-11-25T08:33:08"
+    }
+  ],
   "requirements": {
     "total": 2,
     "items": [
@@ -99,6 +188,6 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-22T22:50:32.313Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-11-29T23:23:55.720Z"
 }

@@ -1,25 +1,69 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 2,
   "bidders": [
     {
-      "id": "20f9b30a-f5a9-411e-a4c0-b8980498794b",
+      "id": "2fbb6019-c11e-4fe4-a71a-8a2f13a71614",
       "contractorCode": "vn0315786468",
-      "taxCode": "",
+      "taxCode": "0315786468",
       "contractorName": "CÔNG TY TNHH LD MED VIET NAM",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600466859",
       "lotName": "Máy siêu âm tổng quát",
       "bidPrice": 2340000000,
       "finalPrice": 2340000000,
-      "winningPrice": 0,
+      "winningPrice": 2340000000,
       "reason": "",
-      "submittedAt": "2026-11-16T09:17:48.851",
-      "models": []
+      "submittedAt": "2026-11-27T17:05:14.621",
+      "models": [
+        "My lab A60"
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "2600466859",
+      "name": "Máy siêu âm tổng quát",
+      "model": "My lab A60",
+      "brand": "Esaote S.p.A",
+      "manufacturer": "Esaote S.p.A",
+      "origin": "Ý",
+      "manufactureYear": "2026",
+      "specification": "Theo file quyết định đính kèm",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 0,
+      "amount": 2340000000,
+      "contractorCode": "vn0315786468",
+      "winnerNames": [
+        "CÔNG TY TNHH LD MED VIET NAM"
+      ],
+      "lotNo": "PP2600466859",
+      "decisionNo": "2807/QĐ-BVĐKHT",
+      "decisionDate": "2026-11-27T17:05:13",
+      "resultPublishedDate": "2026-11-27T17:05:14"
+    },
+    {
+      "id": "c497d47f-f908-4209-8ead-687cb39cb5b1",
+      "name": "Máy siêu âm tổng quát",
+      "model": "My lab A60",
+      "brand": "Esaote S.p.A",
+      "manufacturer": "Esaote S.p.A",
+      "origin": "Ý",
+      "manufactureYear": "2026",
+      "specification": "Theo file quyết định đính kèm",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 2340000000,
+      "winnerNames": [
+        "CÔNG TY TNHH LD MED VIET NAM"
+      ],
+      "decisionNo": "2807/QĐ-BVĐKHT",
+      "decisionDate": "2026-11-27T17:05:13",
+      "resultPublishedDate": "2026-11-27T17:05:14"
+    }
+  ],
   "requirements": {
     "total": 2,
     "items": [
@@ -55,5 +99,5 @@
     "disclosure": "official-captcha-required"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-22T22:34:44.656Z"
+  "fetchedAt": "2026-11-29T23:12:07.260Z"
 }

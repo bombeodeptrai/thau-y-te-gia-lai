@@ -1,9 +1,134 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 3,
+  "bidders": [
+    {
+      "id": "fd2da57b-b1f0-4e0b-ba99-094aebece861",
+      "contractorCode": "vn0108946071",
+      "taxCode": "0108946071",
+      "contractorName": "CÔNG TY TNHH Y TẾ HL",
+      "status": "won",
+      "lotNo": "PP2600503910",
+      "lotName": "Máy gây mê kèm thở",
+      "bidPrice": 4445000,
+      "finalPrice": 4445000,
+      "winningPrice": 4445000,
+      "reason": "",
+      "submittedAt": "2026-11-26T10:14:11.989",
+      "models": [
+        "Dao mổ điện cao tần",
+        "Máy gây mê kèm thở",
+        "Máy thở"
+      ]
+    },
+    {
+      "id": "64a1a62f-4f64-4bd5-a47a-71ee1170f738",
+      "contractorCode": "vn0108946071",
+      "taxCode": "0108946071",
+      "contractorName": "CÔNG TY TNHH Y TẾ HL",
+      "status": "won",
+      "lotNo": "PP2600503911",
+      "lotName": "Máy thở",
+      "bidPrice": 2117500,
+      "finalPrice": 2117500,
+      "winningPrice": 2117500,
+      "reason": "",
+      "submittedAt": "2026-11-26T10:14:11.989",
+      "models": [
+        "Dao mổ điện cao tần",
+        "Máy gây mê kèm thở",
+        "Máy thở"
+      ]
+    },
+    {
+      "id": "a2a8dacd-a0b2-4472-86f9-63a7d524915d",
+      "contractorCode": "vn0108946071",
+      "taxCode": "0108946071",
+      "contractorName": "CÔNG TY TNHH Y TẾ HL",
+      "status": "won",
+      "lotNo": "PP2600503912",
+      "lotName": "Dao mổ điện cao tần",
+      "bidPrice": 6037500,
+      "finalPrice": 6037500,
+      "winningPrice": 6037500,
+      "reason": "",
+      "submittedAt": "2026-11-26T10:14:11.989",
+      "models": [
+        "Dao mổ điện cao tần",
+        "Máy gây mê kèm thở",
+        "Máy thở"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "10604671124706860",
+      "name": "Dao mổ điện cao tần",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Cái",
+      "quantity": 3,
+      "unitPrice": 2012500,
+      "amount": 6037500,
+      "contractorCode": "vn0108946071",
+      "winnerNames": [
+        "CÔNG TY TNHH Y TẾ HL"
+      ],
+      "lotNo": "",
+      "decisionNo": "480",
+      "decisionDate": "2026-11-26T10:14:11",
+      "resultPublishedDate": "2026-11-26T10:14:11"
+    },
+    {
+      "id": "6850661756756971",
+      "name": "Máy gây mê kèm thở",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Cái",
+      "quantity": 2,
+      "unitPrice": 2222500,
+      "amount": 4445000,
+      "contractorCode": "vn0108946071",
+      "winnerNames": [
+        "CÔNG TY TNHH Y TẾ HL"
+      ],
+      "lotNo": "",
+      "decisionNo": "480",
+      "decisionDate": "2026-11-26T10:14:11",
+      "resultPublishedDate": "2026-11-26T10:14:11"
+    },
+    {
+      "id": "8793076576288520",
+      "name": "Máy thở",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Cái",
+      "quantity": 1,
+      "unitPrice": 2117500,
+      "amount": 2117500,
+      "contractorCode": "vn0108946071",
+      "winnerNames": [
+        "CÔNG TY TNHH Y TẾ HL"
+      ],
+      "lotNo": "",
+      "decisionNo": "480",
+      "decisionDate": "2026-11-26T10:14:11",
+      "resultPublishedDate": "2026-11-26T10:14:11"
+    }
+  ],
   "requirements": {
     "total": 38,
     "items": [
@@ -208,6 +333,16 @@
         "sourceStage": "invitation"
       },
       {
+        "id": "23e46cbf-cac1-4a1d-bbc6-da20baff43f4",
+        "lotNo": "PP2600503930",
+        "name": "Máy đông máu",
+        "quantity": 0,
+        "unit": "",
+        "plannedPrice": 1400000,
+        "specification": "",
+        "sourceStage": "invitation"
+      },
+      {
         "id": "f66f80fb-53e3-4cb3-a5b4-3dba2f164f04",
         "lotNo": "PP2600503927",
         "name": "Máy xét nghiệm nước tiểu",
@@ -231,16 +366,6 @@
         "id": "7c298920-97b7-4f3e-bc92-90d0e62abf8a",
         "lotNo": "PP2600503929",
         "name": "Máy cấy máu",
-        "quantity": 0,
-        "unit": "",
-        "plannedPrice": 1400000,
-        "specification": "",
-        "sourceStage": "invitation"
-      },
-      {
-        "id": "23e46cbf-cac1-4a1d-bbc6-da20baff43f4",
-        "lotNo": "PP2600503930",
-        "name": "Máy đông máu",
         "quantity": 0,
         "unit": "",
         "plannedPrice": 1400000,
@@ -1249,5 +1374,5 @@
     "disclosure": "public-structured-hsmt"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-22T22:38:23.942Z"
+  "fetchedAt": "2026-11-29T23:14:54.137Z"
 }

@@ -1,9 +1,119 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 2,
+  "bidders": [
+    {
+      "id": "37640aa9-168c-46b8-b0bf-cd4b62249f02",
+      "contractorCode": "vn1400384433",
+      "taxCode": "1400384433",
+      "contractorName": "CÔNG TY CP DƯỢC PHẨM IMEXPHARM",
+      "status": "won",
+      "lotNo": "PP2600498674",
+      "lotName": "Cefixim",
+      "bidPrice": 18928121,
+      "finalPrice": 18928121,
+      "winningPrice": 18928121,
+      "reason": "",
+      "submittedAt": "2026-11-27T15:05:28.7",
+      "models": [
+        "Imexime 200mg"
+      ]
+    },
+    {
+      "id": "a5dd4072-b2e1-46de-9b97-42ed736fe07c",
+      "contractorCode": "vn3200721910",
+      "taxCode": "3200721910",
+      "contractorName": "CÔNG TY TNHH AN TÂM PHARMA",
+      "status": "lost",
+      "lotNo": "PP2600498674",
+      "lotName": "Cefixim",
+      "bidPrice": 30000000,
+      "finalPrice": 30000000,
+      "winningPrice": 0,
+      "reason": "Xếp thứ 2",
+      "submittedAt": "2026-11-27T15:05:28.7",
+      "models": []
+    },
+    {
+      "id": "485abc35-9118-45b6-b6f8-84e843ea9042",
+      "contractorCode": "vn0301329486",
+      "taxCode": "0301329486",
+      "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM KHƯƠNG DUY",
+      "status": "lost",
+      "lotNo": "PP2600498675",
+      "lotName": "Clarithromycin",
+      "bidPrice": 11205000,
+      "finalPrice": 11205000,
+      "winningPrice": 0,
+      "reason": "Xếp thứ 2",
+      "submittedAt": "2026-11-27T15:05:28.7",
+      "models": []
+    },
+    {
+      "id": "b9c0012b-0e49-4867-88a3-fffbc15d3a0d",
+      "contractorCode": "vn0309829522",
+      "taxCode": "0309829522",
+      "contractorName": "CÔNG TY CỔ PHẦN GONSA",
+      "status": "won",
+      "lotNo": "PP2600498675",
+      "lotName": "Clarithromycin",
+      "bidPrice": 10800000,
+      "finalPrice": 10800000,
+      "winningPrice": 10800000,
+      "reason": "",
+      "submittedAt": "2026-11-27T15:05:28.7",
+      "models": [
+        "Opeclari 500"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "c92be4b4-90a7-406d-a542-30eafa3d9ba6",
+      "name": "Clarithromycin",
+      "model": "Opeclari 500",
+      "brand": "Opeclari 500",
+      "manufacturer": "Công ty Cổ phần Dược phẩm OPV",
+      "origin": "Việt Nam",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "Nồng độ hoặc hàm lượng: 500mg,  Nhóm thuốc: Nhóm 2, Đường dùng: uống, Dạng bào chế: Viên",
+      "unit": "Viên",
+      "quantity": 3000,
+      "unitPrice": 3600,
+      "amount": 10800000,
+      "contractorCode": "vn0309829522",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN GONSA"
+      ],
+      "lotNo": "",
+      "decisionNo": "195/QĐ-BVP",
+      "decisionDate": "2026-11-27T15:05:27",
+      "resultPublishedDate": "2026-11-27T15:05:28"
+    },
+    {
+      "id": "e314c90d-242c-49fd-815e-1accf5ff2989",
+      "name": "Cefixim",
+      "model": "Imexime 200mg",
+      "brand": "Imexime 200mg",
+      "manufacturer": "Chi nhánh 3- Công ty Cổ phần Dược phẩm Imexpharm tại Bình Dương",
+      "origin": "Việt Nam",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "Nồng độ hoặc hàm lượng: 200mg,  Nhóm thuốc: Nhóm 2, Đường dùng: Uống, Dạng bào chế: Viên",
+      "unit": "Viên",
+      "quantity": 5000,
+      "unitPrice": 3785.6242,
+      "amount": 18928121,
+      "contractorCode": "vn1400384433",
+      "winnerNames": [
+        "CÔNG TY CP DƯỢC PHẨM IMEXPHARM"
+      ],
+      "lotNo": "",
+      "decisionNo": "195/QĐ-BVP",
+      "decisionDate": "2026-11-27T15:05:27",
+      "resultPublishedDate": "2026-11-27T15:05:28"
+    }
+  ],
   "requirements": {
     "total": 2,
     "items": [
@@ -90,6 +200,6 @@
     "files": [],
     "disclosure": "public-structured-hsmt"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-22T22:35:28.897Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-11-29T23:12:16.232Z"
 }

@@ -1,9 +1,134 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 2,
+  "bidders": [
+    {
+      "id": "62d67ed4-00f5-4a6e-a850-53da3884a652",
+      "contractorCode": "vn0107651702",
+      "taxCode": "0107651702",
+      "contractorName": "CÔNG TY TNHH THIẾT BỊ Y TẾ MINH THIÊN",
+      "status": "won",
+      "lotNo": "PP2600493701",
+      "lotName": "Rọ lấy sỏi niệu quản",
+      "bidPrice": 331500000,
+      "finalPrice": 331500000,
+      "winningPrice": 331500000,
+      "reason": "",
+      "submittedAt": "2026-11-25T07:32:18.327",
+      "models": [
+        "SE 3-490-H; SE 3-4120-H"
+      ]
+    },
+    {
+      "id": "cbecbecf-0e19-4902-86d5-dd3fd3e953de",
+      "contractorCode": "vn0105198389",
+      "taxCode": "0105198389",
+      "contractorName": "CÔNG TY CỔ PHẦN GIẢI PHÁP Y TẾ NAM MINH",
+      "status": "lost",
+      "lotNo": "PP2600493703",
+      "lotName": "Thòng lọng cắt polyp hình oval",
+      "bidPrice": 249000,
+      "finalPrice": 249000,
+      "winningPrice": 0,
+      "reason": "Nhà thầu không xác nhận chấp thuận được trao hợp đồng",
+      "submittedAt": "2026-11-25T07:32:18.327",
+      "models": []
+    },
+    {
+      "id": "e82dedb2-fab9-4bf0-8b7a-e6d7cd85322c",
+      "contractorCode": "vn0105198389",
+      "taxCode": "0105198389",
+      "contractorName": "CÔNG TY CỔ PHẦN GIẢI PHÁP Y TẾ NAM MINH",
+      "status": "lost",
+      "lotNo": "PP2600493704",
+      "lotName": "Kim tiêm cầm máu dùng trong nội soi",
+      "bidPrice": 195000,
+      "finalPrice": 195000,
+      "winningPrice": 0,
+      "reason": "Nhà thầu không xác nhận chấp thuận được trao hợp đồng",
+      "submittedAt": "2026-11-25T07:32:18.327",
+      "models": []
+    },
+    {
+      "id": "9a32185b-f52d-420d-9b20-fddb9825e263",
+      "contractorCode": "vn0400101404",
+      "taxCode": "0400101404",
+      "contractorName": "CÔNG TY CỔ PHẦN DƯỢC - THIẾT BỊ Y TẾ ĐÀ NẴNG",
+      "status": "won",
+      "lotNo": "PP2600493706",
+      "lotName": "Gạc vô khuẩn 10cm x 20cm x 6 lớp",
+      "bidPrice": 48180000,
+      "finalPrice": 48180000,
+      "winningPrice": 48180000,
+      "reason": "",
+      "submittedAt": "2026-11-25T07:32:18.327",
+      "models": [
+        "GPT"
+      ]
+    },
+    {
+      "id": "91c2af91-9de4-4d58-ad2f-b852be4c316f",
+      "contractorCode": "vn6000371421",
+      "taxCode": "6000371421",
+      "contractorName": "CÔNG TY TNHH DƯỢC PHẨM HOÀNG VŨ",
+      "status": "lost",
+      "lotNo": "PP2600493706",
+      "lotName": "Gạc vô khuẩn 10cm x 20cm x 6 lớp",
+      "bidPrice": 49500000,
+      "finalPrice": 49500000,
+      "winningPrice": 0,
+      "reason": "Xếp hạng 2",
+      "submittedAt": "2026-11-25T07:32:18.327",
+      "models": []
+    }
+  ],
+  "items": [
+    {
+      "id": "4b482602-7077-4565-a933-d11251cdf9f0",
+      "name": "Gạc vô khuẩn 10cm x 20cm x 6 lớp",
+      "model": "GPT",
+      "brand": "GPT",
+      "manufacturer": "Damedco",
+      "origin": "Việt Nam",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "Chất liệu: vải dệt hút nước 100% cotton Kích thước 10cm x 20cm x 6 lớp Đóng gói: 10 cái/gói, chứa trong túi giấy dùng trong y tế có màu chỉ thị đã được tiệt trùng bằng khí EO-Gas",
+      "unit": "Cái",
+      "quantity": 60000,
+      "unitPrice": 803,
+      "amount": 48180000,
+      "contractorCode": "vn0400101404",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC - THIẾT BỊ Y TẾ ĐÀ NẴNG"
+      ],
+      "lotNo": "",
+      "decisionNo": "1039/QĐ-BVIILĐ",
+      "decisionDate": "2026-11-25T07:32:17",
+      "resultPublishedDate": "2026-11-25T07:32:18"
+    },
+    {
+      "id": "fd6a10a9-a8f4-4506-916f-0d8526691fef",
+      "name": "Rọ lấy sỏi niệu quản",
+      "model": "SE 3-490-H;\r\nSE 3-4120-H",
+      "brand": "SE 3-490-H;\r\nSE 3-4120-H",
+      "manufacturer": "Marflow AG",
+      "origin": "Thụy Sỹ",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "Rọ lấy sỏi niệu quản 3Fr. \r\nChiều dài 90cm; 120cm. Chất liệu: Nitinol, có 4 dây hình xoắn ốc. \r\nTay cầm có thể tháo lắp được. \r\nĐường kính rọ ≥ 12mm. \r\nTiêu chuẩn chất lượng ISO 13485, FDA/CE",
+      "unit": "Cái",
+      "quantity": 130,
+      "unitPrice": 2550000,
+      "amount": 331500000,
+      "contractorCode": "vn0107651702",
+      "winnerNames": [
+        "CÔNG TY TNHH THIẾT BỊ Y TẾ MINH THIÊN"
+      ],
+      "lotNo": "",
+      "decisionNo": "1039/QĐ-BVIILĐ",
+      "decisionDate": "2026-11-25T07:32:17",
+      "resultPublishedDate": "2026-11-25T07:32:18"
+    }
+  ],
   "requirements": {
     "total": 6,
     "items": [
@@ -218,6 +343,6 @@
     "files": [],
     "disclosure": "public-structured-hsmt"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-22T22:50:31.262Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-11-29T23:23:54.218Z"
 }
