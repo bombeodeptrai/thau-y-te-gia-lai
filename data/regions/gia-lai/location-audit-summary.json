@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-11-28T16:53:41.342Z",
+  "auditedAt": "2026-11-29T01:15:43.894Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 797,
+      "count": 794,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 93,
+      "count": 92,
       "error": ""
     },
     {
@@ -194,7 +194,7 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 54,
+      "count": 53,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1774,
+  "candidateCount": 1769,
   "acceptedCount": 58,
-  "rejectedCount": 1716,
+  "rejectedCount": 1711,
   "rejectedReasons": {
-    "excluded:tu van": 545,
-    "excluded:xay dung": 515,
-    "insufficient-medical-context": 418,
+    "excluded:tu van": 542,
+    "excluded:xay dung": 514,
+    "insufficient-medical-context": 417,
     "excluded:xay lap": 68,
     "excluded:sua chua": 56,
     "excluded:thuc pham": 20,
@@ -1363,8 +1363,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1226,
-  "afterCount": 1226,
+  "beforeCount": 1225,
+  "afterCount": 1225,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v23"
 }
