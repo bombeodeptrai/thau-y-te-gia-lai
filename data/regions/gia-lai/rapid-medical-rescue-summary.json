@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-11-30T02:04:58.951Z",
+  "rescuedAt": "2026-11-30T02:49:55.435Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 347,
+      "count": 348,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 33,
+      "count": 31,
       "error": ""
     },
     {
@@ -281,12 +281,12 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 811,
+  "candidateCount": 810,
   "acceptedCount": 26,
-  "rejectedCount": 785,
+  "rejectedCount": 784,
   "rejectedReasons": {
-    "excluded:xay dung": 281,
-    "excluded:tu van": 238,
+    "excluded:xay dung": 282,
+    "excluded:tu van": 237,
     "insufficient-medical-context": 152,
     "excluded:sua chua": 28,
     "excluded:xay lap": 21,
@@ -294,9 +294,9 @@
     "excluded:bao ve": 8,
     "excluded:cai tao": 6,
     "excluded:may tinh": 4,
-    "excluded:giam sat thi cong": 4,
     "excluded:trang phuc": 3,
     "excluded:tham dinh": 3,
+    "excluded:giam sat thi cong": 3,
     "excluded:tham tra bao cao kinh te": 3,
     "excluded:may in": 2,
     "excluded:bao hiem": 2,
@@ -1181,8 +1181,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1223,
+  "beforeCount": 1224,
   "afterCount": 1224,
-  "newCount": 1,
+  "newCount": 0,
   "filterStrategy": "unified-medical-scope-v24"
 }
