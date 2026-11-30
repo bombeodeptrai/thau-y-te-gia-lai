@@ -1,6 +1,50 @@
 {
   "tenders": [
     {
+      "id": "DC2600157304",
+      "notifyId": "DC2600157304",
+      "bidId": "d8ca7202-a5cd-4f35-a6c1-2eabbd58a7d6",
+      "bidOpenId": "",
+      "inputResultId": "838a7da0-99fa-453f-8455-a4adbdd05950",
+      "bidForm": "CDTRG",
+      "processApply": "LDT",
+      "stepCode": "notify-contractor-step-4-kqlcnt",
+      "notifyNo": "DC2600157304",
+      "name": "May trang phục y tế và đồ vải tại Trung tâm Y tế An Lão năm 2026",
+      "regionSlug": "gia-lai",
+      "region": "Gia Lai",
+      "provinceCodes": [
+        "52",
+        "64"
+      ],
+      "investor": "Trung tâm Y tế An Lão",
+      "location": "Gia Lai",
+      "closeDate": "2026-11-30T08:30:00.886",
+      "publicDate": "2026-11-30T08:29:58",
+      "price": 78644000,
+      "category": "Vật tư & hóa chất",
+      "status": "awarded",
+      "sourceStatus": "IS_PUBLISH",
+      "statusForNotify": "CNTTT",
+      "bidderCount": 0,
+      "sourceBidderCount": 0,
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/home",
+      "winnerNames": [
+        "HỘ KINH DOANH VIỆT NGỌC"
+      ],
+      "winningPrice": 78614000,
+      "decisionDate": "2026-11-30T23:59:59",
+      "resultPublishedDate": "2026-11-30T08:29:58",
+      "hasResult": true,
+      "participantNames": [],
+      "loserNames": [],
+      "loserDetails": [],
+      "winningModels": [],
+      "losingModels": [],
+      "losingModelDisclosure": "",
+      "sourceStage": "official-public-search"
+    },
+    {
       "id": "0c1c8336-2447-4d80-8ae8-ccf6a623eaaa",
       "notifyId": "0c1c8336-2447-4d80-8ae8-ccf6a623eaaa",
       "bidId": "896deacb-1950-4ae5-8b9c-a3a793fe6180",
@@ -4679,9 +4723,9 @@
       "publicDate": "2026-11-20T14:51:34.379",
       "price": 573370000,
       "category": "Thiết bị y tế",
-      "status": "urgent",
+      "status": "evaluating",
       "sourceStatus": "01",
-      "statusForNotify": "",
+      "statusForNotify": "DXT",
       "bidderCount": 0,
       "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=reoffer-price-step-1&id=ed6947f9-779c-4e58-8386-0a200196dc28&notifyId=ed6947f9-779c-4e58-8386-0a200196dc28&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600616318&planNo=PL2600417116&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
       "winnerNames": [],
@@ -623259,9 +623303,9 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-11-30T01:13:39.050Z",
+  "fetchedAt": "2026-11-30T02:04:58.951Z",
   "source": "muasamcong-public-api-central-region",
-  "detailTenderCount": 5910,
+  "detailTenderCount": 5911,
   "regions": [
     {
       "slug": "thanh-hoa",
@@ -623378,12 +623422,12 @@
         "52",
         "64"
       ],
-      "tenderCount": 1223,
+      "tenderCount": 1224,
       "bidderCount": 31235,
       "equipmentCount": 19788,
-      "detailTenderCount": 1170,
+      "detailTenderCount": 1171,
       "coverageDays": 1095,
-      "fetchedAt": "2026-11-30T01:13:39.050Z",
+      "fetchedAt": "2026-11-30T02:04:58.951Z",
       "initialized": true,
       "source": "regional-scan"
     },
@@ -623442,6 +623486,6 @@
     "strategy": "merged-current-central-region-provinces",
     "configuredRegionCount": 11,
     "initializedRegionCount": 11,
-    "scannedTenderCount": 6064
+    "scannedTenderCount": 6065
   }
 }
