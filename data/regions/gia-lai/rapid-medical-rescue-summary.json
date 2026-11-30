@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-11-30T08:04:35.821Z",
+  "rescuedAt": "2026-11-30T09:04:59.209Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 195,
+      "count": 197,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 354,
+      "count": 355,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 11,
+      "count": 9,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 7,
+      "count": 6,
       "error": ""
     },
     {
@@ -138,7 +138,7 @@
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 48,
+      "count": 49,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 39,
+      "count": 40,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 30,
+      "count": 31,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 11,
+      "count": 13,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 14,
+      "count": 11,
       "error": ""
     },
     {
@@ -276,20 +276,20 @@
     {
       "name": "Địa danh Bệnh viện Sản Nhi tỉnh Gia Lai",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     }
   ],
   "successfulStrategyCount": 45,
   "candidateCount": 806,
-  "acceptedCount": 28,
-  "rejectedCount": 778,
+  "acceptedCount": 29,
+  "rejectedCount": 777,
   "rejectedReasons": {
-    "excluded:xay dung": 284,
-    "excluded:tu van": 228,
+    "excluded:xay dung": 286,
+    "excluded:tu van": 226,
     "insufficient-medical-context": 151,
     "excluded:sua chua": 28,
-    "excluded:xay lap": 21,
+    "excluded:xay lap": 20,
     "excluded:thuc pham": 18,
     "excluded:bao ve": 8,
     "excluded:cai tao": 7,
@@ -644,6 +644,20 @@
       ]
     },
     {
+      "notifyNo": "DC2600162328",
+      "name": "Mua sắm, lắp đặt bảng đèn Led, bảng thông tin, kệ sắt, các loại cửa, khung sắt và ống thông gió cho các khoa, phòng thuộc Bệnh viện Sản - Nhi tỉnh Gia Lai",
+      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
+      "accepted": true,
+      "score": 125,
+      "reason": "medical-investor+medical-drug-supply",
+      "matched": [
+        "benh vien",
+        "thuoc",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "IB2600623442",
       "name": "Mua sắm vật tư tiêu hao, hóa chất, sinh phẩm xét nghiệm miễn dịch phục vụ khám chữa bệnh theo hình thức mua sắm trực tiếp trong thời gian chờ kết quả đấu thầu của Bệnh viện Đa khoa Gia Lai.",
       "investor": "Bệnh viện Đa khoa Gia Lai",
@@ -763,6 +777,27 @@
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600616802",
+      "name": "Nâng cấp hệ thống cảnh báo và phát hiện sớm cháy rừng",
+      "investor": "Chi cục Kiểm lâm Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600622510",
+      "name": "SCL2027-XL/19: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZTA khu vực Kông Chro năm 2027",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
     {
       "notifyNo": "IB2600622214",
       "name": "27.12.HH Cung cấp cấu kiện gia công khu vực Đông Gia Lai",
@@ -1194,34 +1229,12 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "IB2600607032",
-      "name": "Gói thầu số: 46/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600606234",
-      "name": "Gói thầu số: 16/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1226,
-  "afterCount": 1226,
-  "newCount": 0,
+  "beforeCount": 1227,
+  "afterCount": 1228,
+  "newCount": 1,
   "filterStrategy": "unified-medical-scope-v24"
 }
