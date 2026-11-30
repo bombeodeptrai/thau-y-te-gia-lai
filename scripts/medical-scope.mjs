@@ -1,4 +1,4 @@
-export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v23";
+export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v24";
 
 // The public search index omits the goods table. Keep only substantiated item
 // names keyed by the official notice; never generate a tender from this table.
@@ -29,6 +29,7 @@ export function canonicalNotifyNo(value) {
 
 const HARD_EXCLUDED_TITLE_TERMS = [
   "xay lap", "xay dung", "cai tao", "sua chua", "tu van", "tham dinh",
+  "tham tra bao cao kinh te",
   "lap e hsmt", "danh gia e hsdt", "giam sat thi cong", "quan ly du an",
   "bao tri", "bao duong", "kiem dinh", "hieu chuan thiet bi dien",
   "suat an", "thuc pham", "bao ve", "ve sinh cong nghiep", "van phong pham",
