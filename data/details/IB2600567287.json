@@ -1,55 +1,130 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 3,
   "bidders": [
     {
-      "id": "216cc4f4-66b6-4e1f-8703-917fa0190796",
+      "id": "48633354-c99a-4617-854e-e16172cde7eb",
       "contractorCode": "vn0313255623",
-      "taxCode": "",
+      "taxCode": "0313255623",
       "contractorName": "CÔNG TY CỔ PHẦN THIẾT BỊ KỸ THUẬT V.T",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600426374",
       "lotName": "Bóng phát tia X (Dùng cho hệ thống CT Scanner 16 lát cắt / vòng quay)",
-      "bidPrice": 2179191700,
+      "bidPrice": 2293886000,
       "finalPrice": 2179191700,
-      "winningPrice": 0,
+      "winningPrice": 2179191700,
       "reason": "",
-      "submittedAt": "2026-10-29T09:07:14.012",
-      "models": []
+      "submittedAt": "2026-11-27T10:46:56.001",
+      "models": [
+        "AU200"
+      ]
     },
     {
-      "id": "54162e28-b93e-45b6-b65a-7863176651e1",
+      "id": "12287b45-692e-40fd-8d5b-229cc0262c0d",
       "contractorCode": "vn0302375372",
-      "taxCode": "",
+      "taxCode": "0302375372",
       "contractorName": "CÔNG TY TNHH KỸ THUẬT Y TẾ TOÀN DIỆN",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600426375",
       "lotName": "Bóng phát tia X (Dùng cho hệ thống CT Scanner 128 lát cắt/ vòng quay)",
-      "bidPrice": 3095500000,
+      "bidPrice": 2480000000,
       "finalPrice": 2480000000,
-      "winningPrice": 0,
+      "winningPrice": 2480000000,
       "reason": "",
-      "submittedAt": "2026-10-29T09:07:14.266",
-      "models": []
+      "submittedAt": "2026-11-27T10:46:56.001",
+      "models": [
+        "5826622HLST",
+        "D3187T"
+      ]
     },
     {
-      "id": "133a8aeb-49f7-4bf6-8623-8b3f1f7d4b59",
+      "id": "5c9a8099-8d21-4333-b97c-5b68f682640f",
       "contractorCode": "vn0302375372",
-      "taxCode": "",
+      "taxCode": "0302375372",
       "contractorName": "CÔNG TY TNHH KỸ THUẬT Y TẾ TOÀN DIỆN",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600426376",
       "lotName": "Bộ kẹp cáp tín hiệu của bộ thu nhận ảnh, chuyên dụng dành cho máy CT",
-      "bidPrice": 3095500000,
+      "bidPrice": 615500000,
       "finalPrice": 615500000,
-      "winningPrice": 0,
+      "winningPrice": 615500000,
       "reason": "",
-      "submittedAt": "2026-10-29T09:07:14.266",
-      "models": []
+      "submittedAt": "2026-11-27T10:46:56.001",
+      "models": [
+        "5826622HLST",
+        "D3187T"
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "538d4fd5-c2a9-435f-8e6e-8b58337d689d",
+      "name": "Bộ kẹp cáp tín hiệu của bộ thu nhận ảnh, chuyên dụng dành cho máy CT",
+      "model": "5826622HLST",
+      "brand": "Simple Clamp Replacement FRU kit for Halo-Saturn Detector",
+      "manufacturer": "GE Healthcare Japan corporation",
+      "origin": "Mỹ",
+      "manufactureYear": "Từ năm 2025 trở về sau",
+      "specification": "Chi tiết theo Phụ lục 03",
+      "unit": "Cái",
+      "quantity": 1,
+      "unitPrice": 615500000,
+      "amount": 615500000,
+      "contractorCode": "vn0302375372",
+      "winnerNames": [
+        "CÔNG TY TNHH KỸ THUẬT Y TẾ TOÀN DIỆN"
+      ],
+      "lotNo": "",
+      "decisionNo": "992/QĐ-BVUBĐN",
+      "decisionDate": "2026-11-27T10:46:54",
+      "resultPublishedDate": "2026-11-27T10:46:56"
+    },
+    {
+      "id": "02cc8219-85b6-43e7-a6ef-98504a0df2ff",
+      "name": "Bóng phát tia X (Dùng cho hệ thống CT Scanner 16 lát cắt / vòng quay)",
+      "model": "AU200",
+      "brand": "Chronos Imaging LLC",
+      "manufacturer": "Chronos Imaging LLC",
+      "origin": "USA",
+      "manufactureYear": "2026 trở về sau",
+      "specification": "Chi tiết theo Phụ lục 03",
+      "unit": "Cái",
+      "quantity": 1,
+      "unitPrice": 2179191700,
+      "amount": 2179191700,
+      "contractorCode": "vn0313255623",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN THIẾT BỊ KỸ THUẬT V.T"
+      ],
+      "lotNo": "",
+      "decisionNo": "992/QĐ-BVUBĐN",
+      "decisionDate": "2026-11-27T10:46:54",
+      "resultPublishedDate": "2026-11-27T10:46:56"
+    },
+    {
+      "id": "4d0ffbcb-96c1-491d-8277-6a2624e49550",
+      "name": "Bóng phát tia X (Dùng cho hệ thống CT Scanner 128 lát cắt/ vòng quay)",
+      "model": "D3187T",
+      "brand": "PERFORMIX 40 CJ64 GREEN TUBE UNIT WITH MOUNTING ASSEMBLY",
+      "manufacturer": "GE Be Private Ltd",
+      "origin": "Ấn Độ",
+      "manufactureYear": "Từ năm 2025 trở về sau",
+      "specification": "Chi tiết theo Phụ lục 03",
+      "unit": "Cái",
+      "quantity": 1,
+      "unitPrice": 2480000000,
+      "amount": 2480000000,
+      "contractorCode": "vn0302375372",
+      "winnerNames": [
+        "CÔNG TY TNHH KỸ THUẬT Y TẾ TOÀN DIỆN"
+      ],
+      "lotNo": "",
+      "decisionNo": "992/QĐ-BVUBĐN",
+      "decisionDate": "2026-11-27T10:46:54",
+      "resultPublishedDate": "2026-11-27T10:46:56"
+    }
+  ],
   "requirements": {
     "total": 3,
     "items": [
@@ -95,5 +170,5 @@
     "disclosure": "official-captcha-required"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-22T22:40:04.812Z"
+  "fetchedAt": "2026-11-30T00:45:13.149Z"
 }
