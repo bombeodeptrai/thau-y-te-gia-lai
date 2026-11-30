@@ -9,6 +9,14 @@ import {
 
 const hospital = "Bệnh viện Đa khoa tỉnh";
 
+test("IB2500277675: phân biệt thẩm tra báo cáo với mua thiết bị trong dự án", () => {
+  const project = "mua sắm trang thiết bị đào tạo ngành Điều dưỡng, Dược và Kỹ thuật Xét nghiệm Y học năm 2025";
+  const investor = "Trường Cao đẳng Y tế Bình Định";
+  assert.equal(isMedicalTender({ notifyNo: "IB2500277675", investor,
+    name: "Thẩm tra Báo cáo kinh tế - kỹ thuật thuộc công trình " + project }), false);
+  assert.equal(isMedicalTender({ investor, name: project }), true);
+});
+
 test("IB2600621134: accept patient linen purchases, not staff uniforms or laundry services", () => {
   const investorName = "Trung Tâm Y Tế Ayun Pa";
   const name = "Mua sắm đồ vải năm 2026 của Trung tâm Y tế Ayun Pa";
