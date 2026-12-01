@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-01T11:34:31.709Z",
+  "rescuedAt": "2026-12-01T15:05:04.161Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 175,
+      "count": 177,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 339,
+      "count": 330,
       "error": ""
     },
     {
@@ -102,7 +102,7 @@
     {
       "name": "Địa danh Đak Pơ",
       "success": true,
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 45,
+      "count": 44,
       "error": ""
     },
     {
@@ -228,13 +228,13 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 8,
+      "count": 7,
       "error": ""
     },
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 27,
+      "count": 22,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 765,
-  "acceptedCount": 28,
-  "rejectedCount": 737,
+  "candidateCount": 755,
+  "acceptedCount": 29,
+  "rejectedCount": 726,
   "rejectedReasons": {
     "excluded:xay dung": 254,
-    "excluded:tu van": 209,
-    "insufficient-medical-context": 161,
+    "excluded:tu van": 200,
+    "insufficient-medical-context": 159,
     "excluded:sua chua": 29,
     "excluded:xay lap": 18,
     "excluded:thuc pham": 17,
@@ -298,10 +298,9 @@
     "excluded:may tinh": 3,
     "excluded:bao tri": 3,
     "excluded:giam sat thi cong": 3,
+    "excluded:trang phuc": 3,
     "excluded:may in": 2,
     "excluded:cong nghe thong tin": 2,
-    "excluded:trang phuc": 2,
-    "excluded:tham tra bao cao kinh te": 2,
     "excluded:tu dien": 1,
     "excluded:kiem dinh": 1,
     "excluded:ve sinh cong nghiep": 1,
@@ -309,10 +308,24 @@
     "excluded:quan ly du an": 1,
     "excluded:in an": 1,
     "excluded:may phat dien": 1,
+    "excluded:tham tra bao cao kinh te": 1,
     "excluded:cay xanh": 1,
     "excluded:bao duong": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600625529",
+      "name": "Mua thuốc bổ trợ, thuốc tân dược luân lưu cơ số sẵn sàng chiến đấu",
+      "investor": "Quân đoàn 34",
+      "accepted": true,
+      "score": 100,
+      "reason": "explicit-medical-title",
+      "matched": [
+        "thuoc bo",
+        "thuoc",
+        "mua"
+      ]
+    },
     {
       "notifyNo": "IB2600620331",
       "name": "Gói thầu số 2: Mua sắm hóa chất y tế và sinh phẩm chẩn đoán invitro",
@@ -761,6 +774,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600624382",
+      "name": "Mua sắm xe ô tô phục vụ công tác chung của xã Đak Pơ",
+      "investor": "Văn phòng HĐND và UBND xã Đak Pơ",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "IB2600618261",
       "name": "Gói thầu XL-01: Thi công xây dựng công trình",
       "investor": "Ban chỉ huy bộ đội biên phòng tỉnh Gia Lai",
@@ -1199,25 +1224,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600616426",
-      "name": "SCL2027-XL/12: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa lớn đường dây hạ áp khu vực Phù Cát năm 2027",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua",
-        "duong day"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
   "beforeCount": 1230,
-  "afterCount": 1230,
-  "newCount": 0,
+  "afterCount": 1231,
+  "newCount": 1,
   "filterStrategy": "unified-medical-scope-v24"
 }
