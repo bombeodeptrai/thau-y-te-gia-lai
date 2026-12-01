@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-11-30T08:23:00.619Z",
+  "rescuedAt": "2026-12-01T02:03:27.353Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 333,
+      "count": 340,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 782,
+      "count": 797,
       "error": ""
     },
     {
@@ -138,7 +138,7 @@
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 18,
+      "count": 19,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 87,
+      "count": 90,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 54,
+      "count": 55,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 26,
+      "count": 25,
       "error": ""
     },
     {
@@ -276,33 +276,33 @@
     {
       "name": "Địa danh Bệnh viện Sản Nhi tỉnh Gia Lai",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1797,
-  "acceptedCount": 63,
-  "rejectedCount": 1734,
+  "candidateCount": 1818,
+  "acceptedCount": 64,
+  "rejectedCount": 1754,
   "rejectedReasons": {
-    "excluded:tu van": 529,
-    "excluded:xay dung": 516,
-    "insufficient-medical-context": 438,
+    "excluded:tu van": 534,
+    "excluded:xay dung": 517,
+    "insufficient-medical-context": 449,
     "excluded:xay lap": 71,
     "excluded:sua chua": 53,
     "excluded:thuc pham": 20,
-    "excluded:cai tao": 15,
+    "excluded:cai tao": 16,
+    "excluded:bao hiem": 11,
     "excluded:tham dinh": 11,
     "excluded:bao ve": 10,
-    "excluded:bao hiem": 10,
     "excluded:may tinh": 8,
     "excluded:bao tri": 7,
     "excluded:trang phuc": 6,
+    "excluded:cong nghe thong tin": 5,
     "excluded:giam sat thi cong": 5,
     "excluded:tham tra bao cao kinh te": 5,
     "excluded:may in": 4,
     "excluded:quan ly du an": 4,
-    "excluded:cong nghe thong tin": 4,
     "excluded:cay xanh": 3,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:chat thai": 2,
@@ -945,6 +945,82 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600623875",
+      "name": "10102608_ĐTRR_VTNet_XL2026: Thi công cải tạo nâng cấp hệ thống điện lưới cho trạm BTS năm 2026 tại tỉnh Gia Lai",
+      "investor": "TỔNG CÔNG TY MẠNG LƯỚI VIETTEL - CHI NHÁNH TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cai tao",
+      "matched": [
+        "cai tao"
+      ]
+    },
+    {
+      "notifyNo": "IB2600623750",
+      "name": "Bảo hiểm tài sản giai đoạn 2027 - 2029",
+      "investor": "TỔNG CÔNG TY CẢNG HÀNG KHÔNG VIỆT NAM - CTCP",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:bao hiem",
+      "matched": [
+        "bao hiem"
+      ]
+    },
+    {
+      "notifyNo": "IB2600622319",
+      "name": "G09-VN-CSCC_GL_1322.3: Tiến hành trồng rừng ngập mặn phân tán có mục tiêu với sự tham gia của phụ nữ, các tổ chức do phụ nữ lãnh đạo",
+      "investor": "Ban quản lý Dự án VN-CSCC Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600623231",
+      "name": "Mua sắm xi măng:Đường bê tông nông thôn trên địa bàn xã Ia Krái năm 2026",
+      "investor": "phòng nông nghiệp - hạ tầng xã Ia Krái",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600621898",
+      "name": "Gói thầu MS01: Mua sắm quần áo đồng phục và học phẩm",
+      "investor": "Trường Phổ thông nội trú tiểu học và trung học cơ sở Ia O",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600616802",
+      "name": "Nâng cấp hệ thống cảnh báo và phát hiện sớm cháy rừng",
+      "investor": "Chi cục Kiểm lâm Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600622510",
+      "name": "SCL2027-XL/19: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZTA khu vực Kông Chro năm 2027",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
       "notifyNo": "IB2600622214",
       "name": "27.12.HH Cung cấp cấu kiện gia công khu vực Đông Gia Lai",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
@@ -1324,78 +1400,6 @@
         "xay lap",
         "duong day",
         "tram bien ap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607530",
-      "name": "Gói thầu số 22/2027/XL: Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600610127",
-      "name": "Gói thầu 01/BH-2027: Bảo hiểm trong thời gian xây dựng các dự án năm 2027",
-      "investor": "CÔNG TY DỊCH VỤ ĐIỆN LỰC MIỀN TRUNG - CHI NHÁNH TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "bao hiem"
-      ]
-    },
-    {
-      "notifyNo": "IB2600613653",
-      "name": "Gói thầu số 58/2027/XL - Thi công, lắp đặt và cài đặt thiết bị công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600608121",
-      "name": "Gói thầu số 57/2027/XL - Thi công, lắp đặt và cài đặt thiết bị công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600617104",
-      "name": "Gói thầu số 5: Gia công in báo Thanh Niên năm 2027 tại Gia Lai",
-      "investor": "BÁO THANH NIÊN",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600607032",
-      "name": "Gói thầu số: 46/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600606234",
-      "name": "Gói thầu số: 16/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
       ]
     }
   ],
