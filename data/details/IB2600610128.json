@@ -1,9 +1,89 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 2,
+  "bidders": [
+    {
+      "id": "c7d20cd4-94ab-4ac2-a2d1-ce5576a6c19c",
+      "contractorCode": "vn0302375710",
+      "taxCode": "0302375710",
+      "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM VIỆT HÀ",
+      "status": "won",
+      "lotNo": "PP2600502302",
+      "lotName": "Allopurinol",
+      "bidPrice": 132250000,
+      "finalPrice": 132250000,
+      "winningPrice": 132250000,
+      "reason": "",
+      "submittedAt": "2026-11-30T17:27:10.137",
+      "models": [
+        "Milurit"
+      ]
+    },
+    {
+      "id": "a9e3b274-e59b-4233-89cc-d9e03da59abf",
+      "contractorCode": "vn0400102091",
+      "taxCode": "0400102091",
+      "contractorName": "CÔNG TY CỔ PHẦN DƯỢC DANAPHA",
+      "status": "won",
+      "lotNo": "PP2600502304",
+      "lotName": "Olanzapin",
+      "bidPrice": 65800000,
+      "finalPrice": 65800000,
+      "winningPrice": 65800000,
+      "reason": "",
+      "submittedAt": "2026-11-30T17:27:10.137",
+      "models": [
+        "Olanxol"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "085f34b8-1652-4817-af36-fb199877f0a6",
+      "name": "Allopurinol",
+      "model": "Milurit",
+      "brand": "Egis Pharmaceuticals Private Limited Company",
+      "manufacturer": "Egis Pharmaceuticals Private Limited Company",
+      "origin": "Hungary",
+      "manufactureYear": "-",
+      "specification": "Tên hoạt chất/ Tên thành phần của thuốc: Allopurinol;Nồng độ, hàm lượng:300mg;Đường dùng:Uống;Dạng bào chế:Viên nén ;Quy cách:Hộp 1 lọ 30 viên;Nhóm thuốc:Nhóm1;Hạn dùng (Tuổi thọ):36 tháng;GĐKLH hoặc GPNK:599110042026\n(VN-21853-19)",
+      "unit": "Viên",
+      "quantity": 46000,
+      "unitPrice": 2875,
+      "amount": 132250000,
+      "contractorCode": "vn0302375710",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM VIỆT HÀ"
+      ],
+      "lotNo": "",
+      "decisionNo": "601/QĐ-TTYT",
+      "decisionDate": "2026-11-30T17:27:09",
+      "resultPublishedDate": "2026-11-30T17:27:10"
+    },
+    {
+      "id": "a5e58242-ab80-4b2a-9a20-5999a52390f6",
+      "name": "Olanzapin",
+      "model": "Olanxol",
+      "brand": "Công ty Cổ phần Dược Danapha\n",
+      "manufacturer": "Công ty Cổ phần Dược Danapha\n",
+      "origin": "Việt Nam",
+      "manufactureYear": "-",
+      "specification": "Tên hoạt chất/ Tên thành phần của thuốc: Olanzapin;Nồng độ, hàm lượng:10mg;Đường dùng:Uống;Dạng bào chế:Viên nén bao phim ;Quy cách:Hộp 10 vỉ x 10 viên;Nhóm thuốc:Nhóm3;Hạn dùng (Tuổi thọ):36 tháng;GĐKLH hoặc GPNK:893110094623 (VD-26068-17)",
+      "unit": "Viên",
+      "quantity": 28000,
+      "unitPrice": 2350,
+      "amount": 65800000,
+      "contractorCode": "vn0400102091",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC DANAPHA "
+      ],
+      "lotNo": "",
+      "decisionNo": "601/QĐ-TTYT",
+      "decisionDate": "2026-11-30T17:27:09",
+      "resultPublishedDate": "2026-11-30T17:27:10"
+    }
+  ],
   "requirements": {
     "total": 4,
     "items": [
@@ -155,5 +235,5 @@
     "disclosure": "public-structured-hsmt"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-30T15:44:53.886Z"
+  "fetchedAt": "2026-12-01T07:02:57.249Z"
 }

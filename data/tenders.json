@@ -72,7 +72,7 @@
       "status": "open",
       "sourceStatus": "01",
       "statusForNotify": "",
-      "bidderCount": 0,
+      "bidderCount": null,
       "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-1-tbmt&id=1051bd2e-6ac1-4ed1-8e6e-8a15ba51b0ad&notifyId=1051bd2e-6ac1-4ed1-8e6e-8a15ba51b0ad&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600622133&planNo=PL2600413397&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=DTRR",
       "winnerNames": [],
       "winningPrice": 0,
@@ -84,9 +84,7 @@
       "loserDetails": [],
       "winningModels": [],
       "losingModels": [],
-      "losingModelDisclosure": "",
-      "sourceBidderCount": null,
-      "sourceStage": "official-public-search"
+      "losingModelDisclosure": ""
     },
     {
       "id": "IB2600623442",
@@ -6747,7 +6745,7 @@
         }
       ],
       "winningModels": [
-        "MD-U56 (OPI/ MET/ THC/ MDMA/AMP/ KET"
+        "MD-U56 (OPI/\nMET/\nTHC/\nMDMA/AMP/\nKET\n"
       ],
       "losingModels": [],
       "losingModelDisclosure": "Nguồn công khai chưa công bố",
@@ -8525,10 +8523,16 @@
       "decisionDate": "2026-11-30T17:27:09",
       "resultPublishedDate": "2026-11-30T17:27:10",
       "hasResult": true,
-      "participantNames": [],
+      "participantNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM VIỆT HÀ",
+        "CÔNG TY CỔ PHẦN DƯỢC DANAPHA"
+      ],
       "loserNames": [],
       "loserDetails": [],
-      "winningModels": [],
+      "winningModels": [
+        "Milurit",
+        "Olanxol"
+      ],
       "losingModels": [],
       "losingModelDisclosure": "",
       "sourceStage": "official-public-search",
@@ -10320,10 +10324,22 @@
       "decisionDate": "2026-11-30T19:30:19",
       "resultPublishedDate": "2026-11-30T19:30:21",
       "hasResult": true,
-      "participantNames": [],
+      "participantNames": [
+        "CÔNG TY CỔ PHẦN Y SINH ĐẠI XUÂN"
+      ],
       "loserNames": [],
       "loserDetails": [],
-      "winningModels": [],
+      "winningModels": [
+        ".",
+        "1009831011",
+        "TC130-100G",
+        "1046990500",
+        "TL1032-500ML",
+        "G5516-500ML",
+        "MB016-100G",
+        "H9636-25G",
+        "23400021"
+      ],
       "losingModels": [],
       "losingModelDisclosure": "",
       "sourceStage": "official-public-search",
@@ -623635,7 +623651,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-01T02:03:27.353Z",
+  "fetchedAt": "2026-12-01T07:03:05.226Z",
   "source": "muasamcong-public-api-central-region",
   "detailTenderCount": 5915,
   "regions": [
@@ -623755,11 +623771,11 @@
         "64"
       ],
       "tenderCount": 1227,
-      "bidderCount": 31248,
-      "equipmentCount": 19867,
+      "bidderCount": 31251,
+      "equipmentCount": 19878,
       "detailTenderCount": 1174,
       "coverageDays": 1095,
-      "fetchedAt": "2026-12-01T02:03:27.353Z",
+      "fetchedAt": "2026-12-01T07:03:05.226Z",
       "initialized": true,
       "source": "regional-scan"
     },
