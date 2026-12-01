@@ -1,6 +1,50 @@
 {
   "tenders": [
     {
+      "id": "DC2600164524",
+      "notifyId": "DC2600164524",
+      "bidId": "86aa214c-c971-40a4-a999-def41f4f0762",
+      "bidOpenId": "",
+      "inputResultId": "023ea655-2925-4ddd-b92c-dc791a4baba7",
+      "bidForm": "CDTRG",
+      "processApply": "LDT",
+      "stepCode": "notify-contractor-step-4-kqlcnt",
+      "notifyNo": "DC2600164524",
+      "name": "Dịch vụ sửa chữa cửa lùa phòng X-quang",
+      "regionSlug": "gia-lai",
+      "region": "Gia Lai",
+      "provinceCodes": [
+        "52",
+        "64"
+      ],
+      "investor": "Trung Tâm Y Tế Ayun Pa",
+      "location": "Gia Lai",
+      "closeDate": "2026-12-01T17:33:17.35",
+      "publicDate": "2026-12-01T17:33:15",
+      "price": 17580000,
+      "category": "Thiết bị y tế",
+      "status": "awarded",
+      "sourceStatus": "IS_PUBLISH",
+      "statusForNotify": "CNTTT",
+      "bidderCount": 0,
+      "sourceBidderCount": 0,
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/home",
+      "winnerNames": [
+        "CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN HUỲNH VÂN GIA LAI"
+      ],
+      "winningPrice": 17580000,
+      "decisionDate": "2026-12-01T23:59:59",
+      "resultPublishedDate": "2026-12-01T17:33:15",
+      "hasResult": true,
+      "participantNames": [],
+      "loserNames": [],
+      "loserDetails": [],
+      "winningModels": [],
+      "losingModels": [],
+      "losingModelDisclosure": "",
+      "sourceStage": "official-public-search"
+    },
+    {
       "id": "44d3aabb-fc27-4e11-9254-01458dceffaa",
       "notifyId": "44d3aabb-fc27-4e11-9254-01458dceffaa",
       "bidId": "efa65a87-4167-40ea-833b-7fd3a7bca754",
@@ -3125,7 +3169,7 @@
       "publicDate": "2026-11-23T20:15:51.16",
       "price": 622891958,
       "category": "Vật tư & hóa chất",
-      "status": "open",
+      "status": "urgent",
       "sourceStatus": "01",
       "statusForNotify": "",
       "bidderCount": 0,
@@ -3167,7 +3211,7 @@
       "publicDate": "2026-11-23T20:14:58.587",
       "price": 150648840,
       "category": "Vật tư & hóa chất",
-      "status": "open",
+      "status": "urgent",
       "sourceStatus": "01",
       "statusForNotify": "",
       "bidderCount": 0,
@@ -623737,9 +623781,9 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-01T09:35:51.438Z",
+  "fetchedAt": "2026-12-01T10:49:36.716Z",
   "source": "muasamcong-public-api-central-region",
-  "detailTenderCount": 5917,
+  "detailTenderCount": 5918,
   "regions": [
     {
       "slug": "thanh-hoa",
@@ -623856,12 +623900,12 @@
         "52",
         "64"
       ],
-      "tenderCount": 1229,
+      "tenderCount": 1230,
       "bidderCount": 31251,
       "equipmentCount": 19878,
-      "detailTenderCount": 1176,
+      "detailTenderCount": 1177,
       "coverageDays": 1095,
-      "fetchedAt": "2026-12-01T09:35:51.438Z",
+      "fetchedAt": "2026-12-01T10:49:36.716Z",
       "initialized": true,
       "source": "regional-scan"
     },
@@ -623920,6 +623964,6 @@
     "strategy": "merged-current-central-region-provinces",
     "configuredRegionCount": 11,
     "initializedRegionCount": 11,
-    "scannedTenderCount": 6070
+    "scannedTenderCount": 6071
   }
 }

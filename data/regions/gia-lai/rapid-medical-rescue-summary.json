@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-01T09:35:51.438Z",
+  "rescuedAt": "2026-12-01T10:49:36.716Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,19 +12,19 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 178,
+      "count": 175,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 340,
+      "count": 337,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 22,
+      "count": 18,
       "error": ""
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "Địa danh Ayun Pa",
       "success": true,
-      "count": 15,
+      "count": 7,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 48,
+      "count": 47,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 38,
+      "count": 39,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 39,
+      "count": 37,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 9,
+      "count": 8,
       "error": ""
     },
     {
@@ -281,26 +281,26 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 774,
-  "acceptedCount": 27,
-  "rejectedCount": 747,
+  "candidateCount": 761,
+  "acceptedCount": 28,
+  "rejectedCount": 733,
   "rejectedReasons": {
-    "excluded:xay dung": 250,
-    "excluded:tu van": 215,
-    "insufficient-medical-context": 166,
-    "excluded:sua chua": 28,
-    "excluded:xay lap": 22,
+    "excluded:xay dung": 252,
+    "excluded:tu van": 207,
+    "insufficient-medical-context": 161,
+    "excluded:sua chua": 29,
+    "excluded:xay lap": 18,
     "excluded:thuc pham": 17,
     "excluded:cai tao": 8,
-    "excluded:bao ve": 7,
+    "excluded:bao ve": 6,
     "excluded:bao hiem": 5,
     "excluded:tham dinh": 4,
     "excluded:may tinh": 3,
+    "excluded:bao tri": 3,
     "excluded:giam sat thi cong": 3,
     "excluded:may in": 2,
     "excluded:cong nghe thong tin": 2,
     "excluded:trang phuc": 2,
-    "excluded:bao tri": 2,
     "excluded:tham tra bao cao kinh te": 2,
     "excluded:tu dien": 1,
     "excluded:kiem dinh": 1,
@@ -735,6 +735,19 @@
       ]
     },
     {
+      "notifyNo": "DC2600164524",
+      "name": "Dịch vụ sửa chữa cửa lùa phòng X-quang",
+      "investor": "Trung Tâm Y Tế Ayun Pa",
+      "accepted": true,
+      "score": 215,
+      "reason": "explicit-medical-title+medical-equipment-service+medical-investor",
+      "matched": [
+        "x quang",
+        "trung tam y te",
+        "sua chua"
+      ]
+    },
+    {
       "notifyNo": "DC2600157304",
       "name": "May trang phục y tế và đồ vải tại Trung tâm Y tế An Lão năm 2026",
       "investor": "Trung tâm Y tế An Lão",
@@ -747,6 +760,18 @@
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600625292",
+      "name": "Mua sắm xi măng phục vụ Chương trình bê tông hóa giao thông nông thôn năm 2026 trên địa bàn xã Bờ Ngoong",
+      "investor": "Ban quản lý xã Bờ Ngoong",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600624507",
       "name": "Gói thầu số 1: Thuê phần mềm Quản lý Bệnh viện (HIS, LIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (RIS/PACS)",
@@ -1189,23 +1214,12 @@
         "sua chua",
         "duong day"
       ]
-    },
-    {
-      "notifyNo": "IB2600620176",
-      "name": "Cung cấp xi măng thực hiện Chương trình Bê tông hóa giao thông nông thôn và Kiên cố hóa kênh mương trên địa bàn phường Bình Định năm 2026",
-      "investor": "Ban quản lý phường Bình Định",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
   "beforeCount": 1229,
-  "afterCount": 1229,
-  "newCount": 0,
+  "afterCount": 1230,
+  "newCount": 1,
   "filterStrategy": "unified-medical-scope-v24"
 }
