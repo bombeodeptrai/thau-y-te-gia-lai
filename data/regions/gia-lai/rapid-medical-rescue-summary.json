@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-02T03:20:09.547Z",
+  "rescuedAt": "2026-12-02T04:04:43.025Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 175,
+      "count": 173,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 331,
+      "count": 325,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 27,
+      "count": 26,
       "error": ""
     },
     {
@@ -114,13 +114,13 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 23,
+      "count": 22,
       "error": ""
     },
     {
       "name": "Địa danh Ia Grai",
       "success": true,
-      "count": 11,
+      "count": 10,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 45,
+      "count": 47,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 45,
+      "count": 46,
       "error": ""
     },
     {
@@ -281,16 +281,16 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 759,
-  "acceptedCount": 32,
-  "rejectedCount": 727,
+  "candidateCount": 753,
+  "acceptedCount": 31,
+  "rejectedCount": 722,
   "rejectedReasons": {
-    "excluded:xay dung": 254,
-    "excluded:tu van": 206,
-    "insufficient-medical-context": 157,
+    "excluded:xay dung": 256,
+    "excluded:tu van": 205,
+    "insufficient-medical-context": 154,
     "excluded:sua chua": 28,
     "excluded:thuc pham": 17,
-    "excluded:xay lap": 17,
+    "excluded:xay lap": 16,
     "excluded:cai tao": 8,
     "excluded:bao hiem": 5,
     "excluded:bao ve": 5,
@@ -303,9 +303,7 @@
     "excluded:cong nghe thong tin": 2,
     "excluded:tu dien": 1,
     "excluded:kiem dinh": 1,
-    "excluded:ve sinh cong nghiep": 1,
     "excluded:xang dau": 1,
-    "excluded:quan ly du an": 1,
     "excluded:in an": 1,
     "excluded:may phat dien": 1,
     "excluded:tham tra bao cao kinh te": 1,
@@ -671,20 +669,6 @@
         "khi dung trong y te",
         "benh vien",
         "da khoa",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600613795",
-      "name": "Mua sắm Que test nhanh ma túy 6 chân phục vụ Chương trình MTQG phòng, chống ma túy năm 2026 khu vực phía Tây tỉnh Gia Lai",
-      "investor": "BỆNH VIỆN TÂM THẦN KINH PLEIKU",
-      "accepted": true,
-      "score": 135,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "test nhanh",
-        "benh vien",
         "mua",
         "mua sam"
       ]
@@ -1277,8 +1261,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1234,
+  "beforeCount": 1235,
   "afterCount": 1235,
-  "newCount": 1,
+  "newCount": 0,
   "filterStrategy": "unified-medical-scope-v24"
 }
