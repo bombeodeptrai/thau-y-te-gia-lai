@@ -1,55 +1,113 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 3,
   "bidders": [
     {
-      "id": "31c85b46-3e61-41c7-83b7-863578e9fcef",
+      "id": "e7d714c2-7898-4a76-a70e-9d1bc7918ddc",
       "contractorCode": "vn3301378577",
-      "taxCode": "",
+      "taxCode": "3301378577",
       "contractorName": "CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ DỊCH VỤ THỊNH AN PHƯỚC",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2600921193",
       "lotName": "Mua khí y tế năm 2026-2027",
       "bidPrice": 124250000,
       "finalPrice": 124250000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-11-04T09:08:40.977",
+      "reason": "Không xếp hạng 1",
+      "submittedAt": "2026-11-30T15:13:24.476",
       "models": []
     },
     {
-      "id": "7adddc26-c25e-4e4d-a2f9-9480dc69d354",
+      "id": "1659613d-1233-436b-8c21-025a97e23132",
       "contractorCode": "vn2901952456",
-      "taxCode": "",
+      "taxCode": "2901952456",
       "contractorName": "CÔNG TY TNHH OXY TỨ HẠ",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2600921193",
       "lotName": "Mua khí y tế năm 2026-2027",
       "bidPrice": 150300000,
       "finalPrice": 150300000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-11-04T09:08:41.175",
+      "reason": "Không xếp hạng 1",
+      "submittedAt": "2026-11-30T15:13:24.476",
       "models": []
     },
     {
-      "id": "b14d4169-40f0-45ec-afb3-38045875375c",
+      "id": "44aee5ae-8380-46ca-80df-eb194cc14367",
       "contractorCode": "vn3301584227",
-      "taxCode": "",
+      "taxCode": "3301584227",
       "contractorName": "CÔNG TY TNHH MỘT THÀNH VIÊN DỊCH VỤ THƯƠNG MẠI HÀ PHÚ",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2600921193",
       "lotName": "Mua khí y tế năm 2026-2027",
       "bidPrice": 123675000,
       "finalPrice": 123675000,
-      "winningPrice": 0,
+      "winningPrice": 123675000,
       "reason": "",
-      "submittedAt": "2026-11-04T09:08:41.344",
+      "submittedAt": "2026-11-30T15:13:24.476",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "c9418cd5-8035-4581-aee1-f5b1d3f3f357",
+      "name": "Khí Oxy y tế (40 lít)",
+      "model": "Oxy",
+      "brand": "Oxy",
+      "manufacturer": "Công ty Cổ Phần Shian Yun",
+      "origin": "Việt Nam",
+      "manufactureYear": "Từ năm 2026 trở đi",
+      "specification": "Khí oxy sử dụng trong y tế. Độ tinh khiết >= 99,5% và nạp trong bình 40 lít, áp suất nạp là 150bar, áp suất sử dụng là 135bar. Đóng trong bình thép chịu áp lực đã được kiểm định",
+      "unit": "Bình",
+      "quantity": 3000,
+      "unitPrice": 39500,
+      "winnerNames": [
+        "CÔNG TY TNHH MỘT THÀNH VIÊN DỊCH VỤ THƯƠNG MẠI HÀ PHÚ"
+      ],
+      "decisionNo": "437/QĐ-TTYT",
+      "decisionDate": "2026-11-30T15:13:23",
+      "resultPublishedDate": "2026-11-30T15:13:24"
+    },
+    {
+      "id": "74a9141c-720c-469e-a0f8-5b5bb540a498",
+      "name": "Khí Oxy y tế (10 lít)",
+      "model": "Oxy",
+      "brand": "Oxy",
+      "manufacturer": "Công ty Cổ Phần Shian Yun",
+      "origin": "Việt Nam",
+      "manufactureYear": "Từ năm 2026 trở đi",
+      "specification": "Khí oxy sử dụng trong y tế. Độ tinh khiết >= 99,5% và nạp trong bình 10 lít, áp suất nạp là 150bar, áp suất sử dụng là 135bar. Đóng trong bình thép chịu áp lực đã được kiểm định",
+      "unit": "Bình",
+      "quantity": 200,
+      "unitPrice": 24500,
+      "winnerNames": [
+        "CÔNG TY TNHH MỘT THÀNH VIÊN DỊCH VỤ THƯƠNG MẠI HÀ PHÚ"
+      ],
+      "decisionNo": "437/QĐ-TTYT",
+      "decisionDate": "2026-11-30T15:13:23",
+      "resultPublishedDate": "2026-11-30T15:13:24"
+    },
+    {
+      "id": "17584ddd-3d00-4c52-8c74-ee74539ac2f1",
+      "name": "Khí CO2 y tế (10 lít)",
+      "model": "CO2",
+      "brand": "CO2",
+      "manufacturer": "Công ty TNHH Oxygen Tuấn Anh-Gia Lai",
+      "origin": "Việt Nam",
+      "manufactureYear": "Từ năm 2026 trở đi",
+      "specification": "Sử dụng trong phẩu thuật nội soi. Độ tinh khiết 99,6%.",
+      "unit": "Bình",
+      "quantity": 5,
+      "unitPrice": 55000,
+      "winnerNames": [
+        "CÔNG TY TNHH MỘT THÀNH VIÊN DỊCH VỤ THƯƠNG MẠI HÀ PHÚ"
+      ],
+      "decisionNo": "437/QĐ-TTYT",
+      "decisionDate": "2026-11-30T15:13:23",
+      "resultPublishedDate": "2026-11-30T15:13:24"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -74,6 +132,6 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-11-30T00:43:51.490Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-02T05:45:37.579Z"
 }
