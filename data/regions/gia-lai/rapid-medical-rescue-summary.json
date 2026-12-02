@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-01T15:50:25.094Z",
+  "rescuedAt": "2026-12-02T02:35:49.835Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 177,
+      "count": 176,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 330,
+      "count": 328,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 28,
+      "count": 27,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 6,
+      "count": 9,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 47,
+      "count": 44,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 41,
+      "count": 53,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 44,
+      "count": 45,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 37,
+      "count": 31,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 22,
+      "count": 18,
       "error": ""
     },
     {
@@ -282,18 +282,18 @@
   ],
   "successfulStrategyCount": 45,
   "candidateCount": 755,
-  "acceptedCount": 29,
-  "rejectedCount": 726,
+  "acceptedCount": 31,
+  "rejectedCount": 724,
   "rejectedReasons": {
-    "excluded:xay dung": 254,
-    "excluded:tu van": 200,
+    "excluded:xay dung": 250,
+    "excluded:tu van": 205,
     "insufficient-medical-context": 159,
-    "excluded:sua chua": 29,
-    "excluded:xay lap": 18,
+    "excluded:sua chua": 28,
     "excluded:thuc pham": 17,
+    "excluded:xay lap": 17,
     "excluded:cai tao": 8,
-    "excluded:bao ve": 6,
     "excluded:bao hiem": 5,
+    "excluded:bao ve": 5,
     "excluded:tham dinh": 4,
     "excluded:may tinh": 3,
     "excluded:bao tri": 3,
@@ -313,6 +313,40 @@
     "excluded:bao duong": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600625055",
+      "name": "Mua sắm hóa chất, sinh phẩm chẩn đoán in vitro",
+      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "sinh pham chan doan",
+        "chan doan in vitro",
+        "trung tam y te",
+        "hoa chat",
+        "sinh pham",
+        "chan doan",
+        "in vitro",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600624918",
+      "name": "Mua sắm vật tư y tế, công cụ, dụng cụ",
+      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "trung tam y te",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600625529",
       "name": "Mua thuốc bổ trợ, thuốc tân dược luân lưu cơ số sẵn sàng chiến đấu",
@@ -774,6 +808,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600615461",
+      "name": "SCL2027-XL/01: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZHA khu vực Ia Grai năm 2027",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
       "notifyNo": "IB2600624382",
       "name": "Mua sắm xe ô tô phục vụ công tác chung của xã Đak Pơ",
       "investor": "Văn phòng HĐND và UBND xã Đak Pơ",
@@ -1213,23 +1259,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600620274",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT chuyên Hùng Vương, hạng mục: Ký túc xá và các hạng mục phụ.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1231,
-  "afterCount": 1231,
-  "newCount": 0,
+  "beforeCount": 1232,
+  "afterCount": 1234,
+  "newCount": 2,
   "filterStrategy": "unified-medical-scope-v24"
 }
