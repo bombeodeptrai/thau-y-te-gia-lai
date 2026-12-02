@@ -437,6 +437,12 @@ test("không nhận thùng rác sinh hoạt nếu không có ngữ cảnh y tế
   assert.equal(result.accepted, false, result.reason);
 });
 
+test("IB2600625212: phân biệt dịch vụ xử lý chất thải và vật tư thu gom", () => {
+  const classify = name => classifyMedicalTender({ name, investor: "Trung tâm Y tế Quy Nhơn" });
+  assert.equal(classify("Cung cấp dịch vụ thu gom, vận chuyển và xử lý chất thải y tế nguy hại").accepted, false);
+  assert.equal(classify("Mua túi thu gom chất thải y tế").accepted, true);
+});
+
 test("không nhận hộp chứa vật sắc nhọn của đơn vị ngoài y tế", () => {
   const result = classifyMedicalTender({
     bidName: ["Mua hộp chứa vật sắc nhọn cho xưởng cơ khí"],

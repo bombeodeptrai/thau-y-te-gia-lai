@@ -1,4 +1,4 @@
-export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v24";
+export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v25";
 
 // The public search index omits the goods table. Keep only substantiated item
 // names keyed by the official notice; never generate a tender from this table.
@@ -222,6 +222,13 @@ export function classifyMedicalTender(item) {
   const contextualSupply = matchedTerms(title, MEDICAL_CONTEXT_SUPPLY_TERMS);
   const medicalWasteTitle = matchedTerms(title, MEDICAL_WASTE_TITLE_TERMS);
   const explicitMedicalWaste = matchedTerms(title, EXPLICIT_MEDICAL_WASTE_TERMS);
+  // Collecting or disposing of waste is not a purchase of medical supplies.
+  // Preserve tenders that actually name collection supplies or equipment.
+  const wasteOperationsOnly = /\b(?:thu gom|van chuyen|xu ly) (?:rac|chat) thai y te\b/.test(title)
+    && !matchedTerms(title, ["tui", "bao bi", "bi nhua", "thung", "hop", "xe day", "thiet bi", "he thong", "may", "lo dot", "vat tu", "hoa chat"]).length;
+  if (wasteOperationsOnly) {
+    return { accepted: false, category: "", score: -100, reason: "excluded:waste-operations", matched: explicitMedicalWaste };
+  }
   const medicalDrugTitle = matchedTerms(title, MEDICAL_DRUG_TITLE_TERMS);
   const medicalDrugSupply = medicalInvestor.length > 0 && medicalDrugTitle.length > 0;
   const medicalWaste = medicalWasteTitle.length > 0
