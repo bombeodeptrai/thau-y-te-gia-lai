@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-02T02:35:49.835Z",
+  "rescuedAt": "2026-12-02T03:20:09.547Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 176,
+      "count": 175,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 328,
+      "count": 331,
       "error": ""
     },
     {
@@ -90,7 +90,7 @@
     {
       "name": "Địa danh Đak Đoa",
       "success": true,
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -102,7 +102,7 @@
     {
       "name": "Địa danh Đak Pơ",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 44,
+      "count": 45,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 53,
+      "count": 54,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 28,
+      "count": 27,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 755,
-  "acceptedCount": 31,
-  "rejectedCount": 724,
+  "candidateCount": 759,
+  "acceptedCount": 32,
+  "rejectedCount": 727,
   "rejectedReasons": {
-    "excluded:xay dung": 250,
-    "excluded:tu van": 205,
-    "insufficient-medical-context": 159,
+    "excluded:xay dung": 254,
+    "excluded:tu van": 206,
+    "insufficient-medical-context": 157,
     "excluded:sua chua": 28,
     "excluded:thuc pham": 17,
     "excluded:xay lap": 17,
@@ -313,6 +313,20 @@
     "excluded:bao duong": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600625212",
+      "name": "Cung cấp dịch vụ thu gom, vận chuyển và xử lý chất thải y tế nguy hại tại 2 cơ sở của Viện Sốt rét - Ký sinh trùng - Côn trùng Quy Nhơn năm 2027",
+      "investor": "Viện Sốt rét - Ký sinh trùng - Côn trùng Quy Nhơn",
+      "accepted": true,
+      "score": 125,
+      "reason": "medical-investor+medical-waste-supply",
+      "matched": [
+        "vien sot ret",
+        "ky sinh trung con trung",
+        "chat thai y te",
+        "cung cap"
+      ]
+    },
     {
       "notifyNo": "IB2600625055",
       "name": "Mua sắm hóa chất, sinh phẩm chẩn đoán in vitro",
@@ -1263,8 +1277,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1232,
-  "afterCount": 1234,
-  "newCount": 2,
+  "beforeCount": 1234,
+  "afterCount": 1235,
+  "newCount": 1,
   "filterStrategy": "unified-medical-scope-v24"
 }
