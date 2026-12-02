@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-02T06:09:00.103Z",
+  "rescuedAt": "2026-12-02T09:49:57.052Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,25 +12,25 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 174,
+      "count": 172,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 324,
+      "count": 316,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 18,
+      "count": 16,
       "error": ""
     },
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 26,
+      "count": 25,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 9,
+      "count": 10,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 9,
+      "count": 8,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 22,
+      "count": 24,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 47,
+      "count": 51,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 54,
+      "count": 59,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 47,
+      "count": 48,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 31,
+      "count": 24,
       "error": ""
     },
     {
@@ -281,37 +281,51 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 763,
-  "acceptedCount": 38,
-  "rejectedCount": 725,
+  "candidateCount": 765,
+  "acceptedCount": 37,
+  "rejectedCount": 728,
   "rejectedReasons": {
-    "excluded:xay dung": 258,
-    "excluded:tu van": 205,
-    "insufficient-medical-context": 154,
-    "excluded:sua chua": 28,
+    "excluded:xay dung": 259,
+    "excluded:tu van": 208,
+    "insufficient-medical-context": 155,
+    "excluded:sua chua": 27,
     "excluded:thuc pham": 17,
-    "excluded:xay lap": 16,
+    "excluded:xay lap": 17,
     "excluded:cai tao": 8,
-    "excluded:bao hiem": 5,
     "excluded:bao ve": 5,
+    "excluded:bao hiem": 5,
     "excluded:tham dinh": 4,
+    "excluded:cong nghe thong tin": 3,
     "excluded:may tinh": 3,
     "excluded:bao tri": 3,
     "excluded:giam sat thi cong": 3,
     "excluded:trang phuc": 3,
-    "excluded:may in": 2,
-    "excluded:cong nghe thong tin": 2,
     "excluded:waste-operations": 1,
     "excluded:tu dien": 1,
-    "excluded:kiem dinh": 1,
+    "excluded:may in": 1,
     "excluded:xang dau": 1,
     "excluded:in an": 1,
-    "excluded:may phat dien": 1,
     "excluded:tham tra bao cao kinh te": 1,
     "excluded:cay xanh": 1,
     "excluded:bao duong": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600613556",
+      "name": "Gói thầu số 1: Mua kim tiêm và các vật tư y tế khác",
+      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "kim tiem",
+        "benh vien",
+        "da khoa",
+        "vat tu",
+        "mua"
+      ]
+    },
     {
       "notifyNo": "IB2600625055",
       "name": "Mua sắm hóa chất, sinh phẩm chẩn đoán in vitro",
@@ -490,22 +504,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600613556",
-      "name": "Gói thầu số 1: Mua kim tiêm và các vật tư y tế khác",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "kim tiem",
-        "benh vien",
-        "da khoa",
-        "vat tu",
-        "mua"
-      ]
-    },
-    {
       "notifyNo": "IB2600620191",
       "name": "Gói thầu số 1: Sửa chữa Thiết bị y tế năm 2026",
       "investor": "TRUNG TÂM Y TẾ PLEIKU",
@@ -643,21 +641,6 @@
         "o dau ra khi oxy",
         "o dau ra khi nen",
         "o dau ra khi hut"
-      ]
-    },
-    {
-      "notifyNo": "IB2600610823",
-      "name": "Mua sắm khí dùng trong y tế",
-      "investor": "Bệnh viện Đa khoa Gia Lai",
-      "accepted": true,
-      "score": 135,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "khi dung trong y te",
-        "benh vien",
-        "da khoa",
-        "mua",
-        "mua sam"
       ]
     },
     {
@@ -905,6 +888,82 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600625402",
+      "name": "Thuê dịch vụ công nghệ thông tin “ duy trì trung tâm giám sát an toàn thông tin mạng (SOC) theo mô hình 4 lớp” phục vụ đảm bảo an toàn thông tin cho Trung tâm tích hợp dữ liệu của tỉnh.",
+      "investor": "Trung tâm Chuyển đổi số",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cong nghe thong tin",
+      "matched": [
+        "cong nghe thong tin"
+      ]
+    },
+    {
+      "notifyNo": "IB2600620411",
+      "name": "SCL2027-XL/17: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZHA& TBA khu vực An Khê năm 2027",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600625778",
+      "name": "Thi công xây dựng công trình",
+      "investor": "Trung tâm cung ứng dịch vụ công xã Gào",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600624587",
+      "name": "Thi công xây dựng công trình",
+      "investor": "Ban Quản lý phường Quy Nhơn",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600625772",
+      "name": "Trang bị hợp bộ thí nghiệm rơ le bảo vệ",
+      "investor": "CÔNG TY THUỶ ĐIỆN IALY - CHI NHÁNH TẬP ĐOÀN ĐIỆN LỰC VIỆT NAM",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:bao ve",
+      "matched": [
+        "bao ve"
+      ]
+    },
+    {
+      "notifyNo": "IB2600624259",
+      "name": "Gói thầu số 27.2026.TĐAK: Cung cấp, lắp đặt Sửa chữa, thay thế thiết bị tại các trạm cảnh báo lũ hạ du đập tràn An Khê- Ka Nak",
+      "investor": "Ban Quản lý dự án EVNGENCO2- Chi nhánh Tổng công ty phát điện 2",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:sua chua",
+      "matched": [
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600625732",
+      "name": "Thuê tài liệu Bồi dưỡng thường xuyên cán bộ quản lý giáo dục, giáo viên",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "IB2600625871",
       "name": "Hỗ trợ giá giống vụ Đông xuân 2026-2027 trên địa bàn phường Hoài Nhơn Bắc",
       "investor": "Phòng kinh tế hạ tầng & Đô thị Phường Hoài Nhơn Bắc",
@@ -1127,18 +1186,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600620411",
-      "name": "SCL2027-XL/17: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZHA& TBA khu vực An Khê năm 2027",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua"
-      ]
-    },
-    {
       "notifyNo": "IB2600621073",
       "name": "SCL2027-XL/18: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZTA khu vực An Khê năm 2027",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
@@ -1285,74 +1332,6 @@
         "cung cap",
         "kham benh",
         "chua benh"
-      ]
-    },
-    {
-      "notifyNo": "IB2600617937",
-      "name": "Gói thầu số 03: Mua xe ô tô 7 chỗ 2 cầu phục vụ công tác chung",
-      "investor": "Ban Tổ chức Tỉnh uỷ Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600609055",
-      "name": "Thuê phần mềm Quản lý Bệnh viện (HIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (PACS) tại Bệnh viện Y dược cổ truyền và Phục hồi chức năng Pleiku",
-      "investor": "BỆNH VIỆN Y DƯỢC CỔ TRUYỀN VÀ PHỤC HỒI CHỨC NĂNG PLEIKU",
-      "accepted": false,
-      "score": 90,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "benh vien",
-        "y duoc",
-        "chan doan"
-      ]
-    },
-    {
-      "notifyNo": "IB2600621068",
-      "name": "Cung cấp và lắp đặt bơm thủy lực cho xe cẩu Kobelco XC-25 và XC-28",
-      "investor": "Công ty Cổ phần Cảng Quy Nhơn",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600621050",
-      "name": "Cung cấp 02 Máy đào thủy lực bánh xích dung tích gầu 0,8-1m3",
-      "investor": "Công ty Cổ phần Cảng Quy Nhơn",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600611662",
-      "name": "SCL2027-15: Cung cấp VTTB sửa chữa hệ thống phân phối nguồn tự dùng xoay chiều gian máy Nhà máy Thủy điện Ialy",
-      "investor": "CÔNG TY THUỶ ĐIỆN IALY - CHI NHÁNH TẬP ĐOÀN ĐIỆN LỰC VIỆT NAM",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600618674",
-      "name": "Tư vấn khảo sát, lập báo cáo nghiên cứu khả thi ĐTXD",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
       ]
     }
   ],
