@@ -69,6 +69,15 @@ test("tổng hợp không báo Sheet khỏe chỉ vì dữ liệu nguồn đã k
   assert.equal(rows[0][9], "Sheet chưa đồng bộ hoặc đã trễ");
 });
 
+test("không coi 1228 gói đã ghi là đồng bộ đủ khi nguồn tăng lên 1230", () => {
+  const ctx = {};
+  vm.runInNewContext(source, ctx);
+  const coverage = { slug: "gia-lai", initialized: true, tenderCount: 1230 };
+  for (const [count, pending] of [[null, true], ["1228", true], ["1230", false]]) {
+    assert.equal(ctx.mtGiaLaiCountPending_({ getProperty: () => count }, coverage), pending);
+  }
+});
+
 test("cài trigger riêng để Gia Lai tiếp tục tự đồng bộ sau lần khởi tạo", () => {
   assert.match(
     source,
