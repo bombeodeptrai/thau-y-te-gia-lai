@@ -83,7 +83,8 @@ function syncMienTrungSheets() {
     // trigger bị Google xóa. Trigger xoay vòng sẽ tự cứu Gia Lai khi dữ liệu
     // chi tiết đã quá 90 phút chưa được ghi, thay vì chỉ làm mới hàng tổng hợp.
     const defaultLastSync = properties.getProperty(MT_LAST_SYNC_PREFIX + MT_DEFAULT_REGION_SLUG);
-    if (defaultRegion && mtRegionSyncIsStale_(defaultLastSync, Date.now())) {
+    const defaultCoverage = (metadata.coverage.regions || []).find(function(item) { return item.slug === MT_DEFAULT_REGION_SLUG; });
+    if (defaultRegion && (mtRegionSyncIsStale_(defaultLastSync, Date.now()) || mtGiaLaiCountPending_(properties, defaultCoverage))) {
       mtSyncRegion_(ss, defaultRegion);
     }
     mtWriteSummary_(ss, metadata.regions, metadata.coverage, metadata.fetchedAt);
@@ -105,6 +106,12 @@ function syncMienTrungSheets() {
       7
     );
   });
+}
+
+function mtGiaLaiCountPending_(properties, item) {
+  if (!item || item.slug !== MT_DEFAULT_REGION_SLUG || !item.initialized) return false;
+  const written = properties.getProperty("MT_GIA_LAI_WRITTEN_COUNT");
+  return written == null || String(item.tenderCount) !== written;
 }
 
 function mtRegionSyncIsStale_(lastSyncValue, nowMs) {
@@ -171,6 +178,9 @@ function mtSyncRegion_(ss, region) {
   mtWriteBidderSheet_(ss, region, bidderPayload.bidders || [], fetchedAt);
   mtWriteEquipmentSheet_(ss, region, equipmentPayload.equipment || [], fetchedAt);
   mtRepairGiaLaiLegacyView_(ss, region);
+  if (region.slug === MT_DEFAULT_REGION_SLUG) {
+    PropertiesService.getScriptProperties().setProperty("MT_GIA_LAI_WRITTEN_COUNT", String((tenderPayload.tenders || []).length));
+  }
   PropertiesService.getScriptProperties().setProperty(MT_LAST_SYNC_PREFIX + region.slug, new Date().toISOString());
 }
 
@@ -221,7 +231,8 @@ function mtWriteSummary_(ss, regions, coverage, fetchedAt) {
       mtDate_(item.fetchedAt || fetchedAt),
       mtDate_(lastSync),
       !item.initialized ? "Đang khởi tạo" : mtRegionSyncIsStale_(lastSync, Date.now())
-        ? "Sheet chưa đồng bộ hoặc đã trễ" : "Đã đồng bộ Sheet"
+        ? "Sheet chưa đồng bộ hoặc đã trễ" : mtGiaLaiCountPending_(properties, item)
+          ? "Sheet chưa khớp số gói nguồn" : "Đã đồng bộ Sheet"
     ];
   });
   mtWriteTable_(mtManagedSheet_(ss, "Tổng hợp"), "Cơ sở dữ liệu đấu thầu y tế khu vực miền Trung", headers, rows, 0);
