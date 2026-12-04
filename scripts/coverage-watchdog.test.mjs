@@ -24,3 +24,22 @@ test("watchdog uses 30-day source evidence and avoids overlapping or repeated di
   assert.deepEqual(await check(5, [{status:"completed", event:"workflow_dispatch", updated_at:new Date()}]), []);
   assert.deepEqual(await check(5, [{status:"completed", event:"push", updated_at:new Date()}]), dispatch);
 });
+
+test("detail watchdog follows published backfill marker, not skipped jobs or rapid refresh", async () => {
+  const body = yaml.split("- name: Gọi bổ sung chi tiết Gia Lai")[1].split("- name:")[0].split("script: |")[1];
+  const run = new Function("github", "context", "core", "Buffer", "return (async()=>{" + body + "})()");
+  for (const [hours, runs, expected] of [
+    [2, [], 0], [3, [], 1], [3, [{status:"queued"}], 0],
+    [3, [{status:"completed", conclusion:"skipped", updated_at:new Date()}], 1],
+    [3, [{status:"completed", conclusion:"failure", updated_at:new Date()}], 0],
+  ]) {
+    const calls = [];
+    await run({ rest: { repos: {getContent: async ({path}) => {
+      assert.equal(path, "data/regions/gia-lai/last-detail-backfill-at.txt");
+      return {data:{content:Buffer.from(new Date(Date.now()-hours*3600000).toISOString()).toString("base64")}};
+    }}, actions: {listWorkflowRuns: async () => ({data:{workflow_runs:runs}}),
+      createWorkflowDispatch: async x => calls.push([x.workflow_id,x.ref])} } },
+    {repo:{owner:"owner",repo:"repo"}}, {notice(){}}, Buffer);
+    assert.deepEqual(calls, expected ? [["regional-detail-backfill.yml", "main"]] : []);
+  }
+});
