@@ -338,6 +338,10 @@ function mtWriteTable_(sheet, title, headers, rows, frozenColumns) {
   sheet.getRange(2, 1, 1, headers.length).setValues([headers]).setBackground("#173c32")
     .setFontColor("#ffffff").setFontWeight("bold").setWrap(true);
 
+  // Tax IDs are identifiers, not quantities. clear() resets prior formatting.
+  const taxColumn = headers.indexOf("Mã số thuế") + 1;
+  if (taxColumn && rows.length) sheet.getRange(3, taxColumn, rows.length, 1).setNumberFormat("@");
+
   for (let start = 0; start < rows.length; start += MT_BATCH_ROWS) {
     const batch = rows.slice(start, start + MT_BATCH_ROWS);
     sheet.getRange(3 + start, 1, batch.length, headers.length)
