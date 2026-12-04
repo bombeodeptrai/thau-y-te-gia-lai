@@ -12,6 +12,25 @@ const coreSource = await readFile(
   "utf8",
 );
 
+test("DC2600000882: giữ MST 0110122265 dưới dạng văn bản trước khi ghi Sheet", () => {
+  const ctx = {};
+  vm.runInNewContext(source, ctx);
+  const calls = [];
+  const sheet = new Proxy({}, { get: (_, key) => (...args) => {
+    calls.push([key, ...args]);
+    if (key === "getFilter") return null;
+    return sheet;
+  } });
+  ctx.mtIsManagedSheet_ = () => true;
+  ctx.mtMarkManagedSheet_ = ctx.mtEnsureSheetSize_ = () => {};
+  ctx.mtManagedSheet_ = () => sheet;
+  ctx.mtWriteBidderSheet_({}, {name:"Gia Lai"}, [{notifyNo:"DC2600000882", taxCode:"0110122265"}], "");
+  const i = calls.findIndex(x => x[0] === "setNumberFormat" && x[1] === "@");
+  assert.deepEqual(calls[i-1], ["getRange", 3, 5, 1, 1]);
+  assert.ok(i > calls.findIndex(x => x[0] === "clear"));
+  assert.ok(calls.slice(i+1).some(x => x[0] === "setValues" && x[1][0][4] === "0110122265"));
+});
+
 test("IB2600610823: không điền giá 0 hoặc ngày 1970 khi chưa có kết quả", () => {
   const ctx = {};
   vm.runInNewContext(source, ctx);
