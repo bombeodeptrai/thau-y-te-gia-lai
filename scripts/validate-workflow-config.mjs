@@ -219,7 +219,7 @@ if (!rapidScan.includes("actions: write")
 const watchdog = await readFile(watchdogPath, "utf8");
 if (!watchdog.includes('cron: "4,9,14,19,24,29,34,39,44,49,54,59 * * * *"')
   || !watchdog.includes("createWorkflowDispatch")
-  || !watchdog.includes("ageMinutes <= 25")
+  || !watchdog.includes("ageMinutes < 12")
   || !watchdog.includes("actions: write")) {
   throw new Error("Watchdog chưa kiểm tra đủ dày để gọi quét bù trước khi cron Gia Lai chậm quá 30 phút");
 }

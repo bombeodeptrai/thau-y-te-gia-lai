@@ -3,6 +3,20 @@ import test from "node:test";
 import assert from "node:assert/strict";
 
 const yaml = readFileSync(new URL("../.github/workflows/rapid-gia-lai-watchdog.yml", import.meta.url), "utf8");
+test("rapid watchdog reserves the next 15-minute tick and scan time", async () => {
+  const body = yaml.split("script: |")[1].split("- name:")[0];
+  const run = new Function("github", "context", "core", "return (async()=>{" + body + "})()");
+  for (const [age, active, expected] of [[10,false,0], [12,false,1], [23.8,false,1], [31,true,0]]) {
+    let calls = 0;
+    const stamp = new Date(Date.now() - age * 60000).toISOString();
+    await run({rest:{actions:{
+      listWorkflowRuns: async () => ({data:{workflow_runs:[{id:1,status:active?"queued":"completed",conclusion:active?null:"success",updated_at:stamp}]}}),
+      listJobsForWorkflowRun: async () => ({data:{jobs:[{steps:[{name:"Quét toàn bộ gói 7 ngày gần nhất bằng nguồn thật",conclusion:"success",completed_at:stamp}]}]}}),
+      createWorkflowDispatch: async ({workflow_id, ref}) => { assert.equal(workflow_id,"rapid-gia-lai-update.yml"); assert.equal(ref,"main"); calls++; }
+    }}}, {repo:{owner:"owner",repo:"repo"}}, {info(){},notice(){}});
+    assert.equal(calls,expected);
+  }
+});
 const step = yaml.split("- name: Gọi đối chiếu 30 ngày")[1].split("- name:")[0].split("script: |")[1];
 const execute = new Function("github", "context", "core", "Buffer", "return (async()=>{" + step + "})()");
 async function check(hours, runs, days = 30) {
