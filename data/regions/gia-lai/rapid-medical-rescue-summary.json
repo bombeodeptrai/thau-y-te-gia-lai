@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-04T07:04:49.834Z",
+  "rescuedAt": "2026-12-04T08:20:07.188Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,7 +12,7 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 142,
+      "count": 147,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 22,
+      "count": 21,
       "error": ""
     },
     {
@@ -126,7 +126,7 @@
     {
       "name": "Địa danh Ia Pa",
       "success": true,
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 52,
+      "count": 51,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 42,
+      "count": 41,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 18,
+      "count": 20,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 17,
+      "count": 20,
       "error": ""
     },
     {
@@ -270,35 +270,36 @@
     {
       "name": "Địa danh Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
       "name": "Địa danh Bệnh viện Sản Nhi tỉnh Gia Lai",
       "success": true,
-      "count": 5,
+      "count": 4,
       "error": ""
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 683,
-  "acceptedCount": 39,
-  "rejectedCount": 644,
+  "candidateCount": 679,
+  "acceptedCount": 30,
+  "rejectedCount": 649,
   "rejectedReasons": {
-    "excluded:xay dung": 210,
-    "excluded:tu van": 191,
-    "insufficient-medical-context": 161,
+    "excluded:xay dung": 212,
+    "excluded:tu van": 189,
+    "insufficient-medical-context": 166,
     "excluded:sua chua": 24,
     "excluded:xay lap": 16,
     "excluded:cai tao": 6,
-    "excluded:bao ve": 5,
     "excluded:bao hiem": 5,
     "excluded:cong nghe thong tin": 4,
+    "excluded:bao ve": 4,
     "excluded:may tinh": 4,
     "excluded:tham dinh": 3,
     "excluded:giam sat thi cong": 3,
     "excluded:cay xanh": 2,
     "excluded:trang phuc": 2,
+    "excluded:cap dien": 1,
     "excluded:waste-operations": 1,
     "excluded:thuc pham": 1,
     "excluded:tu dien": 1,
@@ -679,20 +680,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600616318",
-      "name": "Lắp đặt Ổ đầu ra khí oxy (chuẩn BS), Ổ đầu ra khí nén 4 bar (chuẩn BS), Ổ đầu ra khí hút (chuẩn BS) cho khoa Sơ sinh và khoa Phụ của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
-      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "benh vien",
-        "o dau ra khi oxy",
-        "o dau ra khi nen",
-        "o dau ra khi hut"
-      ]
-    },
-    {
       "notifyNo": "DC2600162328",
       "name": "Mua sắm, lắp đặt bảng đèn Led, bảng thông tin, kệ sắt, các loại cửa, khung sắt và ống thông gió cho các khoa, phòng thuộc Bệnh viện Sản - Nhi tỉnh Gia Lai",
       "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
@@ -804,121 +791,159 @@
       "matched": [
         "trung tam y te"
       ]
+    }
+  ],
+  "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600605713",
+      "name": "Gói thầu số 31/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
     },
     {
-      "notifyNo": "IB2600566906",
-      "name": "Cung cấp đồ vải, quần áo người bệnh tại Trung tâm Y tế Phù Cát năm 2026",
-      "investor": "Trung tâm Y tế Phù Cát",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
+      "notifyNo": "IB2600613653",
+      "name": "Gói thầu số 58/2027/XL - Thi công, lắp đặt và cài đặt thiết bị công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600608121",
+      "name": "Gói thầu số 57/2027/XL - Thi công, lắp đặt và cài đặt thiết bị công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600594170",
+      "name": "Gói thầu 26MBAT-G14: Cung cấp MBA 3 pha từ 400kVA trở lên cho Quảng Ngãi, Gia Lai, Đắk Lắk, Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
       "matched": [
-        "trung tam y te",
-        "quan ao nguoi benh",
         "cung cap"
       ]
     },
     {
-      "notifyNo": "IB2600388994",
-      "name": "Mua sắm Trang phục y tế và đồ vải của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
-      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
+      "notifyNo": "IB2600593900",
+      "name": "Gói thầu 26MBAT-G07: Cung cấp MBA 3 pha 160kVA cho Đà Nẵng, Quảng Ngãi, Gia Lai",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
       "matched": [
-        "benh vien",
-        "mua",
-        "mua sam"
+        "cung cap"
       ]
     },
     {
-      "notifyNo": "IB2600384423",
-      "name": "Cung ứng đồ vải chuyên môn của Bệnh viện ĐKKV Bồng Sơn",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
+      "notifyNo": "IB2600608622",
+      "name": "Gói thầu số 78/2026/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
       "matched": [
-        "benh vien",
-        "da khoa",
-        "cung ung"
+        "xay dung"
       ]
     },
     {
-      "notifyNo": "IB2600394945",
-      "name": "Mua sắm chiếu, nệm, đồ vải phục vụ khám chữa bệnh năm 2026 tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 155,
-      "reason": "explicit-medical-title+medical-investor",
+      "notifyNo": "IB2600616977",
+      "name": "Gói thầu số 02/2027/XL - Thi công xây dựng công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
       "matched": [
-        "đồ vải phục vụ khám chữa bệnh",
-        "trung tam y te",
-        "mua",
-        "mua sam",
-        "kham chua benh",
-        "chua benh"
+        "xay dung"
       ]
     },
     {
-      "notifyNo": "IB2600237961",
-      "name": "Mua sắm trang phục bảo hộ lao động cho viên chức người lao động, quần áo người bệnh, áo người nhà bệnh nhân và Drap trải giường, đồ vải phục vụ chuyên môn tại Bệnh viện Lao và Bệnh phổi Quy Nhơn năm 2026",
-      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
-      "accepted": true,
-      "score": 115,
-      "reason": "medical-investor+medical-context-supply",
+      "notifyNo": "IB2600593742",
+      "name": "Gói thầu 26MBAT-G05: Cung cấp MBA 3 pha 250kVA cho Gia Lai",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
       "matched": [
-        "benh vien",
-        "quan ao nguoi benh",
-        "mua",
-        "mua sam",
-        "benh nhan"
+        "cung cap"
       ]
     },
     {
-      "notifyNo": "IB2600097481",
-      "name": "May đồ vải cho các khoa, phòng để phục vụ công tác khám chữa bệnh, làm thủ thuật và phẫu thuật của Trung tâm Y tế Quy Nhơn 2026.",
-      "investor": "Trung tâm Y tế Quy Nhơn",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+medical-investor",
+      "notifyNo": "IB2600593641",
+      "name": "Gói thầu 26MBAT-G04: Cung cấp MBA 1 pha, MBA 3 pha đến 100kVA và MBA 2 cấp điện áp",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cap dien",
       "matched": [
-        "phau thuat",
-        "trung tam y te",
-        "kham chua benh",
-        "chua benh"
+        "cap dien"
       ]
     },
     {
-      "notifyNo": "IB2600022902",
-      "name": "Mua sắm trang thiết bị đào tạo ngành Điều dưỡng, Dược và Kỹ thuật Xét nghiệm Y học năm 2025 (đợt 2)",
-      "investor": "Trường Cao đẳng Y tế Gia Lai",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+laboratory-analyzer-context",
+      "notifyNo": "IB2600600424",
+      "name": "Gói thầu số 37/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
       "matched": [
-        "đào tạo ngành điều dưỡng",
-        "xet nghiem",
-        "mua",
-        "mua sam"
+        "xay dung"
       ]
     },
     {
-      "notifyNo": "IB2500358338",
-      "name": "Mua sắm trang thiết bị đào tạo ngành Điều dưỡng, Dược và Kỹ thuật Xét nghiệm Y học năm 2025",
-      "investor": "Trường Cao đẳng Y tế Gia Lai",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+laboratory-analyzer-context",
+      "notifyNo": "IB2600607695",
+      "name": "Gói thầu số 01/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
       "matched": [
-        "đào tạo ngành điều dưỡng",
-        "xet nghiem",
-        "mua",
-        "mua sam"
+        "xay dung"
       ]
-    }
-  ],
-  "rejectedDiagnostics": [
+    },
+    {
+      "notifyNo": "IB2600603240",
+      "name": "Gói thầu số 48/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600608759",
+      "name": "Gói thầu số 77/2026/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600602932",
+      "name": "Gói thầu số 23/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
     {
       "notifyNo": "IB2600627718",
       "name": "Toàn bộ khối lượng xây dựng và thiết bị PCCC",
@@ -1209,162 +1234,6 @@
       "reason": "insufficient-medical-context",
       "matched": [
         "trung tam y te"
-      ]
-    },
-    {
-      "notifyNo": "IB2600624315",
-      "name": "Gói thầu số 55/SX2026/PTC3: Cung cấp biến điện áp, biến dòng điện và phụ kiện",
-      "investor": "Công ty Truyền tải điện 3",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600623875",
-      "name": "10102608_ĐTRR_VTNet_XL2026: Thi công cải tạo nâng cấp hệ thống điện lưới cho trạm BTS năm 2026 tại tỉnh Gia Lai",
-      "investor": "TỔNG CÔNG TY MẠNG LƯỚI VIETTEL - CHI NHÁNH TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cai tao",
-      "matched": [
-        "cai tao"
-      ]
-    },
-    {
-      "notifyNo": "IB2600623750",
-      "name": "Bảo hiểm tài sản giai đoạn 2027 - 2029",
-      "investor": "TỔNG CÔNG TY CẢNG HÀNG KHÔNG VIỆT NAM - CTCP",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:bao hiem",
-      "matched": [
-        "bao hiem"
-      ]
-    },
-    {
-      "notifyNo": "IB2600622319",
-      "name": "G09-VN-CSCC_GL_1322.3: Tiến hành trồng rừng ngập mặn phân tán có mục tiêu với sự tham gia của phụ nữ, các tổ chức do phụ nữ lãnh đạo",
-      "investor": "Ban quản lý Dự án VN-CSCC Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600623231",
-      "name": "Mua sắm xi măng:Đường bê tông nông thôn trên địa bàn xã Ia Krái năm 2026",
-      "investor": "phòng nông nghiệp - hạ tầng xã Ia Krái",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600621898",
-      "name": "Gói thầu MS01: Mua sắm quần áo đồng phục và học phẩm",
-      "investor": "Trường Phổ thông nội trú tiểu học và trung học cơ sở Ia O",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600616802",
-      "name": "Nâng cấp hệ thống cảnh báo và phát hiện sớm cháy rừng",
-      "investor": "Chi cục Kiểm lâm Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600622214",
-      "name": "27.12.HH Cung cấp cấu kiện gia công khu vực Đông Gia Lai",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600602505",
-      "name": "Gói thầu số 18: Bảo hiểm xây dựng công trình",
-      "investor": "TỔNG CÔNG TY TRUYỀN TẢI ĐIỆN QUỐC GIA",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "bao hiem"
-      ]
-    },
-    {
-      "notifyNo": "IB2600613936",
-      "name": "Gói thầu số 6: Cung cấp và vận chuyển VTTB nhị thứ, thiết bị thông tin và Scada (bao gồm lắp đặt và TNHC thiết bị thông tin, Scada)",
-      "investor": "TỔNG CÔNG TY TRUYỀN TẢI ĐIỆN QUỐC GIA",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600617473",
-      "name": "Gói thầu số 79/2026/GS - Tư vấn giám sát thi công xây dựng công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600622331",
-      "name": "Mua lương thực, thực phẩm, gia vị cho đối tượng năm 2027",
-      "investor": "Trung tâm Nuôi dưỡng Người tâm thần Hoài Nhơn",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:thuc pham",
-      "matched": [
-        "thuc pham"
-      ]
-    },
-    {
-      "notifyNo": "IB2600617671",
-      "name": "Mua sắm máy tính, thiết bị công nghệ thông tin, bản quyền phần mềm phục vụ công tác chuyên môn năm 2026 của Sở Tài chính",
-      "investor": "Sở Tài chính Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:may tinh",
-      "matched": [
-        "may tinh",
-        "cong nghe thong tin"
-      ]
-    },
-    {
-      "notifyNo": "IB2600613208",
-      "name": "Gói thầu số 9.1: Cung cấp, lắp đặt hệ thống thiết bị cơ điện, SCADA phục vụ vận hành khai thác",
-      "investor": "Ban Quản lý dự án 85",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
       ]
     }
   ],
