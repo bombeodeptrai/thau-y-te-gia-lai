@@ -12,6 +12,22 @@ const coreSource = await readFile(
   "utf8",
 );
 
+test("DC2600016184: luồng Sheet Nhà thầu giữ số 0 đầu MST, không đổi kiểu giá", () => {
+  const calls = [];
+  const sheet = new Proxy({}, { get: (_, key) => (...args) => {
+    calls.push([key, ...args]);
+    if (key === "getFilter") return null;
+    if (key === "getLastRow") return 0;
+    return sheet;
+  } });
+  const ctx = {SpreadsheetApp:{getActive:()=>({getSheetByName:()=>sheet})}};
+  vm.runInNewContext(coreSource, ctx);
+  ctx.writeBidderSheet_([{notifyNo:"DC2600016184",taxCode:"0600206147",bidPrice:123}], "");
+  const i = calls.findIndex(x => x[0] === "setNumberFormat" && x[1] === "@");
+  assert.deepEqual(calls[i-1], ["getRange",2,5,1,1]);
+  assert.ok(calls.slice(i+1).some(x => x[0] === "setValues" && x[1][0][4] === "0600206147" && x[1][0][7] === 123));
+});
+
 test("DC2600000882: giữ MST 0110122265 dưới dạng văn bản trước khi ghi Sheet", () => {
   const ctx = {};
   vm.runInNewContext(source, ctx);
