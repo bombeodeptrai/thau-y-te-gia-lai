@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-05T04:00:40.968Z",
+  "auditedAt": "2026-12-05T07:45:38.595Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 664,
+      "count": 662,
       "error": ""
     },
     {
@@ -62,13 +62,13 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 19,
+      "count": 17,
       "error": ""
     },
     {
       "term": "Chư Sê",
       "success": true,
-      "count": 24,
+      "count": 26,
       "error": ""
     },
     {
@@ -110,13 +110,13 @@
     {
       "term": "Ia Grai",
       "success": true,
-      "count": 19,
+      "count": 18,
       "error": ""
     },
     {
       "term": "Ia Pa",
       "success": true,
-      "count": 8,
+      "count": 7,
       "error": ""
     },
     {
@@ -128,7 +128,7 @@
     {
       "term": "Kông Chro",
       "success": true,
-      "count": 17,
+      "count": 14,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 123,
+      "count": 121,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 93,
+      "count": 92,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 73,
+      "count": 71,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1645,
-  "acceptedCount": 58,
-  "rejectedCount": 1587,
+  "candidateCount": 1633,
+  "acceptedCount": 57,
+  "rejectedCount": 1576,
   "rejectedReasons": {
-    "excluded:tu van": 543,
-    "excluded:xay dung": 517,
-    "insufficient-medical-context": 316,
+    "excluded:tu van": 536,
+    "excluded:xay dung": 514,
+    "insufficient-medical-context": 315,
     "excluded:sua chua": 52,
     "excluded:xay lap": 37,
     "excluded:thuc pham": 19,
@@ -625,19 +625,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600596327",
-      "name": "Mua sắm thiết bị y tế",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": true,
-      "score": 110,
-      "reason": "explicit-medical-title",
-      "matched": [
-        "thiet bi y te",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
       "notifyNo": "IB2600620191",
       "name": "Gói thầu số 1: Sửa chữa Thiết bị y tế năm 2026",
       "investor": "TRUNG TÂM Y TẾ PLEIKU",
@@ -915,6 +902,25 @@
         "bao tri",
         "bao duong",
         "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600625055",
+      "name": "Mua sắm hóa chất, sinh phẩm chẩn đoán in vitro",
+      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "sinh pham chan doan",
+        "chan doan in vitro",
+        "trung tam y te",
+        "hoa chat",
+        "sinh pham",
+        "chan doan",
+        "in vitro",
+        "mua",
+        "mua sam"
       ]
     }
   ],
