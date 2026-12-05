@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-05T09:33:25.412Z",
+  "rescuedAt": "2026-12-05T11:04:25.442Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 176,
+      "count": 178,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 312,
+      "count": 314,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 21,
+      "count": 24,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 55,
+      "count": 54,
       "error": ""
     },
     {
@@ -281,14 +281,14 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 742,
+  "candidateCount": 748,
   "acceptedCount": 39,
-  "rejectedCount": 703,
+  "rejectedCount": 709,
   "rejectedReasons": {
-    "excluded:xay dung": 254,
-    "excluded:tu van": 201,
+    "excluded:xay dung": 255,
+    "excluded:tu van": 204,
     "insufficient-medical-context": 164,
-    "excluded:sua chua": 24,
+    "excluded:sua chua": 26,
     "excluded:xay lap": 18,
     "excluded:bao hiem": 6,
     "excluded:cai tao": 5,
@@ -917,6 +917,28 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600610863",
+      "name": "Gói thầu số 3: Thi công xây dựng",
+      "investor": "Khu Quản lý đường bộ III",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600617068",
+      "name": "Gói thầu 26TBC-G38: Cung cấp VTTB 110kV",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
       "notifyNo": "IB2600615461",
       "name": "SCL2027-XL/01: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZHA khu vực Ia Grai năm 2027",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
@@ -1374,34 +1396,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600603053",
-      "name": "Gói thầu số 34/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600605715",
-      "name": "Gói thầu số 13/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1231,
-  "afterCount": 1231,
+  "beforeCount": 1229,
+  "afterCount": 1229,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }
