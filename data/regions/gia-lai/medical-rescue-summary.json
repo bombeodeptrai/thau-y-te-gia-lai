@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-04T23:18:06.205Z",
+  "rescuedAt": "2026-12-05T04:01:23.542Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,19 +12,19 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 351,
+      "count": 349,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 676,
+      "count": 664,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 47,
+      "count": 45,
       "error": ""
     },
     {
@@ -66,13 +66,13 @@
     {
       "name": "Địa danh Chư Păh",
       "success": true,
-      "count": 13,
+      "count": 12,
       "error": ""
     },
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 22,
+      "count": 19,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 124,
+      "count": 123,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 113,
+      "count": 112,
       "error": ""
     },
     {
@@ -204,13 +204,13 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 53,
+      "count": 54,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 109,
+      "count": 108,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 74,
+      "count": 73,
       "error": ""
     },
     {
@@ -281,17 +281,17 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1738,
+  "candidateCount": 1716,
   "acceptedCount": 69,
-  "rejectedCount": 1669,
+  "rejectedCount": 1647,
   "rejectedReasons": {
-    "excluded:tu van": 548,
-    "excluded:xay dung": 537,
-    "insufficient-medical-context": 351,
-    "excluded:sua chua": 54,
-    "excluded:xay lap": 44,
+    "excluded:tu van": 544,
+    "excluded:xay dung": 531,
+    "insufficient-medical-context": 341,
+    "excluded:sua chua": 53,
+    "excluded:xay lap": 45,
     "excluded:thuc pham": 19,
-    "excluded:cai tao": 14,
+    "excluded:cai tao": 13,
     "excluded:bao hiem": 13,
     "excluded:tham dinh": 11,
     "excluded:bao ve": 10,
@@ -299,10 +299,10 @@
     "excluded:trang phuc": 7,
     "excluded:bao tri": 7,
     "excluded:cong nghe thong tin": 5,
-    "excluded:giam sat thi cong": 5,
     "excluded:tham tra bao cao kinh te": 5,
     "excluded:may in": 4,
     "excluded:cay xanh": 4,
+    "excluded:giam sat thi cong": 4,
     "excluded:waste-operations": 3,
     "excluded:chat thai": 3,
     "excluded:kiem dinh": 2,
@@ -949,6 +949,19 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600617473",
+      "name": "Gói thầu số 79/2026/GS - Tư vấn giám sát thi công xây dựng công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
       "notifyNo": "IB2600607648",
       "name": "Gói thầu số 17/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 17",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
@@ -1403,17 +1416,6 @@
     {
       "notifyNo": "IB2600605182",
       "name": "Gói thầu số 35/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600605995",
-      "name": "Gói thầu số: 38/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
       "accepted": false,
       "score": -100,
