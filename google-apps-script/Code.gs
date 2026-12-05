@@ -317,7 +317,11 @@ function writeManagedSheet_(sheetName, headers, rows, wrapColumns) {
   const oldLastRow = sheet.getLastRow();
   if (oldLastRow) sheet.getRange(1, 1, oldLastRow, headers.length).clearContent();
   sheet.getRange(1, 1, 1, headers.length).setValues([headers]);
-  if (rows.length) sheet.getRange(2, 1, rows.length, headers.length).setValues(rows);
+  if (rows.length) {
+    const taxColumn = headers.indexOf("Mã số thuế") + 1;
+    if (taxColumn) sheet.getRange(2, taxColumn, rows.length, 1).setNumberFormat("@");
+    sheet.getRange(2, 1, rows.length, headers.length).setValues(rows);
+  }
   sheet.getRange(1, 1, 1, headers.length)
     .setBackground("#0f513f").setFontColor("#ffffff").setFontWeight("bold");
   wrapColumns.forEach((column) => {
