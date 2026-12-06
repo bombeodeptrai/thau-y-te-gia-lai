@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-06T06:18:36.712Z",
+  "rescuedAt": "2026-12-06T09:03:44.504Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 309,
+      "count": 304,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 45,
+      "count": 44,
       "error": ""
     },
     {
@@ -198,7 +198,7 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 41,
+      "count": 39,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 746,
+  "candidateCount": 739,
   "acceptedCount": 39,
-  "rejectedCount": 707,
+  "rejectedCount": 700,
   "rejectedReasons": {
-    "excluded:xay dung": 249,
-    "excluded:tu van": 207,
-    "insufficient-medical-context": 166,
+    "excluded:xay dung": 247,
+    "excluded:tu van": 204,
+    "insufficient-medical-context": 165,
     "excluded:sua chua": 26,
     "excluded:xay lap": 18,
     "excluded:bao hiem": 6,
@@ -297,7 +297,6 @@
     "excluded:may tinh": 4,
     "excluded:tham dinh": 3,
     "excluded:cay xanh": 2,
-    "excluded:giam sat thi cong": 2,
     "excluded:may in": 1,
     "excluded:thiet bi tuong lua": 1,
     "excluded:cap dien": 1,
@@ -308,7 +307,8 @@
     "excluded:in an": 1,
     "excluded:trang phuc": 1,
     "excluded:chat thai": 1,
-    "excluded:bao duong": 1
+    "excluded:bao duong": 1,
+    "excluded:giam sat thi cong": 1
   },
   "acceptedDiagnostics": [
     {
@@ -1400,8 +1400,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1228,
-  "afterCount": 1228,
+  "beforeCount": 1227,
+  "afterCount": 1227,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }
