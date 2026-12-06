@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-06T01:42:31.435Z",
+  "auditedAt": "2026-12-06T06:15:36.103Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 656,
+      "count": 631,
       "error": ""
     },
     {
@@ -20,7 +20,7 @@
     {
       "term": "Pleiku",
       "success": true,
-      "count": 83,
+      "count": 82,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 20,
+      "count": 19,
       "error": ""
     },
     {
@@ -128,7 +128,7 @@
     {
       "term": "Kông Chro",
       "success": true,
-      "count": 14,
+      "count": 13,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 92,
+      "count": 91,
       "error": ""
     },
     {
@@ -271,19 +271,19 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1609,
-  "acceptedCount": 53,
-  "rejectedCount": 1556,
+  "candidateCount": 1582,
+  "acceptedCount": 52,
+  "rejectedCount": 1530,
   "rejectedReasons": {
-    "excluded:tu van": 537,
-    "excluded:xay dung": 495,
-    "insufficient-medical-context": 312,
-    "excluded:sua chua": 54,
-    "excluded:xay lap": 37,
+    "excluded:tu van": 535,
+    "excluded:xay dung": 486,
+    "insufficient-medical-context": 300,
+    "excluded:sua chua": 53,
+    "excluded:xay lap": 36,
     "excluded:thuc pham": 19,
     "excluded:cai tao": 13,
     "excluded:tham dinh": 11,
-    "excluded:bao hiem": 11,
+    "excluded:bao hiem": 10,
     "excluded:may tinh": 8,
     "excluded:bao ve": 8,
     "excluded:bao tri": 7,
@@ -565,18 +565,6 @@
         "mua sam",
         "kham chua benh",
         "chua benh"
-      ]
-    },
-    {
-      "notifyNo": "DC2600107766",
-      "name": "Cung cấp dịch vụ khám sức khỏe định kỳ năm 2026",
-      "investor": "BẢO HIỂM XÃ HỘI TỈNH GIA LAI",
-      "accepted": true,
-      "score": 100,
-      "reason": "explicit-medical-title",
-      "matched": [
-        "kham suc khoe",
-        "cung cap"
       ]
     },
     {
@@ -917,6 +905,20 @@
       "matched": [
         "khăn trải bàn mổ",
         "khăn gói đồ hấp",
+        "trung tam y te",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600605993",
+      "name": "Mua sắm Trocar dùng cho phẫu thuật",
+      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
+      "accepted": true,
+      "score": 155,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "phau thuat",
         "trung tam y te",
         "mua",
         "mua sam"
