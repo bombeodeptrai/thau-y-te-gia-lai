@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-05T21:15:45.069Z",
+  "auditedAt": "2026-12-06T01:42:31.435Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 653,
+      "count": 656,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 118,
+      "count": 116,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 110,
+      "count": 106,
       "error": ""
     },
     {
@@ -194,7 +194,7 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 53,
+      "count": 51,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1614,
+  "candidateCount": 1609,
   "acceptedCount": 53,
-  "rejectedCount": 1561,
+  "rejectedCount": 1556,
   "rejectedReasons": {
-    "excluded:tu van": 541,
-    "excluded:xay dung": 498,
-    "insufficient-medical-context": 310,
+    "excluded:tu van": 537,
+    "excluded:xay dung": 495,
+    "insufficient-medical-context": 312,
     "excluded:sua chua": 54,
     "excluded:xay lap": 37,
     "excluded:thuc pham": 19,
@@ -925,6 +925,33 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600185739",
+      "name": "Trụ sở làm việc Hội Cựu chiến binh tỉnh Gia Lai",
+      "investor": "Hội cựu chiến binh tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600185736",
+      "name": "Trụ sở làm việc Hội Cựu chiến binh tỉnh Gia Lai",
+      "investor": "Hội cựu chiến binh tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600185412",
+      "name": "Trụ sở làm việc Hội Cựu chiến binh tỉnh Gia Lai",
+      "investor": "Hội cựu chiến binh tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "DC2600180662",
       "name": "Tư vấn thẩm tra an toàn giao thông giai đoạn trước khi đưa công trình vào khai thác",
       "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
@@ -1371,39 +1398,6 @@
       "reason": "excluded:tu van",
       "matched": [
         "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607049",
-      "name": "Gói thầu số 47/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607032",
-      "name": "Gói thầu số: 46/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600606811",
-      "name": "Gói thầu số 33/2027/XL: Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
       ]
     }
   ],
