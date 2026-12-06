@@ -1,9 +1,65 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 1,
+  "bidders": [
+    {
+      "id": "6590e354-81aa-40bb-96cb-feb6ddf0a764",
+      "contractorCode": "vn0307884750",
+      "taxCode": "0307884750",
+      "contractorName": "CÔNG TY TNHH KINH DOANH VẬT TƯ TRANG THIẾT BỊ Y TẾ VIỆT NAM",
+      "status": "lost",
+      "lotNo": "BP2600996366",
+      "lotName": "Mua sắm màn hình nội soi chuyên dụng cho Hệ thống phẫu thuật nội soi ổ bụng tại Trung tâm Y tế khu vực Hoà Vang",
+      "bidPrice": 109000000,
+      "finalPrice": 109000000,
+      "winningPrice": 0,
+      "reason": "Xếp hạng 2",
+      "submittedAt": "2026-12-02T13:54:59.064",
+      "models": []
+    },
+    {
+      "id": "6470d09c-8ee6-4b19-b3aa-b185e49b1c4a",
+      "contractorCode": "vn0402331393",
+      "taxCode": "0402331393",
+      "contractorName": "Công ty TNHH Thiết Bị Vật Tư Y Tế DHA",
+      "status": "won",
+      "lotNo": "BP2600996366",
+      "lotName": "Mua sắm màn hình nội soi chuyên dụng cho Hệ thống phẫu thuật nội soi ổ bụng tại Trung tâm Y tế khu vực Hoà Vang",
+      "bidPrice": 105000000,
+      "finalPrice": 105000000,
+      "winningPrice": 105000000,
+      "reason": "",
+      "submittedAt": "2026-12-02T13:54:59.064",
+      "models": [
+        "LMD-2435MD"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "0413a63a-3470-4ad6-8f0f-ba61fbf5eb00",
+      "name": "Màn hình nội soi chuyên dụng",
+      "model": "LMD-2435MD",
+      "brand": "LMD-2435MD",
+      "manufacturer": "Sony Global Manufacturing & Operations Corporation Kohda\r\nSite\r\n",
+      "origin": "Nhật Bản",
+      "manufactureYear": "Từ năm 2025 trở về sau",
+      "specification": "1. Màn hình nội soi chuyên dụng: 01 cái\r\n- Màn hình hiển thị 24 inch\r\n- Tấm nền: a-Si TFT Active Matrix LCD\r\n- Kích cỡ ảnh (đường chéo): 604.7 mm (23 7/8 inches)\r\n- Kích thước điểm ảnh: 0.2475 x 0.2475 mm\r\n- Độ phân giải: 1920 x1080 pixels\r\n- Tỷ lệ màn hình: 16:9, Đèn nền: LED, Công nghệ panel: LCD kết hợp với IPS, Độ sáng: 300 cd/m2, Tỷ lệ tương phản: 1000:1, Màu: khoảng 16.7 triệu màu, Góc nhìn: 89°/89°/89°/89°, Tín hiệu đầu vào tương thích với Composite, DVI-D, SDI, Tín hiệu đầu ra tương thích với DVI-D.\r\nChế độ đa hình ảnh: Picture – in – Picture, Picture – out – Picture, Hỗ trợ lật hình ảnh, Nguồn điện: 100 V - 240 V, 50- 60 Hz.\r\n- Tương thích với Hệ thống phẫu thuật nội soi ổ bụng OTV-S7 hãng Olympus.\r\n- Xuất xứ: các nước nhóm G7.\r\n2. Chân màn hình: 01 \r\nModel: SU-600MD- phù hợp với màn hình",
+      "unit": "Bộ",
+      "quantity": 1,
+      "unitPrice": 105000000,
+      "amount": 105000000,
+      "contractorCode": "vn0402331393",
+      "winnerNames": [
+        "Công ty TNHH Thiết Bị Vật Tư Y Tế DHA"
+      ],
+      "lotNo": "",
+      "decisionNo": "563/ QĐ-TTYTKVHV",
+      "decisionDate": "2026-12-02T13:54:58",
+      "resultPublishedDate": "2026-12-02T13:54:59"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -58,6 +114,6 @@
     "files": [],
     "disclosure": "public-structured-hsmt"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-02T05:49:14.397Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-06T23:31:30.529Z"
 }

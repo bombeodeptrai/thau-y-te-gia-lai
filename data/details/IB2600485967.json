@@ -1,25 +1,50 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 1,
   "bidders": [
     {
-      "id": "5df2fc1a-6ed3-4ae5-99be-6d645a6b328d",
+      "id": "82e4ff40-116a-43c7-ad3a-ebc7edcc0452",
       "contractorCode": "vn0310631333",
-      "taxCode": "",
+      "taxCode": "0310631333",
       "contractorName": "CÔNG TY TNHH THƯƠNG MẠI VÀ DƯỢC PHẨM SANG",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2600655066",
-      "lotName": "Gói thầu thuốc Biệt dược gốc",
+      "lotName": "Bevacizumab",
       "bidPrice": 326131632,
       "finalPrice": 326131632,
-      "winningPrice": 0,
+      "winningPrice": 326131632,
       "reason": "",
-      "submittedAt": "2026-09-17T09:14:50.822",
-      "models": []
+      "submittedAt": "2026-10-19T11:23:30.643",
+      "models": [
+        "Avastin"
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "2600655066",
+      "name": "Avastin",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "Đức",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Lọ",
+      "quantity": 48,
+      "unitPrice": 6794409,
+      "amount": 326131632,
+      "contractorCode": "vn0310631333",
+      "winnerNames": [
+        "CÔNG TY TNHH THƯƠNG MẠI VÀ DƯỢC PHẨM SANG"
+      ],
+      "lotNo": "BP2600655066",
+      "decisionNo": "226/QĐ-BVM",
+      "decisionDate": "2026-10-19T23:59:59",
+      "resultPublishedDate": "2026-10-19T11:23:54"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -45,5 +70,5 @@
     "disclosure": "official-captcha-required"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-10-18T19:32:40.515Z"
+  "fetchedAt": "2026-12-06T23:31:42.159Z"
 }

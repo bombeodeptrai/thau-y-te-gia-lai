@@ -1,9 +1,80 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 1,
+  "bidders": [
+    {
+      "id": "c997f700-f367-4aa9-9e09-93620a1430de",
+      "contractorCode": "vn0104090569",
+      "taxCode": "0104090569",
+      "contractorName": "CÔNG TY CỔ PHẦN ĐĂNG PHÁT VN",
+      "status": "lost",
+      "lotNo": "BP2601045123",
+      "lotName": "Mua sắm bổ sung sinh phẩm xét nghiệm phục vụ công tác khám chữa bệnh tại Trung tâm Y tế khu vực Cẩm Lệ năm 2026",
+      "bidPrice": 16206000,
+      "finalPrice": 16206000,
+      "winningPrice": 0,
+      "reason": "Nhà thầu xếp hạng 2",
+      "submittedAt": "2026-12-02T16:50:39.565",
+      "models": []
+    },
+    {
+      "id": "d57fe072-c2b9-4cac-bc5a-2919440f0662",
+      "contractorCode": "vn0110214734",
+      "taxCode": "0110214734",
+      "contractorName": "CÔNG TY CỔ PHẦN KỸ THUẬT THIẾT BỊ Y TẾ ĐÔNG NAM Á",
+      "status": "won",
+      "lotNo": "BP2601045123",
+      "lotName": "Mua sắm bổ sung sinh phẩm xét nghiệm phục vụ công tác khám chữa bệnh tại Trung tâm Y tế khu vực Cẩm Lệ năm 2026",
+      "bidPrice": 15750000,
+      "finalPrice": 15750000,
+      "winningPrice": 15750000,
+      "reason": "",
+      "submittedAt": "2026-12-02T16:50:39.565",
+      "models": [
+        "IDENG-402"
+      ]
+    },
+    {
+      "id": "ce41dc50-75e8-4b02-9f58-a39fcaff81ba",
+      "contractorCode": "vn0500503629",
+      "taxCode": "0500503629",
+      "contractorName": "CÔNG TY CỔ PHẦN THIẾT BỊ Y TẾ SKY",
+      "status": "lost",
+      "lotNo": "BP2601045123",
+      "lotName": "Mua sắm bổ sung sinh phẩm xét nghiệm phục vụ công tác khám chữa bệnh tại Trung tâm Y tế khu vực Cẩm Lệ năm 2026",
+      "bidPrice": 18360000,
+      "finalPrice": 18360000,
+      "winningPrice": 0,
+      "reason": "Nhà thầu xếp hạng 3",
+      "submittedAt": "2026-12-02T16:50:39.565",
+      "models": []
+    }
+  ],
+  "items": [
+    {
+      "id": "b497031f-5a03-4902-af44-b9d78c53026e",
+      "name": "Test nhanh kháng nguyên Dengue NS1 Ag",
+      "model": "IDENG-402",
+      "brand": "IDENG-402; \nTên thương mại: Trueline™ Dengue NS1 Ag Rapid Test",
+      "manufacturer": "Công ty TNHH Medicon",
+      "origin": "Việt Nam",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "Định tính phát hiện sự có mặt của kháng nguyên Dengue NS1 trong huyết thanh, huyết tương hoặc máu toàn phần của người. \nHoạt chất chính: Các kháng thể đơn dòng kháng Dengue NS1. Quy cách: 30 khay thử, 30 Pipet nhựa, 1 Lọ dung dịch đệm, 1 HDSD.\n - Độ nhạy tương quan: 100%; \n- Độ đặc hiệu tương quan: 98,75%; \n- Độ chính xác tương quan: 99.0%. \nPhân loại BYT: C \nĐọc kết quả tại 15 phút",
+      "unit": "Test",
+      "quantity": 1000,
+      "unitPrice": 15750,
+      "amount": 15750000,
+      "contractorCode": "vn0110214734",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN KỸ THUẬT THIẾT BỊ Y TẾ ĐÔNG NAM Á"
+      ],
+      "lotNo": "",
+      "decisionNo": "442/QD-TTYT",
+      "decisionDate": "2026-12-02T16:50:38",
+      "resultPublishedDate": "2026-12-02T16:50:39"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -58,6 +129,6 @@
     "files": [],
     "disclosure": "public-structured-hsmt"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-02T05:49:11.066Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-06T23:31:28.332Z"
 }
