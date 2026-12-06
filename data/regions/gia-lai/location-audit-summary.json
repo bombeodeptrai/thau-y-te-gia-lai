@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-06T06:15:36.103Z",
+  "auditedAt": "2026-12-06T11:00:51.755Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 631,
+      "count": 621,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 44,
+      "count": 43,
       "error": ""
     },
     {
@@ -32,13 +32,13 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 19,
+      "count": 18,
       "error": ""
     },
     {
       "term": "Thị xã An Khê",
       "success": true,
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "term": "Chư Sê",
       "success": true,
-      "count": 26,
+      "count": 21,
       "error": ""
     },
     {
@@ -110,7 +110,7 @@
     {
       "term": "Ia Grai",
       "success": true,
-      "count": 18,
+      "count": 17,
       "error": ""
     },
     {
@@ -128,7 +128,7 @@
     {
       "term": "Kông Chro",
       "success": true,
-      "count": 13,
+      "count": 12,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 116,
+      "count": 115,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 106,
+      "count": 101,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 108,
+      "count": 106,
       "error": ""
     },
     {
@@ -218,7 +218,7 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 45,
+      "count": 41,
       "error": ""
     },
     {
@@ -230,7 +230,7 @@
     {
       "term": "Hoài Ân",
       "success": true,
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
@@ -271,27 +271,27 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1582,
-  "acceptedCount": 52,
-  "rejectedCount": 1530,
+  "candidateCount": 1551,
+  "acceptedCount": 50,
+  "rejectedCount": 1501,
   "rejectedReasons": {
-    "excluded:tu van": 535,
-    "excluded:xay dung": 486,
-    "insufficient-medical-context": 300,
+    "excluded:tu van": 531,
+    "excluded:xay dung": 479,
+    "insufficient-medical-context": 288,
     "excluded:sua chua": 53,
-    "excluded:xay lap": 36,
+    "excluded:xay lap": 35,
     "excluded:thuc pham": 19,
     "excluded:cai tao": 13,
-    "excluded:tham dinh": 11,
     "excluded:bao hiem": 10,
-    "excluded:may tinh": 8,
+    "excluded:tham dinh": 9,
     "excluded:bao ve": 8,
     "excluded:bao tri": 7,
+    "excluded:may tinh": 7,
     "excluded:trang phuc": 6,
     "excluded:tham tra bao cao kinh te": 5,
-    "excluded:may in": 4,
-    "excluded:cay xanh": 4,
     "excluded:giam sat thi cong": 4,
+    "excluded:may in": 3,
+    "excluded:cay xanh": 3,
     "excluded:cong nghe thong tin": 3,
     "excluded:waste-operations": 3,
     "excluded:xang dau": 2,
@@ -1405,8 +1405,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1228,
-  "afterCount": 1228,
+  "beforeCount": 1227,
+  "afterCount": 1227,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }
