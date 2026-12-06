@@ -1766,7 +1766,7 @@
         }
       ],
       "winningModels": [
-        "MD-U56 (OPI/ MET/ THC/ MDMA/AMP/ KET"
+        "MD-U56 (OPI/\nMET/\nTHC/\nMDMA/AMP/\nKET\n"
       ],
       "losingModels": [],
       "losingModelDisclosure": "Nguồn công khai chưa công bố",
@@ -94574,57 +94574,9 @@
       "winningModels": [],
       "losingModels": [],
       "losingModelDisclosure": ""
-    },
-    {
-      "id": "IB2300355372",
-      "notifyId": "IB2300355372",
-      "bidId": "fc4f9ebe-0c8f-4b9e-b0ec-c25b626dbc33",
-      "bidOpenId": "",
-      "inputResultId": "3c85de33-a854-4df7-bbb5-cc7538949856",
-      "bidForm": "CDTRG",
-      "processApply": "LDT",
-      "stepCode": "notify-contractor-step-4-kqlcnt",
-      "notifyNo": "IB2300355372",
-      "name": "Mua sắm máy đo và test nhanh đường huyết phục vụ khám sàng lọc cho người cao tuổi thuộc đối tượng đang hưởng chính sách, bảo trợ xã hội trên địa bàn thị xã Hoài Nhơn",
-      "regionSlug": "gia-lai",
-      "region": "Gia Lai",
-      "provinceCodes": [
-        "52",
-        "64"
-      ],
-      "investor": "Trung tâm Y tế thị xã Hoài Nhơn",
-      "location": "Gia Lai",
-      "closeDate": "2024-02-20T14:40:16.146",
-      "publicDate": "2023-12-07T16:38:10",
-      "price": 18000000,
-      "category": "Vật tư & hóa chất",
-      "status": "awarded",
-      "sourceStatus": "IS_PUBLISH",
-      "statusForNotify": "CNTTT",
-      "bidderCount": 1,
-      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/home",
-      "winnerNames": [
-        "CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN THIẾT BỊ Y TẾ CHÂU THANH"
-      ],
-      "winningPrice": 18000000,
-      "decisionDate": "2023-11-28T23:59:59",
-      "resultPublishedDate": "2023-12-07T16:38:10",
-      "hasResult": true,
-      "participantNames": [
-        "CÔNG TY TRÁCH NHIỆM HỮU HẠN MỘT THÀNH VIÊN THIẾT BỊ Y TẾ CHÂU THANH"
-      ],
-      "loserNames": [],
-      "loserDetails": [],
-      "winningModels": [
-        "Test nhanh đường huyết",
-        "Kim lấy máu",
-        "Máy đo đường huyết"
-      ],
-      "losingModels": [],
-      "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-06T18:16:20.347Z",
+  "fetchedAt": "2026-12-06T19:01:11.582Z",
   "source": "muasamcong-public-api",
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
@@ -94632,7 +94584,7 @@
     "52",
     "64"
   ],
-  "detailTenderCount": 1174,
+  "detailTenderCount": 1173,
   "collection": {
     "days": 1095,
     "strategy": "regional-province-codes-unified-filter",
@@ -94657,20 +94609,6 @@
       "máy xét nghiệm",
       "máy siêu âm",
       "máy thở"
-    ],
-    "lastLocationAuditAt": "2026-12-06T18:15:36.528Z",
-    "lastLocationAuditDays": 30,
-    "lastLocationAuditCandidateCount": 1538,
-    "lastLocationAuditMedicalCount": 49,
-    "lastLocationAuditNewCount": 0,
-    "lastRemovedManualTenderCount": 0,
-    "lastRemovedRejectedStoredCount": 0,
-    "filterStrategy": "unified-medical-scope-v25",
-    "rescueStrategy": "province-codes-plus-all-location-terms-unified-medical-scope-v25",
-    "lastMedicalRescueAt": "2026-12-06T18:16:20.347Z",
-    "lastMedicalRescueDays": 30,
-    "lastMedicalRescueCandidateCount": 1601,
-    "lastMedicalRescueMedicalCount": 59,
-    "lastMedicalRescueNewCount": 0
+    ]
   }
 }
