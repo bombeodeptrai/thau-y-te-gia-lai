@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-06T13:30:22.888Z",
+  "auditedAt": "2026-12-06T18:15:36.528Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 621,
+      "count": 609,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "term": "Chư Sê",
       "success": true,
-      "count": 21,
+      "count": 20,
       "error": ""
     },
     {
@@ -140,7 +140,7 @@
     {
       "term": "Mang Yang",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 101,
+      "count": 100,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 70,
+      "count": 69,
       "error": ""
     },
     {
@@ -271,17 +271,17 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1551,
-  "acceptedCount": 50,
-  "rejectedCount": 1501,
+  "candidateCount": 1538,
+  "acceptedCount": 49,
+  "rejectedCount": 1489,
   "rejectedReasons": {
-    "excluded:tu van": 531,
-    "excluded:xay dung": 479,
+    "excluded:tu van": 521,
+    "excluded:xay dung": 478,
     "insufficient-medical-context": 288,
-    "excluded:sua chua": 53,
+    "excluded:sua chua": 52,
     "excluded:xay lap": 35,
     "excluded:thuc pham": 19,
-    "excluded:cai tao": 13,
+    "excluded:cai tao": 12,
     "excluded:bao hiem": 10,
     "excluded:tham dinh": 9,
     "excluded:bao ve": 8,
@@ -303,6 +303,7 @@
     "excluded:kiem dinh": 1,
     "excluded:in an": 1,
     "excluded:suat an": 1,
+    "excluded:van phong pham": 1,
     "excluded:ve sinh cong nghiep": 1
   },
   "acceptedDiagnostics": [
@@ -546,25 +547,6 @@
         "vat tu",
         "mua",
         "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600596310",
-      "name": "Gói thầu 1: Mua sắm vật tư, hóa chất, sinh phẩm y tế phục vụ công tác khám, chữa bệnh và dự phòng năm 2026",
-      "investor": "Trung tâm Kiểm soát bệnh tật tỉnh Gia Lai",
-      "accepted": true,
-      "score": 245,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "sinh pham y te",
-        "trung tam kiem soat benh tat",
-        "hoa chat",
-        "sinh pham",
-        "vat tu",
-        "mua",
-        "mua sam",
-        "kham chua benh",
-        "chua benh"
       ]
     },
     {
@@ -922,6 +904,26 @@
         "trung tam y te",
         "mua",
         "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600614097",
+      "name": "Mua vật tư y tế, hóa chất, vật tư xét nghiệm và thiết bị y tế phục vụ công tác khám chữa bệnh của Trung tâm Y tế Hoài Nhơn năm 2027 - 2028",
+      "investor": "Trung tâm Y tế Hoài Nhơn",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "thiet bi y te",
+        "vat tu y te",
+        "vat tu xet nghiem",
+        "trung tam y te",
+        "hoa chat",
+        "xet nghiem",
+        "vat tu",
+        "mua",
+        "kham chua benh",
+        "chua benh"
       ]
     }
   ],
