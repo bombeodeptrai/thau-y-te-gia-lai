@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-07T12:46:15.780Z",
+  "rescuedAt": "2026-12-07T17:31:52.615Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 334,
+      "count": 335,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 606,
+      "count": 608,
       "error": ""
     },
     {
@@ -132,7 +132,7 @@
     {
       "name": "Địa danh Kbang",
       "success": true,
-      "count": 20,
+      "count": 18,
       "error": ""
     },
     {
@@ -282,13 +282,13 @@
   ],
   "successfulStrategyCount": 45,
   "candidateCount": 1651,
-  "acceptedCount": 61,
-  "rejectedCount": 1590,
+  "acceptedCount": 63,
+  "rejectedCount": 1588,
   "rejectedReasons": {
     "excluded:tu van": 529,
-    "excluded:xay dung": 511,
+    "excluded:xay dung": 510,
     "insufficient-medical-context": 323,
-    "excluded:sua chua": 53,
+    "excluded:sua chua": 52,
     "excluded:xay lap": 48,
     "excluded:thuc pham": 20,
     "excluded:bao hiem": 12,
@@ -319,6 +319,18 @@
     "excluded:van phong pham": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600628829",
+      "name": "Mua que test ma tuý phục vụ công tác đợt 2",
+      "investor": "Công an tỉnh Gia Lai",
+      "accepted": true,
+      "score": 100,
+      "reason": "explicit-medical-title",
+      "matched": [
+        "test ma tuy",
+        "mua"
+      ]
+    },
     {
       "notifyNo": "IB2600627900",
       "name": "Mua sắm các mặt hàng thuốc Generic (đấu thầu lại)",
@@ -932,20 +944,6 @@
         "xet nghiem",
         "sinh hoa"
       ]
-    },
-    {
-      "notifyNo": "IB2600606477",
-      "name": "Mua sắm thuốc Generic bổ sung lần 1 năm 2026",
-      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
-      "accepted": true,
-      "score": 125,
-      "reason": "medical-investor+medical-drug-supply",
-      "matched": [
-        "benh vien",
-        "thuoc",
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "rejectedDiagnostics": [
@@ -1437,8 +1435,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1228,
-  "afterCount": 1228,
+  "beforeCount": 1230,
+  "afterCount": 1230,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }

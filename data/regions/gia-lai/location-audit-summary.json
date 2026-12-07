@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-07T12:45:34.118Z",
+  "auditedAt": "2026-12-07T17:31:16.801Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 606,
+      "count": 608,
       "error": ""
     },
     {
@@ -122,7 +122,7 @@
     {
       "term": "Kbang",
       "success": true,
-      "count": 20,
+      "count": 18,
       "error": ""
     },
     {
@@ -272,13 +272,13 @@
   ],
   "successfulTermCount": 44,
   "candidateCount": 1583,
-  "acceptedCount": 49,
-  "rejectedCount": 1534,
+  "acceptedCount": 51,
+  "rejectedCount": 1532,
   "rejectedReasons": {
     "excluded:tu van": 529,
-    "excluded:xay dung": 498,
+    "excluded:xay dung": 497,
     "insufficient-medical-context": 298,
-    "excluded:sua chua": 52,
+    "excluded:sua chua": 51,
     "excluded:xay lap": 41,
     "excluded:thuc pham": 20,
     "excluded:bao hiem": 11,
@@ -307,6 +307,32 @@
     "excluded:ve sinh cong nghiep": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600628829",
+      "name": "Mua que test ma tuý phục vụ công tác đợt 2",
+      "investor": "Công an tỉnh Gia Lai",
+      "accepted": true,
+      "score": 100,
+      "reason": "explicit-medical-title",
+      "matched": [
+        "test ma tuy",
+        "mua"
+      ]
+    },
+    {
+      "notifyNo": "DC2600170432",
+      "name": "Mua sắm trang thiết bị y tế bảo đảm triển khai thực hiện Hồ sơ bệnh án điện tử tại Bệnh xá/Phòng Hậu cần - Kỹ thuật/Bộ CHQS tỉnh Gia Lai",
+      "investor": "Bộ Chỉ huy Quân Sự tỉnh Gia Lai",
+      "accepted": true,
+      "score": 110,
+      "reason": "explicit-medical-title",
+      "matched": [
+        "thiet bi y te",
+        "trang thiet bi y te",
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "DC2600162328",
       "name": "Mua sắm, lắp đặt bảng đèn Led, bảng thông tin, kệ sắt, các loại cửa, khung sắt và ống thông gió cho các khoa, phòng thuộc Bệnh viện Sản - Nhi tỉnh Gia Lai",
@@ -891,40 +917,6 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600605993",
-      "name": "Mua sắm Trocar dùng cho phẫu thuật",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 155,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "phau thuat",
-        "trung tam y te",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600614097",
-      "name": "Mua vật tư y tế, hóa chất, vật tư xét nghiệm và thiết bị y tế phục vụ công tác khám chữa bệnh của Trung tâm Y tế Hoài Nhơn năm 2027 - 2028",
-      "investor": "Trung tâm Y tế Hoài Nhơn",
-      "accepted": true,
-      "score": 280,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "thiet bi y te",
-        "vat tu y te",
-        "vat tu xet nghiem",
-        "trung tam y te",
-        "hoa chat",
-        "xet nghiem",
-        "vat tu",
-        "mua",
-        "kham chua benh",
-        "chua benh"
-      ]
     }
   ],
   "rejectedDiagnostics": [
@@ -1389,8 +1381,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1228,
-  "afterCount": 1228,
+  "beforeCount": 1230,
+  "afterCount": 1230,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }
