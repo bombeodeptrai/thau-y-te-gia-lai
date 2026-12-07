@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-07T03:46:56.110Z",
+  "rescuedAt": "2026-12-07T06:32:58.376Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,25 +12,25 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 173,
+      "count": 172,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 287,
+      "count": 286,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 19,
+      "count": 18,
       "error": ""
     },
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 22,
+      "count": 21,
       "error": ""
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "Địa danh Ayun Pa",
       "success": true,
-      "count": 7,
+      "count": 6,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 55,
+      "count": 56,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 45,
+      "count": 49,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 42,
+      "count": 39,
       "error": ""
     },
     {
@@ -281,12 +281,12 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 741,
-  "acceptedCount": 40,
-  "rejectedCount": 701,
+  "candidateCount": 744,
+  "acceptedCount": 39,
+  "rejectedCount": 705,
   "rejectedReasons": {
-    "excluded:xay dung": 254,
-    "excluded:tu van": 197,
+    "excluded:xay dung": 259,
+    "excluded:tu van": 196,
     "insufficient-medical-context": 165,
     "excluded:sua chua": 26,
     "excluded:xay lap": 20,
@@ -681,22 +681,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600613584",
-      "name": "Gói thầu số 1: Mua sắm Hoá chất xét nghiệm giai đoạn 2027-2028 (Gồm 06 phần)",
-      "investor": "TRUNG TÂM Y TẾ PLEIKU",
-      "accepted": true,
-      "score": 230,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context",
-      "matched": [
-        "hoa chat xet nghiem",
-        "trung tam y te",
-        "hoa chat",
-        "xet nghiem",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
       "notifyNo": "DC2600162328",
       "name": "Mua sắm, lắp đặt bảng đèn Led, bảng thông tin, kệ sắt, các loại cửa, khung sắt và ống thông gió cho các khoa, phòng thuộc Bệnh viện Sản - Nhi tỉnh Gia Lai",
       "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
@@ -931,6 +915,29 @@
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600629556",
+      "name": "Gói thầu số 5: Cung cấp dịch vụ Tư vấn trích đo bản đồ địa chính, lập hồ sơ thu hồi và giao đất xây dựng; cắm mốc và bàn giao mặt bằng; thực hiện công tác bồi thường giải phóng mặt bằng; khảo sát xây dựng; lập TKKT- DT, TKBVTC, HSMT",
+      "investor": "TỔNG CÔNG TY TRUYỀN TẢI ĐIỆN QUỐC GIA",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "IB2600608763",
+      "name": "27.06.HH Cung cấp cáp đồng bọc các loại",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
     {
       "notifyNo": "IB2600628478",
       "name": "Thuê đường truyền internet FTTH và dịch vụ kênh thuê riêng phục vụ Trung tâm tích hợp dữ liệu của tỉnh (thời hạn thuê 1 năm)",
@@ -1380,28 +1387,6 @@
     {
       "notifyNo": "IB2600601240",
       "name": "Gói thầu số: 06/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600606234",
-      "name": "Gói thầu số: 16/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600605717",
-      "name": "Gói thầu số 14/2027/XL: Thi công xây dựng và xử lý hành lang tuyến công trình",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
       "accepted": false,
       "score": -100,
