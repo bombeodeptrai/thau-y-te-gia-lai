@@ -1,6 +1,50 @@
 {
   "tenders": [
     {
+      "id": "DC2600170432",
+      "notifyId": "DC2600170432",
+      "bidId": "dcc47b1a-77b1-44e2-ba74-66ecffccbe7a",
+      "bidOpenId": "",
+      "inputResultId": "0b43a628-d946-411d-80c3-d1a5d4466c0a",
+      "bidForm": "CDTRG",
+      "processApply": "LDT",
+      "stepCode": "notify-contractor-step-4-kqlcnt",
+      "notifyNo": "DC2600170432",
+      "name": "Mua sắm trang thiết bị y tế bảo đảm triển khai thực hiện Hồ sơ bệnh án điện tử tại Bệnh xá/Phòng Hậu cần - Kỹ thuật/Bộ CHQS tỉnh Gia Lai",
+      "regionSlug": "gia-lai",
+      "region": "Gia Lai",
+      "provinceCodes": [
+        "52",
+        "64"
+      ],
+      "investor": "Bộ Chỉ huy Quân Sự tỉnh Gia Lai",
+      "location": "Gia Lai",
+      "closeDate": "2026-12-07T21:02:30.841",
+      "publicDate": "2026-12-07T21:02:28",
+      "price": 863000000,
+      "category": "Thiết bị y tế",
+      "status": "awarded",
+      "sourceStatus": "IS_PUBLISH",
+      "statusForNotify": "CNTTT",
+      "bidderCount": 0,
+      "sourceBidderCount": 0,
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/home",
+      "winnerNames": [
+        "CÔNG TY TNHH DƯỢC AN KHANG KT"
+      ],
+      "winningPrice": 863000000,
+      "decisionDate": "2026-12-01T23:59:59",
+      "resultPublishedDate": "2026-12-07T21:02:28",
+      "hasResult": true,
+      "participantNames": [],
+      "loserNames": [],
+      "loserDetails": [],
+      "winningModels": [],
+      "losingModels": [],
+      "losingModelDisclosure": "",
+      "sourceStage": "official-public-search"
+    },
+    {
       "id": "c00e219c-6959-4e99-a71c-148dfcdd8f25",
       "notifyId": "c00e219c-6959-4e99-a71c-148dfcdd8f25",
       "bidId": "6ad5d418-ac0c-43ea-95b9-e84be72d1c7b",
@@ -520,7 +564,7 @@
       "publicDate": "2026-12-01T21:55:39.693",
       "price": 695005740,
       "category": "Dược phẩm",
-      "status": "open",
+      "status": "urgent",
       "sourceStatus": "01",
       "statusForNotify": "",
       "bidderCount": 0,
@@ -94900,7 +94944,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-07T12:46:15.780Z",
+  "fetchedAt": "2026-12-07T14:03:43.891Z",
   "source": "muasamcong-public-api",
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
@@ -94908,7 +94952,7 @@
     "52",
     "64"
   ],
-  "detailTenderCount": 1175,
+  "detailTenderCount": 1176,
   "collection": {
     "days": 1095,
     "strategy": "regional-province-codes-unified-filter",
