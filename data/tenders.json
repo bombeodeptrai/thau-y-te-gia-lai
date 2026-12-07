@@ -1,6 +1,48 @@
 {
   "tenders": [
     {
+      "id": "13ae84af-128f-491f-9dbb-158f50dd79ab",
+      "notifyId": "13ae84af-128f-491f-9dbb-158f50dd79ab",
+      "bidId": "40618f49-3890-413e-9e72-a9cb1b1f56f1",
+      "bidOpenId": "",
+      "inputResultId": "",
+      "bidForm": "CHCT",
+      "processApply": "LDT",
+      "stepCode": "notify-contractor-step-1-tbmt",
+      "notifyNo": "IB2600627735",
+      "name": "Mua thuốc, vật tư y tế cho CBCS và phạm nhân Trại giam Gia Trung 6 tháng đầu năm 2027",
+      "regionSlug": "gia-lai",
+      "region": "Gia Lai",
+      "provinceCodes": [
+        "52",
+        "64"
+      ],
+      "investor": "Trại Giam Gia Trung",
+      "location": "Tỉnh Gia Lai",
+      "closeDate": "2026-12-16T09:30:00",
+      "publicDate": "2026-12-07T09:30:15.263",
+      "price": 1215847471,
+      "category": "Dược phẩm",
+      "status": "open",
+      "sourceStatus": "01",
+      "statusForNotify": "",
+      "bidderCount": null,
+      "sourceBidderCount": null,
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-1-tbmt&id=13ae84af-128f-491f-9dbb-158f50dd79ab&notifyId=13ae84af-128f-491f-9dbb-158f50dd79ab&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600627735&planNo=PL2600439449&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=CHCT",
+      "winnerNames": [],
+      "winningPrice": 0,
+      "decisionDate": "",
+      "resultPublishedDate": "",
+      "hasResult": false,
+      "participantNames": [],
+      "loserNames": [],
+      "loserDetails": [],
+      "winningModels": [],
+      "losingModels": [],
+      "losingModelDisclosure": "",
+      "sourceStage": "official-public-search"
+    },
+    {
       "id": "d4970b25-29df-4148-bb33-8d1fbea79d61",
       "notifyId": "d4970b25-29df-4148-bb33-8d1fbea79d61",
       "bidId": "8fd79b9b-b882-4961-82da-7cf0a0fcd25b",
@@ -552642,7 +552684,7 @@
         "LM-118",
         "TYT01K",
         "NP-MC423WG",
-        "Thánh Gióng  VN800",
+        "Thánh Gióng VN800",
         "E-Studio 2329A",
         "UVILINE 9600",
         "FC5706",
@@ -631655,9 +631697,9 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-07T02:31:11.054Z",
+  "fetchedAt": "2026-12-07T02:49:08.829Z",
   "source": "muasamcong-public-api-central-region",
-  "detailTenderCount": 6010,
+  "detailTenderCount": 6011,
   "regions": [
     {
       "slug": "thanh-hoa",
@@ -631774,12 +631816,12 @@
         "52",
         "64"
       ],
-      "tenderCount": 1226,
+      "tenderCount": 1227,
       "bidderCount": 31093,
       "equipmentCount": 20164,
-      "detailTenderCount": 1173,
+      "detailTenderCount": 1174,
       "coverageDays": 1095,
-      "fetchedAt": "2026-12-07T02:31:11.054Z",
+      "fetchedAt": "2026-12-07T02:49:08.829Z",
       "initialized": true,
       "source": "regional-scan"
     },
@@ -631838,6 +631880,6 @@
     "strategy": "merged-current-central-region-provinces",
     "configuredRegionCount": 11,
     "initializedRegionCount": 11,
-    "scannedTenderCount": 6130
+    "scannedTenderCount": 6131
   }
 }
