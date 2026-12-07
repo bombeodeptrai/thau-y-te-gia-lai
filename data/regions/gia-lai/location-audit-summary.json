@@ -1,26 +1,26 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-06T22:48:53.379Z",
+  "auditedAt": "2026-12-07T03:30:35.491Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 609,
+      "count": 607,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 43,
+      "count": 48,
       "error": ""
     },
     {
       "term": "Pleiku",
       "success": true,
-      "count": 82,
+      "count": 80,
       "error": ""
     },
     {
@@ -104,7 +104,7 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 35,
+      "count": 37,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 115,
+      "count": 112,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 91,
+      "count": 92,
       "error": ""
     },
     {
@@ -200,13 +200,13 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 106,
+      "count": 119,
       "error": ""
     },
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 31,
+      "count": 32,
       "error": ""
     },
     {
@@ -271,15 +271,15 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1538,
+  "candidateCount": 1553,
   "acceptedCount": 49,
-  "rejectedCount": 1489,
+  "rejectedCount": 1504,
   "rejectedReasons": {
-    "excluded:tu van": 521,
-    "excluded:xay dung": 478,
-    "insufficient-medical-context": 288,
+    "excluded:tu van": 522,
+    "excluded:xay dung": 490,
+    "insufficient-medical-context": 287,
     "excluded:sua chua": 52,
-    "excluded:xay lap": 35,
+    "excluded:xay lap": 38,
     "excluded:thuc pham": 19,
     "excluded:cai tao": 12,
     "excluded:bao hiem": 10,
@@ -1407,8 +1407,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1226,
-  "afterCount": 1226,
+  "beforeCount": 1227,
+  "afterCount": 1227,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }

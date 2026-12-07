@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-06T22:49:26.843Z",
+  "rescuedAt": "2026-12-07T03:31:43.151Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,25 +12,25 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 324,
+      "count": 326,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 609,
+      "count": 607,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 43,
+      "count": 48,
       "error": ""
     },
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 82,
+      "count": 80,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 35,
+      "count": 37,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 115,
+      "count": 112,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 91,
+      "count": 92,
       "error": ""
     },
     {
@@ -210,13 +210,13 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 106,
+      "count": 119,
       "error": ""
     },
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 31,
+      "count": 32,
       "error": ""
     },
     {
@@ -281,15 +281,15 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1601,
-  "acceptedCount": 59,
-  "rejectedCount": 1542,
+  "candidateCount": 1618,
+  "acceptedCount": 60,
+  "rejectedCount": 1558,
   "rejectedReasons": {
-    "excluded:tu van": 521,
-    "excluded:xay dung": 490,
+    "excluded:tu van": 522,
+    "excluded:xay dung": 502,
     "insufficient-medical-context": 311,
     "excluded:sua chua": 53,
-    "excluded:xay lap": 42,
+    "excluded:xay lap": 45,
     "excluded:thuc pham": 19,
     "excluded:cai tao": 12,
     "excluded:bao hiem": 11,
@@ -319,6 +319,20 @@
     "excluded:van phong pham": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600627735",
+      "name": "Mua thuốc, vật tư y tế cho CBCS và phạm nhân Trại giam Gia Trung 6 tháng đầu năm 2027",
+      "investor": "Trại Giam Gia Trung",
+      "accepted": true,
+      "score": 110,
+      "reason": "explicit-medical-title",
+      "matched": [
+        "vat tu y te",
+        "thuoc",
+        "vat tu",
+        "mua"
+      ]
+    },
     {
       "notifyNo": "IB2600627197",
       "name": "Cung cấp dịch vụ bảo trì, bảo dưỡng thiết bị y tế của Trung tâm Y tế An Nhơn năm 2026-2027",
@@ -931,24 +945,18 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600605743",
-      "name": "Mua sắm vật tư y tế năm 2026-2027",
-      "investor": "Trung tâm y tế Ia Grai",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "trung tam y te",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600628478",
+      "name": "Thuê đường truyền internet FTTH và dịch vụ kênh thuê riêng phục vụ Trung tâm tích hợp dữ liệu của tỉnh (thời hạn thuê 1 năm)",
+      "investor": "Trung tâm Chuyển đổi số",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
     {
       "notifyNo": "IB2600610863",
       "name": "Gói thầu số 3: Thi công xây dựng",
@@ -1418,23 +1426,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600601895",
-      "name": "Gói thầu số 42/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1226,
-  "afterCount": 1226,
+  "beforeCount": 1227,
+  "afterCount": 1227,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }
