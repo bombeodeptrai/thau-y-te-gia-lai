@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-07T08:08:53.121Z",
+  "rescuedAt": "2026-12-07T12:46:15.780Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 328,
+      "count": 334,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 603,
+      "count": 606,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 81,
+      "count": 83,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 18,
+      "count": 19,
       "error": ""
     },
     {
@@ -144,7 +144,7 @@
     {
       "name": "Địa danh Krông Pa",
       "success": true,
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 116,
+      "count": 121,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 102,
+      "count": 106,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 96,
+      "count": 98,
       "error": ""
     },
     {
@@ -198,19 +198,19 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 48,
+      "count": 49,
       "error": ""
     },
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 51,
+      "count": 52,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 119,
+      "count": 117,
       "error": ""
     },
     {
@@ -281,18 +281,18 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1631,
+  "candidateCount": 1651,
   "acceptedCount": 61,
-  "rejectedCount": 1570,
+  "rejectedCount": 1590,
   "rejectedReasons": {
-    "excluded:tu van": 523,
-    "excluded:xay dung": 509,
-    "insufficient-medical-context": 314,
+    "excluded:tu van": 529,
+    "excluded:xay dung": 511,
+    "insufficient-medical-context": 323,
     "excluded:sua chua": 53,
-    "excluded:xay lap": 46,
+    "excluded:xay lap": 48,
     "excluded:thuc pham": 20,
+    "excluded:bao hiem": 12,
     "excluded:cai tao": 11,
-    "excluded:bao hiem": 11,
     "excluded:bao ve": 9,
     "excluded:tham dinh": 9,
     "excluded:may tinh": 7,
@@ -950,6 +950,99 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600618955",
+      "name": "Gói thầu 01-XL: Xây lắp cụm công trình đầu mối (bao gồm khu nhà quản lý, đường quản lý vận hành, đường dây và trạm biến áp) và hệ thống đường ống Bắc (bao gồm ống chính và hệ thống ống cấp 1+2+3)",
+      "investor": "Ban Quản lý Đầu tư và Xây dựng Thủy lợi 7",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay lap",
+      "matched": [
+        "xay lap",
+        "duong day",
+        "tram bien ap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600630210",
+      "name": "Dịch vụ hỗ trợ tổ chức Huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2026",
+      "investor": "CÔNG TY QUẢN LÝ BAY MIỀN TRUNG - TỔNG CÔNG TY QUẢN LÝ BAY VIỆT NAM - CÔNG TY TNHH",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600630415",
+      "name": "Mua sắm nội thất văn phòng phục vụ hoạt động của Bệnh viện Lao và Bệnh phổi Quy Nhơn năm 2026",
+      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
+      "accepted": false,
+      "score": 35,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "benh vien",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600630422",
+      "name": "Mua sắm và lắp đặt máy điều hòa phục vụ hoạt động của Bệnh viện Lao và Bệnh phổi Quy Nhơn năm 2026",
+      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
+      "accepted": false,
+      "score": 45,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "benh vien",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600626854",
+      "name": "Gói thầu số 79/2026/XL - Thi công xây dựng công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600629657",
+      "name": "Mua sữa thực hiện chế độ bồi dưỡng độc hại bằng hiện vật cho viên chức, người lao động của Trung tâm Kiểm soát bệnh tật tỉnh Gia Lai",
+      "investor": "Trung tâm Kiểm soát bệnh tật tỉnh Gia Lai",
+      "accepted": false,
+      "score": 35,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "trung tam kiem soat benh tat",
+        "mua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600630106",
+      "name": "Thi công xây dựng, cung cấp và lắp đặt thiết bị",
+      "investor": "Ban Quản lý dịch vụ công Quy Nhơn",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600629853",
+      "name": "Xây dựng",
+      "investor": "Ủy ban nhân dân xã Tuy Phước Tây",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
       "notifyNo": "IB2600629556",
       "name": "Gói thầu số 5: Cung cấp dịch vụ Tư vấn trích đo bản đồ địa chính, lập hồ sơ thu hồi và giao đất xây dựng; cắm mốc và bàn giao mặt bằng; thực hiện công tác bồi thường giải phóng mặt bằng; khảo sát xây dựng; lập TKKT- DT, TKBVTC, HSMT",
       "investor": "TỔNG CÔNG TY TRUYỀN TẢI ĐIỆN QUỐC GIA",
@@ -1333,94 +1426,6 @@
     {
       "notifyNo": "IB2600606811",
       "name": "Gói thầu số 33/2027/XL: Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600606586",
-      "name": "Gói thầu số 29/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607562",
-      "name": "Gói thầu số 25/2027/XL01 - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600626259",
-      "name": "Mua mực sạc máy in laser trắng đen, gạt mực máy in HP Pro 404DN",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:may in",
-      "matched": [
-        "may in"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607530",
-      "name": "Gói thầu số 22/2027/XL: Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600626066",
-      "name": "Cung cấp Giấy phép gia hạn cập nhật phần mềm cho thiết bị tường lửa FortiGate FG201E",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:thiet bi tuong lua",
-      "matched": [
-        "thiet bi tuong lua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600627303",
-      "name": "Toàn bộ khối lượng thi công xây dựng hoàn thành dự án",
-      "investor": "Ban Quản lý dịch vụ đô thị và phát triển quỹ đất phường Hoài Nhơn Nam",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600606277",
-      "name": "Gói thầu số 21/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600601240",
-      "name": "Gói thầu số: 06/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
       "accepted": false,
       "score": -100,
