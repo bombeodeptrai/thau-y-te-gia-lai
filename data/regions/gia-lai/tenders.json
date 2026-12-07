@@ -26,7 +26,7 @@
       "status": "open",
       "sourceStatus": "01",
       "statusForNotify": "",
-      "bidderCount": 0,
+      "bidderCount": null,
       "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=reoffer-price-step-1&id=c00e219c-6959-4e99-a71c-148dfcdd8f25&notifyId=c00e219c-6959-4e99-a71c-148dfcdd8f25&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600627900&planNo=PL2600439204&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
       "winnerNames": [],
       "winningPrice": 0,
@@ -38,9 +38,7 @@
       "loserDetails": [],
       "winningModels": [],
       "losingModels": [],
-      "losingModelDisclosure": "",
-      "sourceBidderCount": null,
-      "sourceStage": "official-public-search"
+      "losingModelDisclosure": ""
     },
     {
       "id": "13ae84af-128f-491f-9dbb-158f50dd79ab",
@@ -68,7 +66,7 @@
       "status": "open",
       "sourceStatus": "01",
       "statusForNotify": "",
-      "bidderCount": 0,
+      "bidderCount": null,
       "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-1-tbmt&id=13ae84af-128f-491f-9dbb-158f50dd79ab&notifyId=13ae84af-128f-491f-9dbb-158f50dd79ab&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600627735&planNo=PL2600439449&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=CHCT",
       "winnerNames": [],
       "winningPrice": 0,
@@ -80,9 +78,7 @@
       "loserDetails": [],
       "winningModels": [],
       "losingModels": [],
-      "losingModelDisclosure": "",
-      "sourceBidderCount": null,
-      "sourceStage": "official-public-search"
+      "losingModelDisclosure": ""
     },
     {
       "id": "DC2600183664",
@@ -738,7 +734,7 @@
       "publicDate": "2026-11-30T14:07:21.713",
       "price": 880000000,
       "category": "Thiết bị y tế",
-      "status": "open",
+      "status": "urgent",
       "sourceStatus": "01",
       "statusForNotify": "",
       "bidderCount": 0,
@@ -1536,7 +1532,25 @@
       ],
       "loserNames": [],
       "loserDetails": [],
-      "winningModels": [],
+      "winningModels": [
+        "NB T100",
+        "LM-094B",
+        "E1504FA-BQ5962W",
+        "ScanJet Pro 3000 s4 (6FW07A)",
+        "BGV101G + GGV103G",
+        "TA-HTPHTT",
+        "LBP243dw II",
+        "BSV108G",
+        "D011, P/N: IN6513",
+        "91000",
+        "LF00929U",
+        "S1000",
+        "80500",
+        "Elead MT1240i",
+        "Mositech SS03",
+        "Canon IR2425",
+        "PowerEdge T160"
+      ],
       "losingModels": [],
       "losingModelDisclosure": "",
       "sourceBidderCount": 1,
@@ -56615,7 +56629,7 @@
         "LM-118",
         "TYT01K",
         "NP-MC423WG",
-        "Thánh Gióng VN800",
+        "Thánh Gióng  VN800",
         "E-Studio 2329A",
         "UVILINE 9600",
         "FC5706",
@@ -94882,7 +94896,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-07T09:33:30.436Z",
+  "fetchedAt": "2026-12-07T11:45:40.333Z",
   "source": "muasamcong-public-api",
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
@@ -94897,8 +94911,8 @@
     "refreshDays": 2,
     "statusSchemaVersion": 4,
     "lastScanDays": 2,
-    "lastScanTenderCount": 9,
-    "lastProvinceTenderCount": 9,
+    "lastScanTenderCount": 13,
+    "lastProvinceTenderCount": 13,
     "lastHistoricalFallbackTenderCount": 0,
     "lastHistoricalFallbackFailureCount": 0,
     "lastHistoricalFallbackComplete": true,
@@ -94915,16 +94929,6 @@
       "máy xét nghiệm",
       "máy siêu âm",
       "máy thở"
-    ],
-    "clinicalGoodsHistoryVersion": "clinical-goods-2",
-    "filterStrategy": "unified-medical-scope-v25",
-    "rescueStrategy": "province-codes-plus-all-location-terms-unified-medical-scope-v25",
-    "lastMedicalRescueAt": "2026-12-07T09:33:30.436Z",
-    "lastMedicalRescueDays": 14,
-    "lastMedicalRescueCandidateCount": 754,
-    "lastMedicalRescueMedicalCount": 40,
-    "lastMedicalRescueNewCount": 0,
-    "lastRemovedManualTenderCount": 0,
-    "lastRemovedRejectedStoredCount": 0
+    ]
   }
 }
