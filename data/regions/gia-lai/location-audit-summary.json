@@ -1,26 +1,26 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-07T03:30:35.491Z",
+  "auditedAt": "2026-12-07T08:07:57.384Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 607,
+      "count": 603,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 48,
+      "count": 47,
       "error": ""
     },
     {
       "term": "Pleiku",
       "success": true,
-      "count": 80,
+      "count": 81,
       "error": ""
     },
     {
@@ -128,7 +128,7 @@
     {
       "term": "Kông Chro",
       "success": true,
-      "count": 12,
+      "count": 13,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 112,
+      "count": 116,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 100,
+      "count": 102,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 92,
+      "count": 96,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 32,
+      "count": 35,
       "error": ""
     },
     {
@@ -271,17 +271,17 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1553,
+  "candidateCount": 1564,
   "acceptedCount": 49,
-  "rejectedCount": 1504,
+  "rejectedCount": 1515,
   "rejectedReasons": {
-    "excluded:tu van": 522,
-    "excluded:xay dung": 490,
-    "insufficient-medical-context": 287,
+    "excluded:tu van": 523,
+    "excluded:xay dung": 496,
+    "insufficient-medical-context": 290,
     "excluded:sua chua": 52,
-    "excluded:xay lap": 38,
-    "excluded:thuc pham": 19,
-    "excluded:cai tao": 12,
+    "excluded:xay lap": 39,
+    "excluded:thuc pham": 20,
+    "excluded:cai tao": 11,
     "excluded:bao hiem": 10,
     "excluded:tham dinh": 9,
     "excluded:bao ve": 8,
@@ -929,6 +929,99 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600185650",
+      "name": "Thẩm tra Báo cáo nghiên cứu khả thi Dự án",
+      "investor": "Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600184326",
+      "name": "Mua sắm tài sản, trang thiết bị Tivi, bảng trượt, bàn ghế giáo viên tại các phân hiệu của Trường Tiểu học số 1 Đề Gi",
+      "investor": "Trường Tiểu học số 1 Đề Gi, thôn Cát Minh, xã Đề Gi, tỉnh Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "DC2600113918",
+      "name": "Tư vấn thẩm tra thiết kế bản vẽ thi công và dự toán",
+      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600178589",
+      "name": "Thẩm định giá xác định giá trị vật tư, vật liệu thu hồi từ thanh lý tài sản các công trình xây dựng trên đất của 20/38 Doanh nghiệp bị ảnh hưởng do GPMB để thực hiện dự án Di dời các Doanh nghiệp trong Cụm công nghiệp Nhơn Bình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tham dinh"
+      ]
+    },
+    {
+      "notifyNo": "DC2600187458",
+      "name": "Tư vấn giám sát thi công xây dựng công trình và thiết bị",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600187438",
+      "name": "Tư vấn giám sát thi công xây dựng",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600187410",
+      "name": "Tư vấn Quản lý dự án",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "quan ly du an"
+      ]
+    },
+    {
+      "notifyNo": "IB2600608763",
+      "name": "27.06.HH Cung cấp cáp đồng bọc các loại",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
       "notifyNo": "DC2600185739",
       "name": "Trụ sở làm việc Hội Cựu chiến binh tỉnh Gia Lai",
       "investor": "Hội cựu chiến binh tỉnh Gia Lai",
@@ -1307,108 +1400,12 @@
         "tu van",
         "giam sat thi cong"
       ]
-    },
-    {
-      "notifyNo": "IB2600604814",
-      "name": "Gói thầu số 04/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Tây Gia Lai - Số 4",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600604784",
-      "name": "Gói thầu số 03/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Tây Gia Lai - Số 3",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600604765",
-      "name": "Gói thầu số 02/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Tây Gia Lai - Số 2",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600604340",
-      "name": "Gói thầu số 01/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Tây Gia Lai - Số 1",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600183336",
-      "name": "Tư vấn lập Báo cáo kinh tế kỹ thuật",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607234",
-      "name": "Gói thầu số: 10/2026/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607121",
-      "name": "Gói thầu số: 50/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600175903",
-      "name": "tư vấn Điều chỉnh cục bộ Quy hoạch chung xã Chư Prông, tỉnh Gia Lai, đến năm 2045",
-      "investor": "Phòng Nông nghiệp - Hạ tầng xã Chư Prông",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1227,
-  "afterCount": 1227,
+  "beforeCount": 1228,
+  "afterCount": 1228,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }

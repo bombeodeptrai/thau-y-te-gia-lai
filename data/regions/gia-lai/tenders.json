@@ -1888,7 +1888,7 @@
         }
       ],
       "winningModels": [
-        "MD-U56 (OPI/\nMET/\nTHC/\nMDMA/AMP/\nKET\n"
+        "MD-U56 (OPI/ MET/ THC/ MDMA/AMP/ KET"
       ],
       "losingModels": [],
       "losingModelDisclosure": "Nguồn công khai chưa công bố",
@@ -2848,10 +2848,10 @@
       "notifyId": "f7b43482-585b-468c-a5d8-8a72c763e739",
       "bidId": "840ea53d-4b5f-433a-b526-e55256fa408d",
       "bidOpenId": "edf58f03-16e6-40ab-943d-b975a9447302",
-      "inputResultId": "",
+      "inputResultId": "6826c1bd-0edc-4026-82f9-9c5a65d7ec08",
       "bidForm": "DTRR",
       "processApply": "LDT",
-      "stepCode": "notify-contractor-step-2-kqmt",
+      "stepCode": "notify-contractor-step-4-kqlcnt",
       "notifyNo": "IB2600605710",
       "name": "Mua sắm vật tư y tế cho Trung tâm Y tế Chư Prông",
       "regionSlug": "gia-lai",
@@ -2866,16 +2866,18 @@
       "publicDate": "2026-11-10T13:48:45.053",
       "price": 1055005950,
       "category": "Vật tư & hóa chất",
-      "status": "evaluating",
-      "sourceStatus": "OPEN_BID",
-      "statusForNotify": "DXT",
+      "status": "awarded",
+      "sourceStatus": "IS_PUBLISH",
+      "statusForNotify": "CNTTT",
       "bidderCount": 1,
-      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-2-kqmt&id=f7b43482-585b-468c-a5d8-8a72c763e739&notifyId=f7b43482-585b-468c-a5d8-8a72c763e739&inputResultId=&bidOpenId=edf58f03-16e6-40ab-943d-b975a9447302&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600605710&planNo=PL2600388921&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=DTRR",
-      "winnerNames": [],
-      "winningPrice": 0,
-      "decisionDate": "",
-      "resultPublishedDate": "",
-      "hasResult": false,
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=f7b43482-585b-468c-a5d8-8a72c763e739&notifyId=f7b43482-585b-468c-a5d8-8a72c763e739&inputResultId=6826c1bd-0edc-4026-82f9-9c5a65d7ec08&bidOpenId=edf58f03-16e6-40ab-943d-b975a9447302&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600605710&planNo=PL2600388921&pno=&step=kqlcnt&isInternet=1&caseKHKQ=&bidForm=DTRR",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC VẬT TƯ Y TẾ HẢI MINH"
+      ],
+      "winningPrice": 870815500,
+      "decisionDate": "2026-12-07T13:58:15",
+      "resultPublishedDate": "2026-12-07T13:58:16",
+      "hasResult": true,
       "participantNames": [
         "CÔNG TY CỔ PHẦN DƯỢC VẬT TƯ Y TẾ HẢI MINH"
       ],
@@ -94782,7 +94784,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-07T08:04:02.890Z",
+  "fetchedAt": "2026-12-07T08:08:53.121Z",
   "source": "muasamcong-public-api",
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
@@ -94819,12 +94821,17 @@
     "clinicalGoodsHistoryVersion": "clinical-goods-2",
     "filterStrategy": "unified-medical-scope-v25",
     "rescueStrategy": "province-codes-plus-all-location-terms-unified-medical-scope-v25",
-    "lastMedicalRescueAt": "2026-12-07T08:04:02.890Z",
-    "lastMedicalRescueDays": 14,
-    "lastMedicalRescueCandidateCount": 741,
-    "lastMedicalRescueMedicalCount": 30,
+    "lastMedicalRescueAt": "2026-12-07T08:08:53.121Z",
+    "lastMedicalRescueDays": 30,
+    "lastMedicalRescueCandidateCount": 1631,
+    "lastMedicalRescueMedicalCount": 61,
     "lastMedicalRescueNewCount": 0,
     "lastRemovedManualTenderCount": 0,
-    "lastRemovedRejectedStoredCount": 0
+    "lastRemovedRejectedStoredCount": 0,
+    "lastLocationAuditAt": "2026-12-07T08:07:57.384Z",
+    "lastLocationAuditDays": 30,
+    "lastLocationAuditCandidateCount": 1564,
+    "lastLocationAuditMedicalCount": 49,
+    "lastLocationAuditNewCount": 0
   }
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-07T03:31:43.151Z",
+  "rescuedAt": "2026-12-07T08:08:53.121Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,25 +12,25 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 326,
+      "count": 328,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 607,
+      "count": 603,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 48,
+      "count": 47,
       "error": ""
     },
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 80,
+      "count": 81,
       "error": ""
     },
     {
@@ -138,7 +138,7 @@
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 12,
+      "count": 13,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 112,
+      "count": 116,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 100,
+      "count": 102,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 92,
+      "count": 96,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 32,
+      "count": 35,
       "error": ""
     },
     {
@@ -281,17 +281,17 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1618,
-  "acceptedCount": 60,
-  "rejectedCount": 1558,
+  "candidateCount": 1631,
+  "acceptedCount": 61,
+  "rejectedCount": 1570,
   "rejectedReasons": {
-    "excluded:tu van": 522,
-    "excluded:xay dung": 502,
-    "insufficient-medical-context": 311,
+    "excluded:tu van": 523,
+    "excluded:xay dung": 509,
+    "insufficient-medical-context": 314,
     "excluded:sua chua": 53,
-    "excluded:xay lap": 45,
-    "excluded:thuc pham": 19,
-    "excluded:cai tao": 12,
+    "excluded:xay lap": 46,
+    "excluded:thuc pham": 20,
+    "excluded:cai tao": 11,
     "excluded:bao hiem": 11,
     "excluded:bao ve": 9,
     "excluded:tham dinh": 9,
@@ -319,6 +319,21 @@
     "excluded:van phong pham": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600627900",
+      "name": "Mua sắm các mặt hàng thuốc Generic (đấu thầu lại)",
+      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
+      "accepted": true,
+      "score": 125,
+      "reason": "medical-investor+medical-drug-supply",
+      "matched": [
+        "benh vien",
+        "da khoa",
+        "thuoc",
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600627735",
       "name": "Mua thuốc, vật tư y tế cho CBCS và phạm nhân Trại giam Gia Trung 6 tháng đầu năm 2027",
@@ -931,23 +946,32 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600605993",
-      "name": "Mua sắm Trocar dùng cho phẫu thuật",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 155,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "phau thuat",
-        "trung tam y te",
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600629556",
+      "name": "Gói thầu số 5: Cung cấp dịch vụ Tư vấn trích đo bản đồ địa chính, lập hồ sơ thu hồi và giao đất xây dựng; cắm mốc và bàn giao mặt bằng; thực hiện công tác bồi thường giải phóng mặt bằng; khảo sát xây dựng; lập TKKT- DT, TKBVTC, HSMT",
+      "investor": "TỔNG CÔNG TY TRUYỀN TẢI ĐIỆN QUỐC GIA",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "IB2600608763",
+      "name": "27.06.HH Cung cấp cáp đồng bọc các loại",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
     {
       "notifyNo": "IB2600628478",
       "name": "Thuê đường truyền internet FTTH và dịch vụ kênh thuê riêng phục vụ Trung tâm tích hợp dữ liệu của tỉnh (thời hạn thuê 1 năm)",
@@ -1404,34 +1428,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600606234",
-      "name": "Gói thầu số: 16/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600605717",
-      "name": "Gói thầu số 14/2027/XL: Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1227,
-  "afterCount": 1227,
+  "beforeCount": 1228,
+  "afterCount": 1228,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }
