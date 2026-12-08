@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-08T10:57:35.391Z",
+  "rescuedAt": "2026-12-08T15:31:15.467Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 342,
+      "count": 343,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 614,
+      "count": 626,
       "error": ""
     },
     {
@@ -198,7 +198,7 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 49,
+      "count": 50,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 42,
+      "count": 43,
       "error": ""
     },
     {
@@ -281,12 +281,12 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1685,
+  "candidateCount": 1699,
   "acceptedCount": 65,
-  "rejectedCount": 1620,
+  "rejectedCount": 1634,
   "rejectedReasons": {
+    "excluded:xay dung": 535,
     "excluded:tu van": 534,
-    "excluded:xay dung": 522,
     "insufficient-medical-context": 338,
     "excluded:sua chua": 52,
     "excluded:xay lap": 48,
@@ -301,11 +301,11 @@
     "excluded:cong nghe thong tin": 5,
     "excluded:tham tra bao cao kinh te": 5,
     "excluded:giam sat thi cong": 4,
+    "excluded:ve sinh cong nghiep": 3,
     "excluded:may in": 3,
     "excluded:waste-operations": 3,
     "excluded:chat thai": 3,
     "excluded:kiem dinh": 2,
-    "excluded:ve sinh cong nghiep": 2,
     "excluded:may phat dien": 2,
     "excluded:cay xanh": 2,
     "excluded:xang dau": 2,
@@ -951,6 +951,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600630363",
+      "name": "Thuê dịch vụ vệ sinh công nghiệp cho Trung tâm Y tế Vĩnh Thạnh năm 2027",
+      "investor": "TRUNG TÂM Y TẾ VĨNH THẠNH",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:ve sinh cong nghiep",
+      "matched": [
+        "ve sinh cong nghiep"
+      ]
+    },
+    {
       "notifyNo": "IB2600629853",
       "name": "Xây dựng",
       "investor": "Ủy ban nhân dân xã Tuy Phước Tây",
@@ -1407,19 +1418,6 @@
     {
       "notifyNo": "IB2600604854",
       "name": "Gói thầu số 05/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Tây Gia Lai - Số 5",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600604814",
-      "name": "Gói thầu số 04/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Tây Gia Lai - Số 4",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
       "accepted": false,
       "score": -100,
