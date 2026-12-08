@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-08T02:31:29.353Z",
+  "rescuedAt": "2026-12-08T07:16:10.844Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,25 +12,25 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 335,
+      "count": 337,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 608,
+      "count": 610,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 47,
+      "count": 46,
       "error": ""
     },
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 83,
+      "count": 84,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 20,
+      "count": 22,
       "error": ""
     },
     {
@@ -90,7 +90,7 @@
     {
       "name": "Địa danh Đak Đoa",
       "success": true,
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
@@ -204,13 +204,13 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 52,
+      "count": 53,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 117,
+      "count": 123,
       "error": ""
     },
     {
@@ -228,13 +228,13 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 41,
+      "count": 42,
       "error": ""
     },
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 69,
+      "count": 64,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1653,
-  "acceptedCount": 63,
-  "rejectedCount": 1590,
+  "candidateCount": 1664,
+  "acceptedCount": 64,
+  "rejectedCount": 1600,
   "rejectedReasons": {
-    "excluded:tu van": 529,
-    "excluded:xay dung": 510,
-    "insufficient-medical-context": 326,
+    "excluded:tu van": 531,
+    "excluded:xay dung": 515,
+    "insufficient-medical-context": 329,
     "excluded:sua chua": 52,
     "excluded:xay lap": 48,
     "excluded:thuc pham": 20,
@@ -319,6 +319,24 @@
     "excluded:van phong pham": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600631030",
+      "name": "Mua sắm vật tư tiêu hao, hóa chất phục vụ điều trị khoa Nội thận - Lọc máu sử dụng năm 2027-2028",
+      "investor": "Bệnh viện Quân y 15",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle+medical-context-supply",
+      "matched": [
+        "loc mau",
+        "benh vien",
+        "vat tu tieu hao",
+        "hoa chat",
+        "vat tu",
+        "mua",
+        "mua sam",
+        "dieu tri"
+      ]
+    },
     {
       "notifyNo": "IB2600628829",
       "name": "Mua que test ma tuý phục vụ công tác đợt 2",
@@ -929,24 +947,40 @@
         "hoa chat",
         "sinh pham"
       ]
-    },
-    {
-      "notifyNo": "IB2600606705",
-      "name": "Dịch vụ sửa chữa máy xét nghiệm sinh hoá",
-      "investor": "Trung Tâm Y Tế Ayun Pa",
-      "accepted": true,
-      "score": 280,
-      "reason": "explicit-medical-title+medical-equipment-service+medical-investor+laboratory-analyzer-context",
-      "matched": [
-        "may xet nghiem",
-        "trung tam y te",
-        "sua chua",
-        "xet nghiem",
-        "sinh hoa"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600622214",
+      "name": "27.12.HH Cung cấp cấu kiện gia công khu vực Đông Gia Lai",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600629686",
+      "name": "Toàn bộ khối lượng thi công xây dựng",
+      "investor": "Ban Quản lý dịch vụ công ích và Phát triển quỹ đất phường Tam Quan",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600630939",
+      "name": "Dịch vụ giao nhận và vận chuyển giấy chế biến từ kho Khu vực Đà Nẵng đi các tỉnh miền Trung, Tây Nguyên năm 2027",
+      "investor": "TỔNG CÔNG TY GIẤY VIỆT NAM - CÔNG TY TNHH",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
     {
       "notifyNo": "IB2600618955",
       "name": "Gói thầu 01-XL: Xây lắp cụm công trình đầu mối (bao gồm khu nhà quản lý, đường quản lý vận hành, đường dây và trạm biến áp) và hệ thống đường ống Bắc (bao gồm ống chính và hệ thống ống cấp 1+2+3)",
@@ -1398,45 +1432,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600607049",
-      "name": "Gói thầu số 47/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607032",
-      "name": "Gói thầu số: 46/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600606811",
-      "name": "Gói thầu số 33/2027/XL: Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1230,
-  "afterCount": 1230,
+  "beforeCount": 1231,
+  "afterCount": 1231,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }
