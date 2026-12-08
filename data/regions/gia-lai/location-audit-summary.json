@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-07T21:53:58.599Z",
+  "auditedAt": "2026-12-08T02:30:40.312Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
@@ -104,7 +104,7 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 37,
+      "count": 38,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 121,
+      "count": 122,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1583,
+  "candidateCount": 1585,
   "acceptedCount": 51,
-  "rejectedCount": 1532,
+  "rejectedCount": 1534,
   "rejectedReasons": {
     "excluded:tu van": 529,
     "excluded:xay dung": 497,
-    "insufficient-medical-context": 298,
+    "insufficient-medical-context": 301,
     "excluded:sua chua": 51,
     "excluded:xay lap": 41,
     "excluded:thuc pham": 20,
@@ -291,9 +291,9 @@
     "excluded:tham tra bao cao kinh te": 5,
     "excluded:giam sat thi cong": 4,
     "excluded:may in": 3,
-    "excluded:cay xanh": 3,
     "excluded:cong nghe thong tin": 3,
     "excluded:waste-operations": 3,
+    "excluded:cay xanh": 2,
     "excluded:xang dau": 2,
     "excluded:quan ly du an": 2,
     "excluded:may phat dien": 2,
@@ -921,6 +921,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600187065",
+      "name": "Tư vấn thẩm tra báo cáo kinh tế kỹ thuật",
+      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "tham tra bao cao kinh te"
+      ]
+    },
+    {
       "notifyNo": "IB2600626854",
       "name": "Gói thầu số 79/2026/XL - Thi công xây dựng công trình",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
@@ -1355,19 +1367,6 @@
     {
       "notifyNo": "IB2600607575",
       "name": "Gói thầu số 12/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 12",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607561",
-      "name": "Gói thầu số 11/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 11",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
       "accepted": false,
       "score": -100,
