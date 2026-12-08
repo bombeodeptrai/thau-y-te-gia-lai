@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-08T10:48:10.850Z",
+  "rescuedAt": "2026-12-08T13:33:05.428Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,7 +12,7 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 178,
+      "count": 179,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -281,9 +281,9 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 785,
+  "candidateCount": 786,
   "acceptedCount": 42,
-  "rejectedCount": 743,
+  "rejectedCount": 744,
   "rejectedReasons": {
     "excluded:xay dung": 272,
     "excluded:tu van": 199,
@@ -298,6 +298,7 @@
     "excluded:thuc pham": 2,
     "excluded:cay xanh": 2,
     "excluded:tham dinh": 2,
+    "excluded:ve sinh cong nghiep": 1,
     "excluded:may in": 1,
     "excluded:thiet bi tuong lua": 1,
     "excluded:cap dien": 1,
@@ -927,6 +928,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600630363",
+      "name": "Thuê dịch vụ vệ sinh công nghiệp cho Trung tâm Y tế Vĩnh Thạnh năm 2027",
+      "investor": "TRUNG TÂM Y TẾ VĨNH THẠNH",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:ve sinh cong nghiep",
+      "matched": [
+        "ve sinh cong nghiep"
+      ]
+    },
+    {
       "notifyNo": "IB2600629853",
       "name": "Xây dựng",
       "investor": "Ủy ban nhân dân xã Tuy Phước Tây",
@@ -1392,25 +1404,12 @@
         "tu van",
         "giam sat thi cong"
       ]
-    },
-    {
-      "notifyNo": "IB2600604814",
-      "name": "Gói thầu số 04/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Tây Gia Lai - Số 4",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1231,
+  "beforeCount": 1232,
   "afterCount": 1232,
-  "newCount": 1,
+  "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }
