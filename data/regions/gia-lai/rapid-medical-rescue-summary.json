@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-08T05:19:03.517Z",
+  "rescuedAt": "2026-12-08T08:03:03.917Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 173,
+      "count": 175,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 285,
+      "count": 286,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 23,
+      "count": 25,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 59,
+      "count": 60,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 23,
+      "count": 25,
       "error": ""
     },
     {
@@ -276,18 +276,18 @@
     {
       "name": "Địa danh Bệnh viện Sản Nhi tỉnh Gia Lai",
       "success": true,
-      "count": 3,
+      "count": 4,
       "error": ""
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 763,
+  "candidateCount": 768,
   "acceptedCount": 41,
-  "rejectedCount": 722,
+  "rejectedCount": 727,
   "rejectedReasons": {
-    "excluded:xay dung": 265,
+    "excluded:xay dung": 267,
     "excluded:tu van": 196,
-    "insufficient-medical-context": 178,
+    "insufficient-medical-context": 181,
     "excluded:sua chua": 25,
     "excluded:xay lap": 21,
     "excluded:bao hiem": 7,
@@ -926,6 +926,31 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600631103",
+      "name": "Mua sắm bổ sung một số hàng hóa rớt thầu, không có nhà thầu tham dự và một số hàng hóa phát sinh do nhu cầu sử dụng tăng cao của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
+      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
+      "accepted": false,
+      "score": 45,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "benh vien",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600623418",
+      "name": "Gói thầu số 01: Thuê phần mềm Quản lý Bệnh viện (HIS/LIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (RIS/PACS)",
+      "investor": "BỆNH VIỆN TÂM THẦN KINH PLEIKU",
+      "accepted": false,
+      "score": 90,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "benh vien",
+        "chan doan"
+      ]
+    },
+    {
       "notifyNo": "IB2600622214",
       "name": "27.12.HH Cung cấp cấu kiện gia công khu vực Đông Gia Lai",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
@@ -1384,28 +1409,6 @@
         "xay dung",
         "tu van",
         "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607234",
-      "name": "Gói thầu số: 10/2026/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607121",
-      "name": "Gói thầu số: 50/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
       ]
     }
   ],
