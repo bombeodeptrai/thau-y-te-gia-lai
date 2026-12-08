@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-08T00:18:32.640Z",
+  "rescuedAt": "2026-12-08T03:03:15.681Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 171,
+      "count": 172,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 282,
+      "count": 283,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 12,
+      "count": 11,
       "error": ""
     },
     {
@@ -90,7 +90,7 @@
     {
       "name": "Địa danh Đak Đoa",
       "success": true,
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 23,
+      "count": 24,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 58,
+      "count": 59,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 5,
+      "count": 7,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 753,
+  "candidateCount": 761,
   "acceptedCount": 40,
-  "rejectedCount": 713,
+  "rejectedCount": 721,
   "rejectedReasons": {
-    "excluded:xay dung": 260,
-    "excluded:tu van": 198,
-    "insufficient-medical-context": 172,
+    "excluded:xay dung": 261,
+    "excluded:tu van": 200,
+    "insufficient-medical-context": 177,
     "excluded:sua chua": 25,
     "excluded:xay lap": 21,
     "excluded:bao hiem": 7,
@@ -922,6 +922,26 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600629686",
+      "name": "Toàn bộ khối lượng thi công xây dựng",
+      "investor": "Ban Quản lý dịch vụ công ích và Phát triển quỹ đất phường Tam Quan",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600630939",
+      "name": "Dịch vụ giao nhận và vận chuyển giấy chế biến từ kho Khu vực Đà Nẵng đi các tỉnh miền Trung, Tây Nguyên năm 2027",
+      "investor": "TỔNG CÔNG TY GIẤY VIỆT NAM - CÔNG TY TNHH",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "IB2600618955",
       "name": "Gói thầu 01-XL: Xây lắp cụm công trình đầu mối (bao gồm khu nhà quản lý, đường quản lý vận hành, đường dây và trạm biến áp) và hệ thống đường ống Bắc (bao gồm ống chính và hệ thống ống cấp 1+2+3)",
       "investor": "Ban Quản lý Đầu tư và Xây dựng Thủy lợi 7",
@@ -1376,28 +1396,6 @@
     {
       "notifyNo": "IB2600607049",
       "name": "Gói thầu số 47/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607032",
-      "name": "Gói thầu số: 46/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600606811",
-      "name": "Gói thầu số 33/2027/XL: Thi công xây dựng và xử lý hành lang tuyến công trình",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
       "accepted": false,
       "score": -100,
