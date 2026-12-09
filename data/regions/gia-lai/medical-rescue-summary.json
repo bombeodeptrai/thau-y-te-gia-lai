@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-09T04:16:24.733Z",
+  "rescuedAt": "2026-12-09T09:02:19.742Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,25 +12,25 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 341,
+      "count": 342,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 627,
+      "count": 638,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 46,
+      "count": 44,
       "error": ""
     },
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 83,
+      "count": 82,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 13,
+      "count": 14,
       "error": ""
     },
     {
@@ -138,7 +138,7 @@
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 13,
+      "count": 11,
       "error": ""
     },
     {
@@ -150,7 +150,7 @@
     {
       "name": "Địa danh Mang Yang",
       "success": true,
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 126,
+      "count": 127,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 111,
+      "count": 109,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 101,
+      "count": 98,
       "error": ""
     },
     {
@@ -198,19 +198,19 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 51,
+      "count": 50,
       "error": ""
     },
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 53,
+      "count": 54,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 126,
+      "count": 128,
       "error": ""
     },
     {
@@ -270,7 +270,7 @@
     {
       "name": "Địa danh Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -281,23 +281,23 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1697,
-  "acceptedCount": 64,
+  "candidateCount": 1696,
+  "acceptedCount": 63,
   "rejectedCount": 1633,
   "rejectedReasons": {
     "excluded:xay dung": 535,
-    "excluded:tu van": 528,
-    "insufficient-medical-context": 339,
-    "excluded:sua chua": 56,
-    "excluded:xay lap": 48,
-    "excluded:thuc pham": 20,
-    "excluded:bao hiem": 13,
-    "excluded:cai tao": 12,
+    "excluded:tu van": 522,
+    "insufficient-medical-context": 346,
+    "excluded:sua chua": 55,
+    "excluded:xay lap": 45,
+    "excluded:thuc pham": 21,
+    "excluded:cai tao": 14,
+    "excluded:bao hiem": 14,
     "excluded:bao ve": 9,
     "excluded:tham dinh": 9,
     "excluded:may tinh": 7,
     "excluded:trang phuc": 7,
-    "excluded:bao tri": 7,
+    "excluded:bao tri": 6,
     "excluded:cong nghe thong tin": 5,
     "excluded:tham tra bao cao kinh te": 5,
     "excluded:giam sat thi cong": 4,
@@ -308,15 +308,15 @@
     "excluded:kiem dinh": 2,
     "excluded:may phat dien": 2,
     "excluded:cay xanh": 2,
-    "excluded:xang dau": 2,
     "excluded:quan ly du an": 2,
+    "excluded:van phong pham": 2,
     "excluded:bao duong": 2,
     "excluded:thiet bi tuong lua": 1,
     "excluded:cap dien": 1,
     "excluded:tu dien": 1,
+    "excluded:xang dau": 1,
     "excluded:in an": 1,
-    "excluded:suat an": 1,
-    "excluded:van phong pham": 1
+    "excluded:suat an": 1
   },
   "acceptedDiagnostics": [
     {
@@ -951,6 +951,94 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600631969",
+      "name": "Gói thầu 01: Thi công xây dựng công trình và cung cấp, lắp đặt thiết bị",
+      "investor": "Ban Quản lý xã Mang Yang, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600601189",
+      "name": "Gói thầu 26DAY-G20: Cung cấp dây nhôm lõi thép các loại cho Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600601313",
+      "name": "Gói thầu 26DAY-G32: Cung cấp cáp bọc trung áp các loại đến 150mm2 cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600601375",
+      "name": "Gói thầu 26DAY-G33: Cung cấp cáp bọc trung áp 185mm2 cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600601418",
+      "name": "Gói thầu 26DAY-G34: Cung cấp cáp bọc trung áp trên 185mm2 cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600600678",
+      "name": "Gói thầu 26DAY-G27: Cung cấp cáp ngầm trung áp các loại cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600600813",
+      "name": "Gói thầu 26DAY-G25: Cung cấp cáp nhôm bọc vặn xoắn 0,6kV ABC 95mm2 cho Gia Lai",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600601046",
+      "name": "Gói thầu 26DAY-G21: Cung cấp cáp nhôm bọc vặn xoắn 0,6kV ABC đến 70mm2 cho Đà Nẵng, Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
       "notifyNo": "IB2600607918",
       "name": "27.03.HH Cung cấp cột bê tông ly tâm, móng cột khu vực Tây Gia Lai",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
@@ -1317,116 +1405,12 @@
         "tu van",
         "giam sat thi cong"
       ]
-    },
-    {
-      "notifyNo": "IB2600607648",
-      "name": "Gói thầu số 17/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 17",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607634",
-      "name": "Gói thầu số 16/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 16",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607617",
-      "name": "Gói thầu số 15/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 15",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607600",
-      "name": "Gói thầu số 14/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 14",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607589",
-      "name": "Gói thầu số 13/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 13",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607575",
-      "name": "Gói thầu số 12/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 12",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607561",
-      "name": "Gói thầu số 11/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 11",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607538",
-      "name": "Gói thầu số 10/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 10",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1232,
-  "afterCount": 1232,
+  "beforeCount": 1233,
+  "afterCount": 1233,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }
