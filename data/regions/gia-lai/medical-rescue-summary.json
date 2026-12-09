@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-09T09:02:19.742Z",
+  "rescuedAt": "2026-12-09T11:20:35.482Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 342,
+      "count": 334,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 638,
+      "count": 629,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 82,
+      "count": 81,
       "error": ""
     },
     {
@@ -66,7 +66,7 @@
     {
       "name": "Địa danh Chư Păh",
       "success": true,
-      "count": 7,
+      "count": 6,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 38,
+      "count": 37,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 109,
+      "count": 107,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 98,
+      "count": 97,
       "error": ""
     },
     {
@@ -204,19 +204,19 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 54,
+      "count": 56,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 128,
+      "count": 126,
       "error": ""
     },
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 36,
+      "count": 38,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 64,
+      "count": 62,
       "error": ""
     },
     {
@@ -281,22 +281,22 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1696,
-  "acceptedCount": 63,
-  "rejectedCount": 1633,
+  "candidateCount": 1686,
+  "acceptedCount": 62,
+  "rejectedCount": 1624,
   "rejectedReasons": {
-    "excluded:xay dung": 535,
-    "excluded:tu van": 522,
-    "insufficient-medical-context": 346,
-    "excluded:sua chua": 55,
+    "excluded:xay dung": 529,
+    "excluded:tu van": 521,
+    "insufficient-medical-context": 344,
+    "excluded:sua chua": 57,
     "excluded:xay lap": 45,
     "excluded:thuc pham": 21,
     "excluded:cai tao": 14,
     "excluded:bao hiem": 14,
     "excluded:bao ve": 9,
     "excluded:tham dinh": 9,
-    "excluded:may tinh": 7,
-    "excluded:trang phuc": 7,
+    "excluded:may tinh": 6,
+    "excluded:trang phuc": 6,
     "excluded:bao tri": 6,
     "excluded:cong nghe thong tin": 5,
     "excluded:tham tra bao cao kinh te": 5,
@@ -951,6 +951,49 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600622958",
+      "name": "TC-01 : Thi công xây dựng",
+      "investor": "Phòng Kinh tế xã Nhơn Châu",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632296",
+      "name": "Gói thầu số 3: Mua sắm, trang bị bổ sung thiết bị mạng nội bộ; bổ sung thiết bị lưu trữ, sao lưu dữ liệu, phần mềm và các thiết bị công nghệ thông tin phục vụ hoạt động chuyên môn; Mua sắm bổ sung trang thiết bị phục vụ hệ thống họp trực tuyến",
+      "investor": "Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cong nghe thong tin",
+      "matched": [
+        "cong nghe thong tin"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632202",
+      "name": "Thi công xây dựng Dự án: Đầu tư ô chôn lấp tạm tại khu vực sân ủ lên men thuộc Khu xử lý chất thải rắn Long Mỹ",
+      "investor": "Ban Quản lý dịch vụ công Quy Nhơn",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "chat thai"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632713",
+      "name": "Triển khai, lắp đặt phát sóng thiết bị reuse cho các trạm bổ sung dung lượng mạng 4G",
+      "investor": "Trung tâm Mạng lưới MobiFone - Chi nhánh Tổng công ty Viễn thông MobiFone",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "IB2600631969",
       "name": "Gói thầu 01: Thi công xây dựng công trình và cung cấp, lắp đặt thiết bị",
       "investor": "Ban Quản lý xã Mang Yang, tỉnh Gia Lai",
@@ -1354,56 +1397,6 @@
       "matched": [
         "xay dung",
         "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600616611",
-      "name": "SCL2027-XL/ 15: Thi công xây dựng và lắp đặt vật tư, thiết bị các công trình Sửa chữa lớn đường dây hạ áp khu vực Quy Nhơn năm 2027",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua",
-        "duong day"
-      ]
-    },
-    {
-      "notifyNo": "IB2600616491",
-      "name": "SCL2027-XL/ 16: Thi công xây dựng và lắp đặt vật tư, thiết bị các công trình SCL đường dây hạ áp khu vực Phú Tài năm 2027",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "duong day"
-      ]
-    },
-    {
-      "notifyNo": "IB2600614844",
-      "name": "SCL2027-XL/09: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZHA khu vực Phú Phong năm 2027",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600617473",
-      "name": "Gói thầu số 79/2026/GS - Tư vấn giám sát thi công xây dựng công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
       ]
     }
   ],
