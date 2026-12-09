@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-09T07:48:09.587Z",
+  "rescuedAt": "2026-12-09T08:33:12.963Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 180,
+      "count": 185,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 313,
+      "count": 318,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 13,
+      "count": 12,
       "error": ""
     },
     {
@@ -66,7 +66,7 @@
     {
       "name": "Địa danh Chư Păh",
       "success": true,
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 63,
+      "count": 62,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 23,
+      "count": 24,
       "error": ""
     },
     {
@@ -270,7 +270,7 @@
     {
       "name": "Địa danh Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -281,21 +281,21 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 803,
-  "acceptedCount": 41,
-  "rejectedCount": 762,
+  "candidateCount": 796,
+  "acceptedCount": 31,
+  "rejectedCount": 765,
   "rejectedReasons": {
-    "excluded:xay dung": 287,
-    "excluded:tu van": 195,
-    "insufficient-medical-context": 189,
-    "excluded:sua chua": 29,
+    "excluded:xay dung": 286,
+    "insufficient-medical-context": 195,
+    "excluded:tu van": 191,
+    "excluded:sua chua": 30,
     "excluded:xay lap": 20,
     "excluded:bao hiem": 8,
     "excluded:cai tao": 7,
     "excluded:cong nghe thong tin": 4,
+    "excluded:thuc pham": 3,
     "excluded:may tinh": 3,
     "excluded:bao ve": 2,
-    "excluded:thuc pham": 2,
     "excluded:cay xanh": 2,
     "excluded:tham dinh": 2,
     "excluded:ve sinh cong nghiep": 1,
@@ -663,6 +663,23 @@
       ]
     },
     {
+      "notifyNo": "IB2600632520",
+      "name": "Mua sắm vật tư y tế, hóa chất",
+      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "accepted": true,
+      "score": 200,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle",
+      "matched": [
+        "vat tu y te",
+        "benh vien",
+        "da khoa",
+        "hoa chat",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "DC2600191896",
       "name": "Bảo trì, bảo dưỡng, hiệu chuẩn, hiệu chỉnh máy móc, thiết bị phục vụ công tác chuyên môn của các khoa phòng năm 2026 (đấu thầu lại)",
       "investor": "Trung tâm Kiểm soát bệnh tật tỉnh Gia Lai",
@@ -729,23 +746,6 @@
       ]
     },
     {
-      "notifyNo": "DC2600151527",
-      "name": "Mua sắm Máy cưa bột cho khoa Ngoại, phẫu thuật-Gây mê hồi sức để phục vụ công tác khám chữa bệnh năm 2026 của Trung tâm Y tế An Khê",
-      "investor": "TRUNG TÂM Y TẾ AN KHÊ",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "phau thuat",
-        "trung tam y te",
-        "mua",
-        "mua sam",
-        "kham chua benh",
-        "chua benh",
-        "hoi suc"
-      ]
-    },
-    {
       "notifyNo": "DC2600164524",
       "name": "Dịch vụ sửa chữa cửa lùa phòng X-quang",
       "investor": "Trung Tâm Y Tế Ayun Pa",
@@ -797,136 +797,75 @@
       "matched": [
         "trung tam y te"
       ]
-    },
+    }
+  ],
+  "rejectedDiagnostics": [
     {
-      "notifyNo": "IB2600615954",
-      "name": "Mua sắm chiếu, nệm, đồ vải tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 135,
-      "reason": "explicit-medical-title+medical-investor",
+      "notifyNo": "IB2600601189",
+      "name": "Gói thầu 26DAY-G20: Cung cấp dây nhôm lõi thép các loại cho Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
       "matched": [
-        "khăn trải bàn mổ",
-        "khăn gói đồ hấp",
-        "trung tam y te",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600566906",
-      "name": "Cung cấp đồ vải, quần áo người bệnh tại Trung tâm Y tế Phù Cát năm 2026",
-      "investor": "Trung tâm Y tế Phù Cát",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "trung tam y te",
-        "quan ao nguoi benh",
         "cung cap"
       ]
     },
     {
-      "notifyNo": "IB2600388994",
-      "name": "Mua sắm Trang phục y tế và đồ vải của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
-      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
+      "notifyNo": "IB2600601313",
+      "name": "Gói thầu 26DAY-G32: Cung cấp cáp bọc trung áp các loại đến 150mm2 cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
       "matched": [
-        "benh vien",
-        "mua",
-        "mua sam"
+        "cung cap"
       ]
     },
     {
-      "notifyNo": "IB2600384423",
-      "name": "Cung ứng đồ vải chuyên môn của Bệnh viện ĐKKV Bồng Sơn",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
+      "notifyNo": "IB2600601375",
+      "name": "Gói thầu 26DAY-G33: Cung cấp cáp bọc trung áp 185mm2 cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
       "matched": [
-        "benh vien",
-        "da khoa",
-        "cung ung"
+        "cung cap"
       ]
     },
     {
-      "notifyNo": "IB2600394945",
-      "name": "Mua sắm chiếu, nệm, đồ vải phục vụ khám chữa bệnh năm 2026 tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 155,
-      "reason": "explicit-medical-title+medical-investor",
+      "notifyNo": "IB2600601418",
+      "name": "Gói thầu 26DAY-G34: Cung cấp cáp bọc trung áp trên 185mm2 cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
       "matched": [
-        "đồ vải phục vụ khám chữa bệnh",
-        "trung tam y te",
-        "mua",
-        "mua sam",
-        "kham chua benh",
-        "chua benh"
+        "cung cap"
       ]
     },
     {
-      "notifyNo": "IB2600237961",
-      "name": "Mua sắm trang phục bảo hộ lao động cho viên chức người lao động, quần áo người bệnh, áo người nhà bệnh nhân và Drap trải giường, đồ vải phục vụ chuyên môn tại Bệnh viện Lao và Bệnh phổi Quy Nhơn năm 2026",
-      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
-      "accepted": true,
-      "score": 115,
-      "reason": "medical-investor+medical-context-supply",
+      "notifyNo": "IB2600600678",
+      "name": "Gói thầu 26DAY-G27: Cung cấp cáp ngầm trung áp các loại cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
       "matched": [
-        "benh vien",
-        "quan ao nguoi benh",
-        "mua",
-        "mua sam",
-        "benh nhan"
+        "cung cap"
       ]
     },
     {
-      "notifyNo": "IB2600097481",
-      "name": "May đồ vải cho các khoa, phòng để phục vụ công tác khám chữa bệnh, làm thủ thuật và phẫu thuật của Trung tâm Y tế Quy Nhơn 2026.",
-      "investor": "Trung tâm Y tế Quy Nhơn",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+medical-investor",
+      "notifyNo": "IB2600600813",
+      "name": "Gói thầu 26DAY-G25: Cung cấp cáp nhôm bọc vặn xoắn 0,6kV ABC 95mm2 cho Gia Lai",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
       "matched": [
-        "phau thuat",
-        "trung tam y te",
-        "kham chua benh",
-        "chua benh"
+        "cung cap"
       ]
     },
-    {
-      "notifyNo": "IB2600022902",
-      "name": "Mua sắm trang thiết bị đào tạo ngành Điều dưỡng, Dược và Kỹ thuật Xét nghiệm Y học năm 2025 (đợt 2)",
-      "investor": "Trường Cao đẳng Y tế Gia Lai",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+laboratory-analyzer-context",
-      "matched": [
-        "đào tạo ngành điều dưỡng",
-        "xet nghiem",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2500358338",
-      "name": "Mua sắm trang thiết bị đào tạo ngành Điều dưỡng, Dược và Kỹ thuật Xét nghiệm Y học năm 2025",
-      "investor": "Trường Cao đẳng Y tế Gia Lai",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+laboratory-analyzer-context",
-      "matched": [
-        "đào tạo ngành điều dưỡng",
-        "xet nghiem",
-        "mua",
-        "mua sam"
-      ]
-    }
-  ],
-  "rejectedDiagnostics": [
     {
       "notifyNo": "IB2600601046",
       "name": "Gói thầu 26DAY-G21: Cung cấp cáp nhôm bọc vặn xoắn 0,6kV ABC đến 70mm2 cho Đà Nẵng, Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
@@ -1318,90 +1257,12 @@
         "tu van",
         "giam sat thi cong"
       ]
-    },
-    {
-      "notifyNo": "IB2600607634",
-      "name": "Gói thầu số 16/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 16",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607617",
-      "name": "Gói thầu số 15/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 15",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607600",
-      "name": "Gói thầu số 14/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 14",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607589",
-      "name": "Gói thầu số 13/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 13",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607575",
-      "name": "Gói thầu số 12/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 12",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607561",
-      "name": "Gói thầu số 11/2027/TVGS: Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị các công trình ĐTXD năm 2027 khu vực Đông Gia Lai - Số 11",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
   "beforeCount": 1232,
-  "afterCount": 1232,
-  "newCount": 0,
+  "afterCount": 1233,
+  "newCount": 1,
   "filterStrategy": "unified-medical-scope-v25"
 }
