@@ -72,7 +72,7 @@
       "status": "open",
       "sourceStatus": "01",
       "statusForNotify": "",
-      "bidderCount": null,
+      "bidderCount": 0,
       "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=reoffer-price-step-1&id=d63794f9-e51a-415e-a204-66135ab11df0&notifyId=d63794f9-e51a-415e-a204-66135ab11df0&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600631030&planNo=PL2600447052&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
       "winnerNames": [],
       "winningPrice": 0,
@@ -84,7 +84,9 @@
       "loserDetails": [],
       "winningModels": [],
       "losingModels": [],
-      "losingModelDisclosure": ""
+      "losingModelDisclosure": "",
+      "sourceBidderCount": null,
+      "sourceStage": "official-public-search"
     },
     {
       "id": "5b729564-f233-4263-a5a7-75d484346ac7",
@@ -112,7 +114,7 @@
       "status": "open",
       "sourceStatus": "01",
       "statusForNotify": "",
-      "bidderCount": null,
+      "bidderCount": 0,
       "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-1-tbmt&id=5b729564-f233-4263-a5a7-75d484346ac7&notifyId=5b729564-f233-4263-a5a7-75d484346ac7&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600628829&planNo=PL2600442677&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=CHCT",
       "winnerNames": [],
       "winningPrice": 0,
@@ -124,7 +126,9 @@
       "loserDetails": [],
       "winningModels": [],
       "losingModels": [],
-      "losingModelDisclosure": ""
+      "losingModelDisclosure": "",
+      "sourceBidderCount": null,
+      "sourceStage": "official-public-search"
     },
     {
       "id": "DC2600170432",
@@ -57032,7 +57036,7 @@
         "LM-118",
         "TYT01K",
         "NP-MC423WG",
-        "Thánh Gióng  VN800",
+        "Thánh Gióng VN800",
         "E-Studio 2329A",
         "UVILINE 9600",
         "FC5706",
@@ -95299,7 +95303,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-09T07:31:15.216Z",
+  "fetchedAt": "2026-12-09T07:48:09.587Z",
   "source": "muasamcong-public-api",
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
@@ -95332,6 +95336,16 @@
       "máy xét nghiệm",
       "máy siêu âm",
       "máy thở"
-    ]
+    ],
+    "clinicalGoodsHistoryVersion": "clinical-goods-2",
+    "filterStrategy": "unified-medical-scope-v25",
+    "rescueStrategy": "province-codes-plus-all-location-terms-unified-medical-scope-v25",
+    "lastMedicalRescueAt": "2026-12-09T07:48:09.587Z",
+    "lastMedicalRescueDays": 14,
+    "lastMedicalRescueCandidateCount": 803,
+    "lastMedicalRescueMedicalCount": 41,
+    "lastMedicalRescueNewCount": 0,
+    "lastRemovedManualTenderCount": 0,
+    "lastRemovedRejectedStoredCount": 0
   }
 }
