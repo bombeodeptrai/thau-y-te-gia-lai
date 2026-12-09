@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-09T11:19:57.232Z",
+  "auditedAt": "2026-12-09T16:00:44.161Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 629,
+      "count": 634,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
@@ -194,7 +194,7 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 56,
+      "count": 57,
       "error": ""
     },
     {
@@ -218,7 +218,7 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 44,
+      "count": 38,
       "error": ""
     },
     {
@@ -230,7 +230,7 @@
     {
       "term": "Hoài Ân",
       "success": true,
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1614,
+  "candidateCount": 1613,
   "acceptedCount": 50,
-  "rejectedCount": 1564,
+  "rejectedCount": 1563,
   "rejectedReasons": {
-    "excluded:tu van": 520,
+    "excluded:tu van": 516,
     "excluded:xay dung": 514,
-    "insufficient-medical-context": 317,
+    "insufficient-medical-context": 319,
     "excluded:sua chua": 55,
     "excluded:xay lap": 40,
     "excluded:thuc pham": 21,
@@ -289,8 +289,8 @@
     "excluded:may tinh": 6,
     "excluded:trang phuc": 5,
     "excluded:tham tra bao cao kinh te": 5,
+    "excluded:cong nghe thong tin": 4,
     "excluded:giam sat thi cong": 4,
-    "excluded:cong nghe thong tin": 3,
     "excluded:may in": 3,
     "excluded:cay xanh": 2,
     "excluded:quan ly du an": 2,
@@ -926,6 +926,75 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600632364",
+      "name": "Toàn bộ khối lượng xây dựng công trình và thiết bị.Dự án: Trường Trung học phổ thông Hoài Ân, hạng mục: Xây mới nhà học 03 tầng 15 phòng học lý thuyết; nhà thi đấu đa năng; các hạng mục phụ và trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632320",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường Trung học phổ thông Số 1 Phù Cát, hạng mục: xây dựng mới dãy nhà 03 tầng 18 phòng; cải tạo dãy nhà 02 tầng 08 phòng học, khu hiệu bộ; sửa chữa sân đường nội bộ, tường rào; xây dựng mới các hạng mục phụ khác và trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "cai tao",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632280",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án Trường THPTchuyên Hùng Vương, hạng mục: Ký túc xá và các hạng mục phụ.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632897",
+      "name": "Gói thầu số 3: Mua sắm, trang bị bổ sung thiết bị mạng nội bộ; bổ sung thiết bị lưu trữ, sao lưu dữ liệu, phần mềm và các thiết bị công nghệ thông tin phục vụ hoạt động chuyên môn; Mua sắm bổ sung trang thiết bị phục vụ hệ thống họp trực tuyến",
+      "investor": "Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cong nghe thong tin",
+      "matched": [
+        "cong nghe thong tin"
+      ]
+    },
+    {
+      "notifyNo": "DC2600189075",
+      "name": "Mua sắm hàng tiếp thị bàn ủi hơi nước cho Agribank chi nhánh An Khê Đông Gia Lai",
+      "investor": "Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam - Chi nhánh An Khê Đông Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600623875",
+      "name": "10102608_ĐTRR_VTNet_XL2026: Thi công cải tạo nâng cấp hệ thống điện lưới cho trạm BTS năm 2026 tại tỉnh Gia Lai",
+      "investor": "TỔNG CÔNG TY MẠNG LƯỚI VIETTEL - CHI NHÁNH TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cai tao",
+      "matched": [
+        "cai tao"
+      ]
+    },
+    {
       "notifyNo": "DC2600196404",
       "name": "Mua sắm máy móc thiết bị",
       "investor": "Công an tỉnh Gia Lai",
@@ -1329,79 +1398,6 @@
         "xay dung",
         "tu van",
         "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600616473",
-      "name": "SCL2027-XL/13: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa lớn đường dây hạ áp khu vực Phù Mỹ năm 2027",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua",
-        "duong day"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607921",
-      "name": "27.05.HH Cung cấp dây cáp vặn xoắn hạ thế ABC các loại",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "DC2600190935",
-      "name": "Tư vấn lập HSMT, đánh giá HSDT các gói thầu số 1, 2, 3, 4, 5 - Hợp phần I",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600171261",
-      "name": "Tư vấn thẩm định hồ sơ yêu cầu và kết quả lựa chọn nhà thầu gói thầu Thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "tham dinh"
-      ]
-    },
-    {
-      "notifyNo": "DC2600184799",
-      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600184738",
-      "name": "Tư vấn thẩm định hồ sơ yêu cầu và kết quả lựa chọn nhà thầu gói thầu Thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "tham dinh"
       ]
     }
   ],

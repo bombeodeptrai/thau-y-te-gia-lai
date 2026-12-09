@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-09T11:20:35.482Z",
+  "rescuedAt": "2026-12-09T16:01:31.794Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 334,
+      "count": 341,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 629,
+      "count": 634,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 56,
+      "count": 57,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 44,
+      "count": 38,
       "error": ""
     },
     {
@@ -240,7 +240,7 @@
     {
       "name": "Địa danh Hoài Ân",
       "success": true,
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1686,
+  "candidateCount": 1687,
   "acceptedCount": 62,
-  "rejectedCount": 1624,
+  "rejectedCount": 1625,
   "rejectedReasons": {
     "excluded:xay dung": 529,
-    "excluded:tu van": 521,
-    "insufficient-medical-context": 344,
+    "excluded:tu van": 517,
+    "insufficient-medical-context": 348,
     "excluded:sua chua": 57,
     "excluded:xay lap": 45,
     "excluded:thuc pham": 21,
@@ -295,10 +295,10 @@
     "excluded:bao hiem": 14,
     "excluded:bao ve": 9,
     "excluded:tham dinh": 9,
+    "excluded:cong nghe thong tin": 6,
     "excluded:may tinh": 6,
     "excluded:trang phuc": 6,
     "excluded:bao tri": 6,
-    "excluded:cong nghe thong tin": 5,
     "excluded:tham tra bao cao kinh te": 5,
     "excluded:giam sat thi cong": 4,
     "excluded:ve sinh cong nghiep": 3,
@@ -951,6 +951,96 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600632942",
+      "name": "Gói thầu số 02: Mua sắm thức ăn hỗn hợp cho đàn gia súc",
+      "investor": "TRUNG TÂM GIỐNG NÔNG NGHIỆP",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632954",
+      "name": "Gói thầu số 03: Mua sắm thức ăn hỗn hợp cho đàn giống thủy sản",
+      "investor": "TRUNG TÂM GIỐNG NÔNG NGHIỆP",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632364",
+      "name": "Toàn bộ khối lượng xây dựng công trình và thiết bị.Dự án: Trường Trung học phổ thông Hoài Ân, hạng mục: Xây mới nhà học 03 tầng 15 phòng học lý thuyết; nhà thi đấu đa năng; các hạng mục phụ và trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632320",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường Trung học phổ thông Số 1 Phù Cát, hạng mục: xây dựng mới dãy nhà 03 tầng 18 phòng; cải tạo dãy nhà 02 tầng 08 phòng học, khu hiệu bộ; sửa chữa sân đường nội bộ, tường rào; xây dựng mới các hạng mục phụ khác và trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "cai tao",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632280",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án Trường THPTchuyên Hùng Vương, hạng mục: Ký túc xá và các hạng mục phụ.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632897",
+      "name": "Gói thầu số 3: Mua sắm, trang bị bổ sung thiết bị mạng nội bộ; bổ sung thiết bị lưu trữ, sao lưu dữ liệu, phần mềm và các thiết bị công nghệ thông tin phục vụ hoạt động chuyên môn; Mua sắm bổ sung trang thiết bị phục vụ hệ thống họp trực tuyến",
+      "investor": "Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cong nghe thong tin",
+      "matched": [
+        "cong nghe thong tin"
+      ]
+    },
+    {
+      "notifyNo": "IB2600623875",
+      "name": "10102608_ĐTRR_VTNet_XL2026: Thi công cải tạo nâng cấp hệ thống điện lưới cho trạm BTS năm 2026 tại tỉnh Gia Lai",
+      "investor": "TỔNG CÔNG TY MẠNG LƯỚI VIETTEL - CHI NHÁNH TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cai tao",
+      "matched": [
+        "cai tao"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632608",
+      "name": "Quản lý vận hành nhà máy xử lý nước thải Nhơn Bình, nhà máy xử lý nước thải 2A, các trạm bơm và hệ thống giếng tách, tuyến ống áp lực giai đoạn 2027 - 2028",
+      "investor": "Ban Quản lý dịch vụ công Quy Nhơn",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "IB2600622958",
       "name": "TC-01 : Thi công xây dựng",
       "investor": "Phòng Kinh tế xã Nhơn Châu",
@@ -1308,95 +1398,6 @@
       "reason": "excluded:xay dung",
       "matched": [
         "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600629657",
-      "name": "Mua sữa thực hiện chế độ bồi dưỡng độc hại bằng hiện vật cho viên chức, người lao động của Trung tâm Kiểm soát bệnh tật tỉnh Gia Lai",
-      "investor": "Trung tâm Kiểm soát bệnh tật tỉnh Gia Lai",
-      "accepted": false,
-      "score": 35,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "trung tam kiem soat benh tat",
-        "mua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600630106",
-      "name": "Thi công xây dựng, cung cấp và lắp đặt thiết bị",
-      "investor": "Ban Quản lý dịch vụ công Quy Nhơn",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600629556",
-      "name": "Gói thầu số 5: Cung cấp dịch vụ Tư vấn trích đo bản đồ địa chính, lập hồ sơ thu hồi và giao đất xây dựng; cắm mốc và bàn giao mặt bằng; thực hiện công tác bồi thường giải phóng mặt bằng; khảo sát xây dựng; lập TKKT- DT, TKBVTC, HSMT",
-      "investor": "TỔNG CÔNG TY TRUYỀN TẢI ĐIỆN QUỐC GIA",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600608763",
-      "name": "27.06.HH Cung cấp cáp đồng bọc các loại",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600628478",
-      "name": "Thuê đường truyền internet FTTH và dịch vụ kênh thuê riêng phục vụ Trung tâm tích hợp dữ liệu của tỉnh (thời hạn thuê 1 năm)",
-      "investor": "Trung tâm Chuyển đổi số",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600610863",
-      "name": "Gói thầu số 3: Thi công xây dựng",
-      "investor": "Khu Quản lý đường bộ III",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600617068",
-      "name": "Gói thầu 26TBC-G38: Cung cấp VTTB 110kV",
-      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600615461",
-      "name": "SCL2027-XL/01: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa ĐZHA khu vực Ia Grai năm 2027",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua"
       ]
     }
   ],
