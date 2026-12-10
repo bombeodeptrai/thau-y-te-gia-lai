@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-10T07:46:47.983Z",
+  "rescuedAt": "2026-12-10T11:38:01.209Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 628,
+      "count": 632,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 82,
+      "count": 83,
       "error": ""
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "Địa danh Ayun Pa",
       "success": true,
-      "count": 19,
+      "count": 20,
       "error": ""
     },
     {
@@ -120,7 +120,7 @@
     {
       "name": "Địa danh Ia Grai",
       "success": true,
-      "count": 16,
+      "count": 15,
       "error": ""
     },
     {
@@ -138,19 +138,19 @@
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 11,
+      "count": 10,
       "error": ""
     },
     {
       "name": "Địa danh Krông Pa",
       "success": true,
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
       "name": "Địa danh Mang Yang",
       "success": true,
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 124,
+      "count": 122,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 104,
+      "count": 103,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 97,
+      "count": 98,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 56,
+      "count": 59,
       "error": ""
     },
     {
@@ -281,26 +281,26 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1663,
-  "acceptedCount": 62,
-  "rejectedCount": 1601,
+  "candidateCount": 1672,
+  "acceptedCount": 60,
+  "rejectedCount": 1612,
   "rejectedReasons": {
-    "excluded:xay dung": 523,
-    "excluded:tu van": 502,
-    "insufficient-medical-context": 350,
+    "excluded:xay dung": 526,
+    "excluded:tu van": 508,
+    "insufficient-medical-context": 351,
     "excluded:sua chua": 55,
-    "excluded:xay lap": 45,
+    "excluded:xay lap": 44,
     "excluded:thuc pham": 21,
     "excluded:cai tao": 15,
-    "excluded:bao hiem": 14,
-    "excluded:bao ve": 9,
+    "excluded:bao hiem": 13,
+    "excluded:bao ve": 10,
     "excluded:tham dinh": 7,
     "excluded:cong nghe thong tin": 6,
+    "excluded:may tinh": 6,
     "excluded:trang phuc": 6,
     "excluded:bao tri": 6,
-    "excluded:may tinh": 5,
+    "excluded:giam sat thi cong": 5,
     "excluded:tham tra bao cao kinh te": 5,
-    "excluded:giam sat thi cong": 4,
     "excluded:ve sinh cong nghiep": 3,
     "excluded:may in": 3,
     "excluded:chat thai": 3,
@@ -343,6 +343,35 @@
       "reason": "explicit-medical-title",
       "matched": [
         "x quang",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600607296",
+      "name": "Mua sắm thiết bị xét nghiệm huyết học và nước tiểu",
+      "investor": "Ban quản lý chương trình đầu tư phát triển mạng lưới y tế cơ sở vùng khó khăn",
+      "accepted": true,
+      "score": 165,
+      "reason": "explicit-medical-title+laboratory-analyzer-context",
+      "matched": [
+        "thiết bị xét nghiệm huyết học",
+        "xet nghiem",
+        "huyet hoc",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600631103",
+      "name": "Mua sắm bổ sung một số hàng hóa rớt thầu, không có nhà thầu tham dự và một số hàng hóa phát sinh do nhu cầu sử dụng tăng cao của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
+      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vật tư y tế",
+        "benh vien",
         "mua",
         "mua sam"
       ]
@@ -913,43 +942,67 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600588130",
-      "name": "Mua sắm Vật tư y tế, hóa chất, sinh phẩm năm 2026-2027 của Bệnh viện Đa khoa Gia Lai (Đợt 3)",
-      "investor": "Bệnh viện Đa khoa Gia Lai",
-      "accepted": true,
-      "score": 225,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "vat tu y te",
-        "benh vien",
-        "da khoa",
-        "hoa chat",
-        "sinh pham",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600605303",
-      "name": "Gói thầu số 03: Mua sắm hóa chất, vật tư y tế bổ sung cho Bệnh viện Quân y 13 năm 2026-2027",
-      "investor": "Bệnh viện Quân y 13",
-      "accepted": true,
-      "score": 200,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle",
-      "matched": [
-        "vat tu y te",
-        "benh vien",
-        "hoa chat",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600633635",
+      "name": "Mua Phân vô cơ và Mùn Hữu cơ phục vụ sản xuất năm 2027 số 1",
+      "investor": "NHÀ MÁY VI SINH - CHI NHÁNH TỔNG CÔNG TY 15",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600633127",
+      "name": "Mua sắm máy đo gió kiểu hiện số, bộ lưu giữ số liệu và tích hợp truyền tin thay thế cho các trạm khí tượng ven biển phục vụ dự báo bão",
+      "investor": "Trung tâm Kỹ thuật quan trắc khí tượng thủy văn",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600629066",
+      "name": "Cung cấp dịch vụ chăm sóc cây xanh và cảnh quan, vệ sinh tạp vụ, bảo vệ tại Trung tâm Khám phá khoa học và Đổi mới sáng tạo năm 2027",
+      "investor": "Trung tâm Khám phá khoa học và đổi mới sáng tạo",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:bao ve",
+      "matched": [
+        "bao ve",
+        "cay xanh"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632648",
+      "name": "Thi công xây dựng công trình + thiết bị",
+      "investor": "TRUNG TÂM DỊCH VỤ SỰ NGHIỆP CÔNG XÃ MANG YANG",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600633068",
+      "name": "Mua sắm bộ điều chế, đèn phát và bộ lưu điện thay thế cho các trạm ra đa thời tiết",
+      "investor": "Trung tâm Kỹ thuật quan trắc khí tượng thủy văn",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600623192",
       "name": "Thuê phần mềm HIS (bao gồm LIS), EMR và PACS tại Trung tâm Y tế Kbang",
@@ -959,20 +1012,6 @@
       "reason": "insufficient-medical-context",
       "matched": [
         "trung tam y te"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607296",
-      "name": "Mua sắm thiết bị xét nghiệm huyết học và nước tiểu",
-      "investor": "Ban quản lý chương trình đầu tư phát triển mạng lưới y tế cơ sở vùng khó khăn",
-      "accepted": false,
-      "score": 65,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "xet nghiem",
-        "huyet hoc",
-        "mua",
-        "mua sam"
       ]
     },
     {
@@ -1344,19 +1383,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600631103",
-      "name": "Mua sắm bổ sung một số hàng hóa rớt thầu, không có nhà thầu tham dự và một số hàng hóa phát sinh do nhu cầu sử dụng tăng cao của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
-      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
-      "accepted": false,
-      "score": 45,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "benh vien",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
       "notifyNo": "IB2600623418",
       "name": "Gói thầu số 01: Thuê phần mềm Quản lý Bệnh viện (HIS/LIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (RIS/PACS)",
       "investor": "BỆNH VIỆN TÂM THẦN KINH PLEIKU",
@@ -1367,43 +1393,12 @@
         "benh vien",
         "chan doan"
       ]
-    },
-    {
-      "notifyNo": "IB2600622214",
-      "name": "27.12.HH Cung cấp cấu kiện gia công khu vực Đông Gia Lai",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600629686",
-      "name": "Toàn bộ khối lượng thi công xây dựng",
-      "investor": "Ban Quản lý dịch vụ công ích và Phát triển quỹ đất phường Tam Quan",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600630939",
-      "name": "Dịch vụ giao nhận và vận chuyển giấy chế biến từ kho Khu vực Đà Nẵng đi các tỉnh miền Trung, Tây Nguyên năm 2027",
-      "investor": "TỔNG CÔNG TY GIẤY VIỆT NAM - CÔNG TY TNHH",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1235,
-  "afterCount": 1235,
-  "newCount": 0,
-  "filterStrategy": "unified-medical-scope-v25"
+  "beforeCount": 1236,
+  "afterCount": 1237,
+  "newCount": 1,
+  "filterStrategy": "unified-medical-scope-v26"
 }
