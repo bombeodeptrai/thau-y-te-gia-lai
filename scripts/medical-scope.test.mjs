@@ -9,6 +9,17 @@ import {
 
 const hospital = "Bệnh viện Đa khoa tỉnh";
 
+test("Nhận thiết bị xét nghiệm và lô vật tư có chứng cứ", () => {
+  for (const [notifyNo, name] of [
+    ["IB2600607296", "Mua sắm thiết bị xét nghiệm huyết học và nước tiểu"],
+    ["IB2600631103", "Mua sắm bổ sung một số hàng hóa rớt thầu"],
+  ]) assert.equal(isMedicalTender({notifyNo, name}), true, notifyNo);
+  const generic = {name: "Mua sắm bổ sung một số hàng hóa", investor: hospital};
+  assert.equal(isMedicalTender({...generic, goodsNames: ["Vật tư y tế"]}), true);
+  assert.equal(isMedicalTender({...generic, goodsNames: ["Giấy A4"]}), false);
+  assert.equal(isMedicalTender({name: "Thuê phần mềm kế toán", investor: hospital}), false);
+});
+
 test("IB2500277675: phân biệt thẩm tra báo cáo với mua thiết bị trong dự án", () => {
   const project = "mua sắm trang thiết bị đào tạo ngành Điều dưỡng, Dược và Kỹ thuật Xét nghiệm Y học năm 2025";
   const investor = "Trường Cao đẳng Y tế Bình Định";
