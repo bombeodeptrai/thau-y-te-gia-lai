@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-09T20:45:45.452Z",
+  "auditedAt": "2026-12-10T01:30:53.223Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 634,
+      "count": 633,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "term": "Chư Sê",
       "success": true,
-      "count": 20,
+      "count": 19,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 107,
+      "count": 106,
       "error": ""
     },
     {
@@ -194,13 +194,13 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 57,
+      "count": 56,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 126,
+      "count": 124,
       "error": ""
     },
     {
@@ -271,12 +271,12 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1612,
+  "candidateCount": 1606,
   "acceptedCount": 50,
-  "rejectedCount": 1562,
+  "rejectedCount": 1556,
   "rejectedReasons": {
-    "excluded:tu van": 516,
-    "excluded:xay dung": 513,
+    "excluded:tu van": 514,
+    "excluded:xay dung": 510,
     "insufficient-medical-context": 319,
     "excluded:sua chua": 55,
     "excluded:xay lap": 40,
@@ -286,7 +286,7 @@
     "excluded:tham dinh": 9,
     "excluded:bao ve": 8,
     "excluded:bao tri": 6,
-    "excluded:may tinh": 6,
+    "excluded:may tinh": 5,
     "excluded:trang phuc": 5,
     "excluded:tham tra bao cao kinh te": 5,
     "excluded:cong nghe thong tin": 4,
@@ -926,6 +926,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600123143",
+      "name": "Gói thầu số 01: Tư vấn khảo sát hiện trạng và lập Báo cáo nghiên cứu khả thi",
+      "investor": "Sở Khoa học và Công nghệ tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
       "notifyNo": "IB2600632364",
       "name": "Toàn bộ khối lượng xây dựng công trình và thiết bị.Dự án: Trường Trung học phổ thông Hoài Ân, hạng mục: Xây mới nhà học 03 tầng 15 phòng học lý thuyết; nhà thi đấu đa năng; các hạng mục phụ và trang thiết bị.",
       "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
@@ -1385,19 +1396,6 @@
         "xay dung",
         "sua chua",
         "duong day"
-      ]
-    },
-    {
-      "notifyNo": "DC2600193785",
-      "name": "Tư vấn giám sát thi công xây dựng",
-      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
       ]
     }
   ],
