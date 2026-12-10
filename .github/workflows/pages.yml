@@ -83,7 +83,11 @@ jobs:
           node scripts/apply-manual-equipment-overrides.mjs
 
       - name: Tạo bản tĩnh
-        run: node scripts/build-site.mjs
+        run: |
+          node scripts/build-site.mjs
+          bytes=$(du --apparent-size -sb dist-pages | cut -f1)
+          echo "Pages: $bytes bytes"
+          test "$bytes" -lt 1000000000
 
       - name: Cấu hình Pages
         uses: actions/configure-pages@v5

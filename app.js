@@ -667,9 +667,7 @@ async function toggleDetails(tender) {
   delete state.detailErrors[tender.id];
   render();
   try {
-    const response = await fetch(`./data/details/${encodeURIComponent(tender.notifyNo)}.json`);
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    state.detailsByNotifyNo[tender.notifyNo] = await response.json();
+    state.detailsByNotifyNo[tender.notifyNo] = await window.loadTenderDossier(`./data/details/${encodeURIComponent(tender.notifyNo)}.json`);
   } catch {
     state.detailErrors[tender.id] = "Chưa tải được dữ liệu chi tiết của gói này. Vui lòng thử lại sau.";
   } finally {
