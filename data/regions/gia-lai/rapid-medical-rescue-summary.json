@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-10T03:03:56.121Z",
+  "rescuedAt": "2026-12-10T03:12:29.914Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -126,7 +126,7 @@
     {
       "name": "Địa danh Ia Pa",
       "success": true,
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -156,14 +156,14 @@
     {
       "name": "Địa danh Phú Thiện",
       "success": true,
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
       "name": "Địa danh Quy Nhơn",
-      "success": false,
-      "count": 0,
-      "error": "Nguồn không trả JSON: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"><html xmlns=\"http://www.w3.org/1999/xhtml\"><head><META HTTP-EQUIV=\"CONTENT-TYP…"
+      "success": true,
+      "count": 62,
+      "error": ""
     },
     {
       "name": "Địa danh Thành phố Quy Nhơn",
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 52,
+      "count": 53,
       "error": ""
     },
     {
@@ -280,19 +280,19 @@
       "error": ""
     }
   ],
-  "successfulStrategyCount": 44,
-  "candidateCount": 751,
+  "successfulStrategyCount": 45,
+  "candidateCount": 796,
   "acceptedCount": 39,
-  "rejectedCount": 712,
+  "rejectedCount": 757,
   "rejectedReasons": {
-    "excluded:xay dung": 266,
-    "insufficient-medical-context": 187,
-    "excluded:tu van": 169,
-    "excluded:sua chua": 31,
-    "excluded:xay lap": 15,
+    "excluded:xay dung": 282,
+    "insufficient-medical-context": 195,
+    "excluded:tu van": 182,
+    "excluded:sua chua": 32,
+    "excluded:xay lap": 20,
     "excluded:bao hiem": 8,
+    "excluded:cai tao": 7,
     "excluded:cong nghe thong tin": 6,
-    "excluded:cai tao": 5,
     "excluded:thuc pham": 3,
     "excluded:may tinh": 3,
     "excluded:bao ve": 2,
