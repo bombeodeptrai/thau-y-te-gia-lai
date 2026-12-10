@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-10T03:02:33.577Z",
+  "rescuedAt": "2026-12-10T07:46:47.983Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,25 +12,25 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 340,
+      "count": 342,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 626,
+      "count": 628,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 44,
+      "count": 43,
       "error": ""
     },
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 81,
+      "count": 82,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 21,
+      "count": 23,
       "error": ""
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "Địa danh Ayun Pa",
       "success": true,
-      "count": 21,
+      "count": 19,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 17,
+      "count": 16,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 37,
+      "count": 36,
       "error": ""
     },
     {
@@ -126,7 +126,7 @@
     {
       "name": "Địa danh Ia Pa",
       "success": true,
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -144,7 +144,7 @@
     {
       "name": "Địa danh Krông Pa",
       "success": true,
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -156,13 +156,13 @@
     {
       "name": "Địa danh Phú Thiện",
       "success": true,
-      "count": 23,
+      "count": 24,
       "error": ""
     },
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 127,
+      "count": 124,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 106,
+      "count": 104,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 38,
+      "count": 36,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 37,
+      "count": 35,
       "error": ""
     },
     {
@@ -281,17 +281,17 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1670,
+  "candidateCount": 1663,
   "acceptedCount": 62,
-  "rejectedCount": 1608,
+  "rejectedCount": 1601,
   "rejectedReasons": {
     "excluded:xay dung": 523,
-    "excluded:tu van": 509,
-    "insufficient-medical-context": 348,
-    "excluded:sua chua": 57,
+    "excluded:tu van": 502,
+    "insufficient-medical-context": 350,
+    "excluded:sua chua": 55,
     "excluded:xay lap": 45,
     "excluded:thuc pham": 21,
-    "excluded:cai tao": 14,
+    "excluded:cai tao": 15,
     "excluded:bao hiem": 14,
     "excluded:bao ve": 9,
     "excluded:tham dinh": 7,
@@ -306,7 +306,6 @@
     "excluded:chat thai": 3,
     "excluded:waste-operations": 2,
     "excluded:kiem dinh": 2,
-    "excluded:may phat dien": 2,
     "excluded:cay xanh": 2,
     "excluded:quan ly du an": 2,
     "excluded:van phong pham": 2,
@@ -316,9 +315,38 @@
     "excluded:tu dien": 1,
     "excluded:xang dau": 1,
     "excluded:in an": 1,
-    "excluded:suat an": 1
+    "excluded:suat an": 1,
+    "excluded:may phat dien": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600633057",
+      "name": "Mua sắm dụng cụ và vật tư y tế năm 2027",
+      "investor": "Trung tâm Y tế Krông Pa",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "trung tam y te",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600623178",
+      "name": "Mua sắm hệ thống CT Scanner và máy X - quang",
+      "investor": "Ban quản lý chương trình đầu tư phát triển mạng lưới y tế cơ sở vùng khó khăn",
+      "accepted": true,
+      "score": 110,
+      "reason": "explicit-medical-title",
+      "matched": [
+        "x quang",
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600631030",
       "name": "Mua sắm vật tư tiêu hao, hóa chất phục vụ điều trị khoa Nội thận - Lọc máu sử dụng năm 2027-2028",
@@ -919,37 +947,67 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600608539",
-      "name": "Gói 2: Dụng cụ, vật tư tiêu hao",
-      "investor": "Viện Sốt rét - Ký sinh trùng - Côn trùng Quy Nhơn",
-      "accepted": true,
-      "score": 105,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "vien sot ret",
-        "ky sinh trung con trung",
-        "vat tu tieu hao",
-        "vat tu"
-      ]
-    },
-    {
-      "notifyNo": "IB2600608594",
-      "name": "Gói 1: Hóa chất, sinh phẩm dùng cho hoạt động labo",
-      "investor": "Viện Sốt rét - Ký sinh trùng - Côn trùng Quy Nhơn",
-      "accepted": true,
-      "score": 100,
-      "reason": "medical-investor+laboratory-supply+medical-laboratory-supply-bundle",
-      "matched": [
-        "vien sot ret",
-        "ky sinh trung con trung",
-        "hoa chat",
-        "sinh pham"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600623192",
+      "name": "Thuê phần mềm HIS (bao gồm LIS), EMR và PACS tại Trung tâm Y tế Kbang",
+      "investor": "Trung tâm Y tế Kbang",
+      "accepted": false,
+      "score": 35,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "trung tam y te"
+      ]
+    },
+    {
+      "notifyNo": "IB2600607296",
+      "name": "Mua sắm thiết bị xét nghiệm huyết học và nước tiểu",
+      "investor": "Ban quản lý chương trình đầu tư phát triển mạng lưới y tế cơ sở vùng khó khăn",
+      "accepted": false,
+      "score": 65,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "xet nghiem",
+        "huyet hoc",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600593041",
+      "name": "Gói thầu 26TBT-G37: Cung cấp thiết bị điều khiển đóng cắt tụ bù trung áp",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600595413",
+      "name": "Gói thầu 26TBT-G36: Cung cấp LBS",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600594228",
+      "name": "Gói thầu 26TBT-G35: Cung cấp Recloser",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
     {
       "notifyNo": "IB2600632942",
       "name": "Gói thầu số 02: Mua sắm thức ăn hỗn hợp cho đàn gia súc",
@@ -1340,71 +1398,12 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "IB2600618955",
-      "name": "Gói thầu 01-XL: Xây lắp cụm công trình đầu mối (bao gồm khu nhà quản lý, đường quản lý vận hành, đường dây và trạm biến áp) và hệ thống đường ống Bắc (bao gồm ống chính và hệ thống ống cấp 1+2+3)",
-      "investor": "Ban Quản lý Đầu tư và Xây dựng Thủy lợi 7",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay lap",
-      "matched": [
-        "xay lap",
-        "duong day",
-        "tram bien ap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600630210",
-      "name": "Dịch vụ hỗ trợ tổ chức Huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2026",
-      "investor": "CÔNG TY QUẢN LÝ BAY MIỀN TRUNG - TỔNG CÔNG TY QUẢN LÝ BAY VIỆT NAM - CÔNG TY TNHH",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600630415",
-      "name": "Mua sắm nội thất văn phòng phục vụ hoạt động của Bệnh viện Lao và Bệnh phổi Quy Nhơn năm 2026",
-      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
-      "accepted": false,
-      "score": 35,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "benh vien",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600630422",
-      "name": "Mua sắm và lắp đặt máy điều hòa phục vụ hoạt động của Bệnh viện Lao và Bệnh phổi Quy Nhơn năm 2026",
-      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
-      "accepted": false,
-      "score": 45,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "benh vien",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600626854",
-      "name": "Gói thầu số 79/2026/XL - Thi công xây dựng công trình",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1233,
-  "afterCount": 1233,
+  "beforeCount": 1235,
+  "afterCount": 1235,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v25"
 }
