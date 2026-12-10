@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-10T01:30:53.223Z",
+  "auditedAt": "2026-12-10T03:01:27.005Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 633,
+      "count": 626,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 62,
+      "count": 60,
       "error": ""
     },
     {
@@ -271,20 +271,20 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1606,
+  "candidateCount": 1597,
   "acceptedCount": 50,
-  "rejectedCount": 1556,
+  "rejectedCount": 1547,
   "rejectedReasons": {
-    "excluded:tu van": 514,
-    "excluded:xay dung": 510,
-    "insufficient-medical-context": 319,
+    "excluded:tu van": 508,
+    "excluded:xay dung": 508,
+    "insufficient-medical-context": 320,
     "excluded:sua chua": 55,
     "excluded:xay lap": 40,
     "excluded:thuc pham": 21,
     "excluded:cai tao": 14,
     "excluded:bao hiem": 13,
-    "excluded:tham dinh": 9,
     "excluded:bao ve": 8,
+    "excluded:tham dinh": 7,
     "excluded:bao tri": 6,
     "excluded:may tinh": 5,
     "excluded:trang phuc": 5,
@@ -926,6 +926,15 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600190416",
+      "name": "Khảo sát địa hình, lập quy hoạch chi tiết tỷ lệ 1/500 Khu tái định cư Thuận Hạnh, xã Bình Hiệp",
+      "investor": "Ban Quản lý Khu kinh tế tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "DC2600123143",
       "name": "Gói thầu số 01: Tư vấn khảo sát hiện trạng và lập Báo cáo nghiên cứu khả thi",
       "investor": "Sở Khoa học và Công nghệ tỉnh Gia Lai",
@@ -1383,19 +1392,6 @@
       "reason": "insufficient-medical-context",
       "matched": [
         "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600616455",
-      "name": "SCL2027-XL/14: Thi công xây dựng và lắp đặt vật tư, thiết bị công trình Sửa chữa lớn đường dây hạ áp khu vực Bồng Sơn năm 2027",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua",
-        "duong day"
       ]
     }
   ],

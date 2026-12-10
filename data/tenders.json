@@ -7062,10 +7062,10 @@
       "notifyId": "ebcc4dd7-20c0-45f6-ad58-70dfafc1e295",
       "bidId": "54e1e27f-e1de-4694-b3b9-1e4ce09bde7a",
       "bidOpenId": "",
-      "inputResultId": "",
+      "inputResultId": "9e3c2038-c4e2-4952-a1a9-7f224fbf48aa",
       "bidForm": "CGTTRG",
       "processApply": "LDT",
-      "stepCode": "reoffer-price-step-1",
+      "stepCode": "notify-contractor-step-4-kqlcnt",
       "notifyNo": "IB2600619020",
       "name": "Mua sắm thuốc Generic của Trung tâm Y tế An Nhơn năm 2026 - 2027 (12 tháng)",
       "regionSlug": "gia-lai",
@@ -7080,16 +7080,24 @@
       "publicDate": "2026-11-25T09:48:13.658",
       "price": 820169520,
       "category": "Dược phẩm",
-      "status": "evaluating",
+      "status": "awarded",
       "sourceStatus": "01",
-      "statusForNotify": "DXT",
-      "bidderCount": 0,
-      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=reoffer-price-step-1&id=ebcc4dd7-20c0-45f6-ad58-70dfafc1e295&notifyId=ebcc4dd7-20c0-45f6-ad58-70dfafc1e295&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600619020&planNo=PL2600413946&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
-      "winnerNames": [],
-      "winningPrice": 0,
-      "decisionDate": "",
-      "resultPublishedDate": "",
-      "hasResult": false,
+      "statusForNotify": "CNTTT",
+      "bidderCount": 7,
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=ebcc4dd7-20c0-45f6-ad58-70dfafc1e295&notifyId=ebcc4dd7-20c0-45f6-ad58-70dfafc1e295&inputResultId=9e3c2038-c4e2-4952-a1a9-7f224fbf48aa&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600619020&planNo=PL2600413946&pno=&step=kqlcnt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
+      "winnerNames": [
+        "CÔNG TY CP DƯỢC PHẨM AGIMEXPHARM",
+        "CÔNG TY TNHH DƯỢC PHẨM HOÀNG TRÍ",
+        "CÔNG TY CỔ PHẦN DƯỢC DANAPHA",
+        "CÔNG TY TNHH DƯỢC PHẨM VÀ TRANG THIẾT BỊ Y TẾ HOÀNG ĐỨC",
+        "CÔNG TY TNHH DƯỢC PHẨM ANH ANH",
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM MINH DÂN",
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM VĨNH PHÚC"
+      ],
+      "winningPrice": 567141000,
+      "decisionDate": "2026-12-10T08:41:44",
+      "resultPublishedDate": "2026-12-10T08:41:45",
+      "hasResult": true,
       "participantNames": [],
       "loserNames": [],
       "loserDetails": [],
@@ -12274,7 +12282,7 @@
         }
       ],
       "winningModels": [
-        "MD-U56 (OPI/\nMET/\nTHC/\nMDMA/AMP/\nKET\n"
+        "MD-U56 (OPI/ MET/ THC/ MDMA/AMP/ KET"
       ],
       "losingModels": [],
       "losingModelDisclosure": "Nguồn công khai chưa công bố",
@@ -553502,7 +553510,7 @@
         "LM-118",
         "TYT01K",
         "NP-MC423WG",
-        "Thánh Gióng VN800",
+        "Thánh Gióng  VN800",
         "E-Studio 2329A",
         "UVILINE 9600",
         "FC5706",
@@ -553589,7 +553597,8 @@
         "G112",
         "MG29948",
         "V109",
-        "AL108"
+        "AL108",
+        "Thánh Gióng VN800"
       ],
       "losingModels": [],
       "losingModelDisclosure": "",
@@ -632515,7 +632524,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-10T03:03:56.121Z",
+  "fetchedAt": "2026-12-10T03:02:33.577Z",
   "source": "muasamcong-public-api-central-region",
   "detailTenderCount": 6017,
   "regions": [
@@ -632639,7 +632648,7 @@
       "equipmentCount": 20440,
       "detailTenderCount": 1180,
       "coverageDays": 1095,
-      "fetchedAt": "2026-12-10T03:03:56.121Z",
+      "fetchedAt": "2026-12-10T03:02:33.577Z",
       "initialized": true,
       "source": "regional-scan"
     },
