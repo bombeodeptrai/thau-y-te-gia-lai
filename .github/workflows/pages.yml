@@ -25,7 +25,7 @@ jobs:
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     concurrency:
       group: pages-deploy
-      cancel-in-progress: true
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -112,4 +112,5 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
         with:
+          timeout: 1800000
           artifact_name: github-pages-${{ github.run_attempt }}

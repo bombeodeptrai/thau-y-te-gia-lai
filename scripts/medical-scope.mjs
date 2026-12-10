@@ -1,8 +1,10 @@
-export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v25";
+export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v26";
 
 // The public search index omits the goods table. Keep only substantiated item
 // names keyed by the official notice; never generate a tender from this table.
 const publishedGoods = new Map([
+  // https://medtender.vn/tenders/IB2600631103/mua-sam-bo-sung-mot-so-hang-hoa-rot-thau-khong-co-nha-thau-tham-du-va-mot-so (lô 5)
+  ["IB2600631103", ["Vật tư y tế"]],
   // https://dauthau.asia/en/notice/tender/purchase-medical-supplies-mattresses-and-bedding-at-the-an-nhon-hospital-center-1829029.html (items 13, 15)
   ["IB2600615954", ["Khăn trải bàn mổ", "Khăn gói đồ hấp"]],
   // https://dauthau.asia/thongbao/moithau/mua-sam-lap-dat-trang-thiet-bi-1828945.html (items 13, 17)
@@ -50,6 +52,8 @@ const ANESTHESIA_DEVICE_TERMS = [
 ];
 
 const EXPLICIT_MEDICAL_TITLE_TERMS = [
+  "thiết bị xét nghiệm huyết học", "thiết bị xét nghiệm nước tiểu",
+  "hematology analyzer", "haematology analyser", "urinalysis analyzer",
   ...ANESTHESIA_DEVICE_TERMS,
   "thiet bi y te", "trang thiet bi y te", "vat tu y te", "vat tu tieu hao y te",
   "vat tu phau thuat", "vat tu xet nghiem", "hoa chat xet nghiem", "hoa chat y te",
@@ -213,7 +217,7 @@ export function classifyMedicalTender(item) {
   const explicit = matchedTerms(title, EXPLICIT_MEDICAL_TITLE_TERMS);
   const goods = [...(publishedGoods.get(canonicalNotifyNo(item.notifyNo)) || []),
     ...(Array.isArray(item.goodsNames) ? item.goodsNames.filter(x => typeof x === "string") : [])];
-  const clinicalGoods = goods.flatMap(name => matchedTerms(name, [...clinicalLinen, ...clinicalModels]));
+  const clinicalGoods = goods.flatMap(name => matchedTerms(name, [...clinicalLinen, ...clinicalModels, "vật tư y tế", "thiết bị y tế", "hóa chất xét nghiệm"]));
   explicit.push(...matchedTerms(title, [...clinicalLinen, ...clinicalModels, "đào tạo ngành điều dưỡng", "đồ vải phục vụ khám chữa bệnh"]), ...clinicalGoods);
   const medicalInvestor = matchedTerms(investor, MEDICAL_INVESTOR_TERMS);
   const equipmentService = matchedTerms(title, MEDICAL_EQUIPMENT_SERVICE_TERMS);
