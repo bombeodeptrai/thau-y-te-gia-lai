@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-10T11:38:01.209Z",
+  "rescuedAt": "2026-12-10T16:17:28.628Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 342,
+      "count": 340,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 632,
+      "count": 629,
       "error": ""
     },
     {
@@ -132,7 +132,7 @@
     {
       "name": "Địa danh Kbang",
       "success": true,
-      "count": 18,
+      "count": 17,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 122,
+      "count": 121,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 103,
+      "count": 104,
       "error": ""
     },
     {
@@ -281,11 +281,11 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1672,
+  "candidateCount": 1669,
   "acceptedCount": 60,
-  "rejectedCount": 1612,
+  "rejectedCount": 1609,
   "rejectedReasons": {
-    "excluded:xay dung": 526,
+    "excluded:xay dung": 523,
     "excluded:tu van": 508,
     "insufficient-medical-context": 351,
     "excluded:sua chua": 55,
@@ -304,7 +304,7 @@
     "excluded:ve sinh cong nghiep": 3,
     "excluded:may in": 3,
     "excluded:chat thai": 3,
-    "excluded:waste-operations": 2,
+    "excluded:suat an": 2,
     "excluded:kiem dinh": 2,
     "excluded:cay xanh": 2,
     "excluded:quan ly du an": 2,
@@ -312,10 +312,10 @@
     "excluded:bao duong": 2,
     "excluded:thiet bi tuong lua": 1,
     "excluded:cap dien": 1,
+    "excluded:waste-operations": 1,
     "excluded:tu dien": 1,
     "excluded:xang dau": 1,
     "excluded:in an": 1,
-    "excluded:suat an": 1,
     "excluded:may phat dien": 1
   },
   "acceptedDiagnostics": [
@@ -946,6 +946,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600633207",
+      "name": "Mua suất ăn sáng, lương thực, thực phẩm, nguyên liệu, gia vị năm 2027",
+      "investor": "Trung tâm Công tác xã hội và Bảo trợ xã hội An Nhơn",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:suat an",
+      "matched": [
+        "suat an",
+        "thuc pham"
+      ]
+    },
+    {
       "notifyNo": "IB2600633635",
       "name": "Mua Phân vô cơ và Mùn Hữu cơ phục vụ sản xuất năm 2027 số 1",
       "investor": "NHÀ MÁY VI SINH - CHI NHÁNH TỔNG CÔNG TY 15",
@@ -1381,24 +1393,12 @@
       "matched": [
         "cho he thong"
       ]
-    },
-    {
-      "notifyNo": "IB2600623418",
-      "name": "Gói thầu số 01: Thuê phần mềm Quản lý Bệnh viện (HIS/LIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (RIS/PACS)",
-      "investor": "BỆNH VIỆN TÂM THẦN KINH PLEIKU",
-      "accepted": false,
-      "score": 90,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "benh vien",
-        "chan doan"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1236,
-  "afterCount": 1237,
-  "newCount": 1,
+  "beforeCount": 1235,
+  "afterCount": 1235,
+  "newCount": 0,
   "filterStrategy": "unified-medical-scope-v26"
 }

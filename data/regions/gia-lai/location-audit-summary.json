@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-10T11:37:12.309Z",
+  "auditedAt": "2026-12-10T16:16:47.675Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 632,
+      "count": 629,
       "error": ""
     },
     {
@@ -122,7 +122,7 @@
     {
       "term": "Kbang",
       "success": true,
-      "count": 18,
+      "count": 17,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 122,
+      "count": 121,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 103,
+      "count": 104,
       "error": ""
     },
     {
@@ -271,11 +271,11 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1591,
+  "candidateCount": 1588,
   "acceptedCount": 46,
-  "rejectedCount": 1545,
+  "rejectedCount": 1542,
   "rejectedReasons": {
-    "excluded:xay dung": 511,
+    "excluded:xay dung": 508,
     "excluded:tu van": 507,
     "insufficient-medical-context": 318,
     "excluded:sua chua": 53,
@@ -294,16 +294,16 @@
     "excluded:may in": 3,
     "excluded:cay xanh": 2,
     "excluded:quan ly du an": 2,
+    "excluded:suat an": 2,
     "excluded:chat thai": 2,
     "excluded:van phong pham": 2,
-    "excluded:waste-operations": 2,
     "excluded:bao duong": 2,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:thiet bi tuong lua": 1,
     "excluded:kiem dinh": 1,
     "excluded:xang dau": 1,
     "excluded:in an": 1,
-    "excluded:suat an": 1,
+    "excluded:waste-operations": 1,
     "excluded:may phat dien": 1
   },
   "acceptedDiagnostics": [
@@ -1389,7 +1389,7 @@
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
   "beforeCount": 1235,
-  "afterCount": 1236,
-  "newCount": 1,
+  "afterCount": 1235,
+  "newCount": 0,
   "filterStrategy": "unified-medical-scope-v26"
 }
