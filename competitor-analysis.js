@@ -117,7 +117,7 @@
     if (!notifyNo) return null;
     if (detailCache.has(notifyNo)) return detailCache.get(notifyNo);
     try {
-      const detail = await fetchJson(`${config.detailsBaseUrl}/${encodeURIComponent(notifyNo)}.json`);
+      const detail = await window.loadTenderDossier(`${config.detailsBaseUrl}/${encodeURIComponent(notifyNo)}.json`);
       detailCache.set(notifyNo, detail);
       return detail;
     } catch {

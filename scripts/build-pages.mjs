@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { buildContractorSearchRows } from "./contractor-search.mjs";
 import { loadRegionalCollection } from "./regional-data.mjs";
 import { createHash } from "node:crypto";
+import { gzipSync } from "node:zlib";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const output = resolve(root, "dist-pages");
@@ -49,6 +50,7 @@ await mkdir(output, { recursive: true });
 for (const entry of [
   "index.html",
   "display-time.js",
+  "detail-loader.js",
   "styles.css",
   "app.js",
   "layout-fix.css",
@@ -75,7 +77,12 @@ for (const entry of [
     filter: entry === "data"
       ? (path) => {
         const child = relative(source, path);
-        return !child.split(sep).some((part) => part.startsWith("."));
+        const parts = child.split(sep);
+        // Only the merged detail endpoint is consumed on Pages. Regional raw
+        // details and build inputs remain intact in the source repository.
+        if (parts[0] === "details" || (parts[0] === "regions" &&
+            ["details", "requirements.json", "technical-requirements.json"].includes(parts[2]))) return false;
+        return !parts.some((part) => part.startsWith("."));
       }
       : undefined,
   });
@@ -84,6 +91,9 @@ for (const entry of [
 // Đổi URL mã tải dữ liệu khi nội dung thay đổi, tránh chạy lại app.js cũ từ cache.
 const appVersion = createHash("sha256").update(await readFile(resolve(output, "app.js"))).digest("hex").slice(0, 16);
 const indexPath = resolve(output, "index.html");
+const loader = resolve(output, "detail-loader.js");
+const revision = /^[0-9a-f]{40}$/.test(process.env.GITHUB_SHA || "") ? process.env.GITHUB_SHA : "main";
+await writeFile(loader, (await readFile(loader, "utf8")).replace("__PAGES_REVISION__", revision));
 await writeFile(indexPath, (await readFile(indexPath, "utf8")).replace('src="./app.js"', `src="./app.js?v=${appVersion}"`));
 
 const tenderData = JSON.parse(await readFile(resolve(dataDir, "tenders.json"), "utf8"));
@@ -180,6 +190,11 @@ const availableDetailFiles = new Set(
   (await readdir(detailDir).catch(() => []))
     .filter((name) => name.endsWith(".json")),
 );
+await mkdir(resolve(output, "data/details"), { recursive: true });
+for (const name of availableDetailFiles) {
+  await writeFile(resolve(output, "data/details", name + ".gz"),
+    gzipSync(await readFile(resolve(detailDir, name))));
+}
 
 async function readTenderDetail(notifyNo) {
   const fileName = `${notifyNo}.json`;
