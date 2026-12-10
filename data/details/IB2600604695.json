@@ -1,55 +1,149 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 4,
   "bidders": [
     {
-      "id": "063dd464-8ec3-4638-93dd-29055cf7b854",
+      "id": "0c46d8dc-e55b-43d4-83f0-9d69577987d0",
       "contractorCode": "vn4300795516",
-      "taxCode": "",
+      "taxCode": "4300795516",
       "contractorName": "CÔNG TY TNHH MỘT THÀNH VIÊN THIẾT BỊ ĐỈNH CAO",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600491534",
       "lotName": "Thiết bị phòng LAB: 1.1. 01 Máy ly tâm văng ngang 4000 rpm. 1.2. 02 Máy lọc không khí di động. 1.3. 01 Máy đo pH môi trường nuôi cấy. 1.4. 01 Thiết bị đo nhiệt độ bề mặt và cảm biến đo CO2, O2. 1.5. 02 Tủ ấm 37 độ C. 1.6. 01 Tủ ấm CO2.",
       "bidPrice": 1260000000,
       "finalPrice": 1260000000,
-      "winningPrice": 0,
+      "winningPrice": 1260000000,
       "reason": "",
-      "submittedAt": "2026-11-19T15:03:12.881",
-      "models": []
+      "submittedAt": "2026-12-10T14:15:59.686",
+      "models": [
+        "1.1. LX-60T500-J 1.2. AF400 1.3. 4120601 1.4. DA001 1.5. IN55 1.6. HCP-168"
+      ]
     },
     {
-      "id": "9d9fc420-7610-48cf-9e56-3ee9f4184ce0",
+      "id": "abd902a6-6d2a-4c17-8c3c-1384c70868f0",
       "contractorCode": "vn0304902916",
-      "taxCode": "",
+      "taxCode": "0304902916",
       "contractorName": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ KỸ THUẬT TÂN LONG",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600491536",
       "lotName": "Máy gây mê kèm giúp thở",
       "bidPrice": 798000000,
       "finalPrice": 798000000,
-      "winningPrice": 0,
+      "winningPrice": 798000000,
       "reason": "",
-      "submittedAt": "2026-11-19T15:03:12.647",
-      "models": []
+      "submittedAt": "2026-12-10T14:15:59.686",
+      "models": [
+        "Astra 3i"
+      ]
     },
     {
-      "id": "e5fcbd1a-3ca9-4f8e-9f7b-f63a70a49bd1",
+      "id": "adfbc89d-3b3f-48df-ae5d-bca07132e62f",
       "contractorCode": "vn0402154553",
-      "taxCode": "",
+      "taxCode": "0402154553",
       "contractorName": "CÔNG TY CỔ PHẦN KỸ THUẬT CAO MEKONG",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600491537",
       "lotName": "Máy siêu âm sản phụ khoa 02 đầu dò",
       "bidPrice": 1026000000,
       "finalPrice": 1026000000,
-      "winningPrice": 0,
+      "winningPrice": 1026000000,
       "reason": "",
-      "submittedAt": "2026-11-19T15:03:12.4",
-      "models": []
+      "submittedAt": "2026-12-10T14:15:59.686",
+      "models": [
+        "V4"
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "2600491537",
+      "name": "Thiết bị y tế",
+      "model": "V4",
+      "brand": "Samsung",
+      "manufacturer": "Samsung Medison Co., Ltd",
+      "origin": "Hàn Quốc",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Kèm theo bảng thông số kỹ thuật cơ bản",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 0,
+      "amount": 1026000000,
+      "contractorCode": "vn0402154553",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN KỸ THUẬT CAO MEKONG"
+      ],
+      "lotNo": "PP2600491537",
+      "decisionNo": "3424/QĐ-BVSN",
+      "decisionDate": "2026-12-10T14:15:58",
+      "resultPublishedDate": "2026-12-10T14:15:59"
+    },
+    {
+      "id": "2600491536",
+      "name": "Thiết bị y tế",
+      "model": "Astra 3i",
+      "brand": "OES Medical Ltd",
+      "manufacturer": "OES Medical Ltd",
+      "origin": "Anh Quốc",
+      "manufactureYear": "2026 trở về sau",
+      "specification": "Theo file Đáp ứng kỹ thuật đính kèm",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 0,
+      "amount": 798000000,
+      "contractorCode": "vn0304902916",
+      "winnerNames": [
+        "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ KỸ THUẬT TÂN LONG"
+      ],
+      "lotNo": "PP2600491536",
+      "decisionNo": "3424/QĐ-BVSN",
+      "decisionDate": "2026-12-10T14:15:58",
+      "resultPublishedDate": "2026-12-10T14:15:59"
+    },
+    {
+      "id": "2600491534",
+      "name": "Thiết bị y tế",
+      "model": "1.1. LX-60T500-J 1.2. AF400 1.3. 4120601 1.4. DA001 1.5. IN55 1.6. HCP-168",
+      "brand": "1.1. Haier 1.2. Quatro Air 1.3. J.P. Selecta 1.4. IVF Prime 1.5. Memmert 1.6. Haier",
+      "manufacturer": "1.1. Qingdao Haier Biomedical Co., Ltd 1.2. Quatro Air Technologies Inc. 1.3. J.P. Selecta 1.4. IVF Prime Sağlık Ürünleri Sanayi ve Ticaret A.Ş. 1.5. Memmert GmbH + Co.KG 1.6. Qingdao Haier Biomedical Co., Ltd",
+      "origin": "1.1. Trung Quốc 1.2. Canada 1.3. Tây Ban Nha 1.4. Thổ Nhĩ Kỳ 1.5. Đức 1.6. Trung Quốc",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Bảng cấu hình, tính năng kỹ thuật kèm theo",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 0,
+      "amount": 1260000000,
+      "contractorCode": "vn4300795516",
+      "winnerNames": [
+        "CÔNG TY TNHH MỘT THÀNH VIÊN THIẾT BỊ ĐỈNH CAO"
+      ],
+      "lotNo": "PP2600491534",
+      "decisionNo": "3424/QĐ-BVSN",
+      "decisionDate": "2026-12-10T14:15:58",
+      "resultPublishedDate": "2026-12-10T14:15:59"
+    },
+    {
+      "id": "d57d7857-39c0-4a35-b535-af9216539102",
+      "name": "Thiết bị y tế",
+      "model": "V4",
+      "brand": "Samsung",
+      "manufacturer": "Samsung Medison Co., Ltd",
+      "origin": "Hàn Quốc",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Kèm theo bảng thông số kỹ thuật cơ bản",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 1026000000,
+      "winnerNames": [
+        "CÔNG TY TNHH MỘT THÀNH VIÊN THIẾT BỊ ĐỈNH CAO",
+        "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ KỸ THUẬT TÂN LONG",
+        "CÔNG TY CỔ PHẦN KỸ THUẬT CAO MEKONG"
+      ],
+      "decisionNo": "3424/QĐ-BVSN",
+      "decisionDate": "2026-12-10T14:15:58",
+      "resultPublishedDate": "2026-12-10T14:15:59"
+    }
+  ],
   "requirements": {
     "total": 4,
     "items": [
@@ -105,5 +199,5 @@
     "disclosure": "official-captcha-required"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-06T23:33:39.311Z"
+  "fetchedAt": "2026-12-10T11:48:40.297Z"
 }

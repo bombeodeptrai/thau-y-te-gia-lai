@@ -1,9 +1,89 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 2,
+  "bidders": [
+    {
+      "id": "8ee22169-8da1-4098-85ba-ad7a550147d2",
+      "contractorCode": "vn2801804334",
+      "taxCode": "2801804334",
+      "contractorName": "Công ty Cổ phần Vinamed",
+      "status": "won",
+      "lotNo": "PP2600512931",
+      "lotName": "Glucose 5%",
+      "bidPrice": 73120000,
+      "finalPrice": 73120000,
+      "winningPrice": 73120000,
+      "reason": "",
+      "submittedAt": "2026-12-08T15:30:17.466",
+      "models": [
+        "."
+      ]
+    },
+    {
+      "id": "399eed45-98cd-4bcb-9125-7ab1be750de0",
+      "contractorCode": "vn0104089394",
+      "taxCode": "0104089394",
+      "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM CPC1 HÀ NỘI",
+      "status": "won",
+      "lotNo": "PP2600512932",
+      "lotName": "Dobutamin (dưới dạng Dobutamin hydrochlorid)",
+      "bidPrice": 15800000,
+      "finalPrice": 15800000,
+      "winningPrice": 15800000,
+      "reason": "",
+      "submittedAt": "2026-12-08T15:30:17.466",
+      "models": [
+        "."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "d2ad9f7b-dd96-4d49-9859-f8a12dfaa9b0",
+      "name": "Dobutamin",
+      "model": ".",
+      "brand": " Không yêu cầu",
+      "manufacturer": "Công ty cổ phần dược phẩm CPC1 Hà No·",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "TCTK nhóm: 4; Dobutamin, Nồng độ, hàm lượng 5mg/ml , Đường dùng: Tiêm truyền, Dạng bào chế Dung dịch tiêm truyền,",
+      "unit": "Túi 50 ml; Hộp 10 Túi x 50ml",
+      "quantity": 200,
+      "unitPrice": 79000,
+      "amount": 15800000,
+      "contractorCode": "vn0104089394",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM CPC1 HÀ NỘI"
+      ],
+      "lotNo": "",
+      "decisionNo": "887/QĐ-BVNL",
+      "decisionDate": "2026-12-08T15:30:16",
+      "resultPublishedDate": "2026-12-08T15:30:17"
+    },
+    {
+      "id": "8a16a355-fad0-4412-a27b-a3232bdf5fad",
+      "name": "Glucose 5%",
+      "model": ".",
+      "brand": " Không yêu cầu",
+      "manufacturer": "Công ty cổ phần kỹ thuật Dược Bình Định",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "TCTK nhóm: 4 Glucose, Nồng độ, hàm lượng 5% 500ml,Đường dùng, Dạng bào chế Dung dịch tiêm truyền,",
+      "unit": "Chai",
+      "quantity": 10000,
+      "unitPrice": 7312,
+      "amount": 73120000,
+      "contractorCode": "vn2801804334",
+      "winnerNames": [
+        "Công ty Cổ phần Vinamed"
+      ],
+      "lotNo": "",
+      "decisionNo": "887/QĐ-BVNL",
+      "decisionDate": "2026-12-08T15:30:16",
+      "resultPublishedDate": "2026-12-08T15:30:17"
+    }
+  ],
   "requirements": {
     "total": 3,
     "items": [
@@ -123,5 +203,5 @@
     "disclosure": "public-structured-hsmt"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-06T23:22:57.721Z"
+  "fetchedAt": "2026-12-10T11:39:13.015Z"
 }

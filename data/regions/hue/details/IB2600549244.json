@@ -1,55 +1,75 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 1,
   "bidders": [
     {
-      "id": "03d29c77-e665-4878-b14b-5f653705ec66",
+      "id": "7397108d-d36f-42cd-b16a-5b44cd0b0cab",
       "contractorCode": "vn3101091859",
-      "taxCode": "",
+      "taxCode": "3101091859",
       "contractorName": "CÔNG TY TNHH Y DƯỢC MINH ANH",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2600720358",
       "lotName": "Mua máy x-quang C-arm",
       "bidPrice": 3150000000,
       "finalPrice": 3150000000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-10-05T08:34:23.642",
+      "reason": "Không đánh giá",
+      "submittedAt": "2026-12-07T15:06:37.982",
       "models": []
     },
     {
-      "id": "5b040fdd-fd88-4049-8fa4-0561bc525fb0",
+      "id": "9a239ca7-abac-4a50-b9b6-53a65b6672a2",
       "contractorCode": "vn0101508914",
-      "taxCode": "",
+      "taxCode": "0101508914",
       "contractorName": "CÔNG TY CỔ PHẦN CÔNG NGHỆ QUỐC GIA",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2600720358",
       "lotName": "Mua máy x-quang C-arm",
       "bidPrice": 3039000000,
       "finalPrice": 3039000000,
-      "winningPrice": 0,
+      "winningPrice": 3039000000,
       "reason": "",
-      "submittedAt": "2026-10-05T08:34:23.852",
+      "submittedAt": "2026-12-07T15:06:37.982",
       "models": []
     },
     {
-      "id": "aab03cf9-27fd-431d-983d-562061562523",
+      "id": "ac1c9efb-9a5d-4a3d-8fae-bacd8af04a3e",
       "contractorCode": "vn0316457829",
-      "taxCode": "",
+      "taxCode": "0316457829",
       "contractorName": "CÔNG TY TNHH THIẾT BỊ Y TẾ MINH ĐỨC",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2600720358",
       "lotName": "Mua máy x-quang C-arm",
       "bidPrice": 3150000000,
       "finalPrice": 3150000000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-10-05T08:34:24.033",
+      "reason": "Không đánh giá",
+      "submittedAt": "2026-12-07T15:06:37.982",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "959bb753-42b3-4326-814a-85b2ac810b95",
+      "name": "Máy x-quang C-arm",
+      "model": "Ký mã hiệu máy chính: OMNISCOP FP-S",
+      "brand": "Nhãn hiệu máy chính: Radiologia",
+      "manufacturer": "Hãng sản xuất máy chính: ATS APPLICAZIONE TECNOLOGIE SPECIALI SRL",
+      "origin": "Xuất xứ máy chính: Ý",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Chi tiết tại Bảng đáp ứng thông số kỹ thuật",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 3039000000,
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN CÔNG NGHỆ QUỐC GIA"
+      ],
+      "decisionNo": "3552/QĐ-BVYD",
+      "decisionDate": "2026-12-07T15:06:36",
+      "resultPublishedDate": "2026-12-07T15:06:37"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -74,6 +94,6 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-06T23:30:01.143Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-10T11:45:01.035Z"
 }

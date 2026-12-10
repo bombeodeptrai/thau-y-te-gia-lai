@@ -1,25 +1,50 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 1,
   "bidders": [
     {
-      "id": "6fffe53d-1922-4edb-8d9a-52c4a72d51b6",
+      "id": "70763526-22ed-46a1-8a21-0b319ba708ed",
       "contractorCode": "vn0316417470",
-      "taxCode": "",
+      "taxCode": "0316417470",
       "contractorName": "CÔNG TY TNHH DƯỢC PHẨM GIGAMED",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600453181",
       "lotName": "Dequalinium Chloride",
       "bidPrice": 69912000,
       "finalPrice": 69912000,
-      "winningPrice": 0,
+      "winningPrice": 69912000,
       "reason": "",
-      "submittedAt": "2026-11-10T15:06:30.573",
-      "models": []
+      "submittedAt": "2026-12-07T10:31:49.435",
+      "models": [
+        "Fluomizin"
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "2600453181",
+      "name": "Fluomizin",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "Đức",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Viên",
+      "quantity": 3600,
+      "unitPrice": 19420,
+      "amount": 69912000,
+      "contractorCode": "vn0316417470",
+      "winnerNames": [
+        "CÔNG TY TNHH DƯỢC PHẨM GIGAMED"
+      ],
+      "lotNo": "PP2600453181",
+      "decisionNo": "606/QĐ-KSBT",
+      "decisionDate": "2026-12-07T10:31:48",
+      "resultPublishedDate": "2026-12-07T10:31:49"
+    }
+  ],
   "requirements": {
     "total": 3,
     "items": [
@@ -65,5 +90,5 @@
     "disclosure": "official-captcha-required"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-06T23:41:04.018Z"
+  "fetchedAt": "2026-12-10T11:55:29.229Z"
 }

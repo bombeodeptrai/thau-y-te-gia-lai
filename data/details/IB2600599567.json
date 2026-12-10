@@ -1,70 +1,141 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 3,
   "bidders": [
     {
-      "id": "39158e9d-12fc-4f4b-bb61-ca59b71eb400",
+      "id": "896a1576-d6a5-48ff-b355-5f2a450e8aa3",
       "contractorCode": "vn6001739387",
-      "taxCode": "",
+      "taxCode": "6001739387",
       "contractorName": "CÔNG TY TNHH TM DỊCH VỤ THÁI MINH",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "PP2600461793",
       "lotName": "Hóa chất, dung dịch chuyên dụng cho máy phân tích huyết học",
       "bidPrice": 67895000,
       "finalPrice": 67895000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-11-13T09:31:28.377",
+      "reason": "Giá dự thầu không phải giá thấp nhất",
+      "submittedAt": "2026-12-10T10:48:31.93",
       "models": []
     },
     {
-      "id": "0f46d777-ca7d-453c-bea9-a6eb089c7720",
+      "id": "a2821077-9a9e-48ee-8746-43958d701b99",
       "contractorCode": "vn6001781808",
-      "taxCode": "",
+      "taxCode": "6001781808",
       "contractorName": "CÔNG TY TNHH MEDITECH AUTOMATION",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600461793",
       "lotName": "Hóa chất, dung dịch chuyên dụng cho máy phân tích huyết học",
       "bidPrice": 51400000,
       "finalPrice": 51400000,
-      "winningPrice": 0,
+      "winningPrice": 51400000,
       "reason": "",
-      "submittedAt": "2026-11-13T09:31:28.6",
-      "models": []
+      "submittedAt": "2026-12-10T10:48:31.93",
+      "models": [
+        "TES_LYSE-1022",
+        "TES-DIL-1020",
+        "TES-CL-1023"
+      ]
     },
     {
-      "id": "950f38f2-bfa2-4941-849d-2fe039019613",
+      "id": "32a9609e-31a9-4f3e-ada0-73029163094d",
       "contractorCode": "vn4401044795",
-      "taxCode": "",
+      "taxCode": "4401044795",
       "contractorName": "CÔNG TY TNHH DƯỢC PHẨM VÀ VẬT TƯ Y TẾ QUANG MINH",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "PP2600461793",
       "lotName": "Hóa chất, dung dịch chuyên dụng cho máy phân tích huyết học",
       "bidPrice": 48304000,
       "finalPrice": 48304000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-11-13T09:31:28.792",
+      "reason": "Không đạt kỹ thuật",
+      "submittedAt": "2026-12-10T10:48:31.93",
       "models": []
     },
     {
-      "id": "2f38a10f-c681-43fd-b3b2-c5897ac6d557",
+      "id": "be9804eb-83a3-4db8-867c-aa459ce9d348",
       "contractorCode": "vn6001614229",
-      "taxCode": "",
+      "taxCode": "6001614229",
       "contractorName": "CÔNG TY TNHH XÉT NGHIỆM VÀ CHẨN ĐOÁN HÌNH ẢNH PHÚC AN",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "PP2600461793",
       "lotName": "Hóa chất, dung dịch chuyên dụng cho máy phân tích huyết học",
       "bidPrice": 67150000,
       "finalPrice": 67150000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-11-13T09:31:28.936",
+      "reason": "Giá dự thầu không phải giá thấp nhất",
+      "submittedAt": "2026-12-10T10:48:31.93",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "6b8370cd-36a6-4e3c-808e-2c9e19c8463d",
+      "name": "Dung dịch ly giải Hồng cầu",
+      "model": "TES_LYSE-1022",
+      "brand": "Stromatolyse-3N",
+      "manufacturer": "Công Ty TNHH điện tử và công nghệ sinh học Tesla Chi nhánh Hà Nội",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Nguyên lí : Thuốc thử xét nghiệm huyết học : là dạng lỏng ưu trương, tác dụng dùng để phá vỡ tế bào hồng cầu giải phóng HGB và đếm tế bào bạch cầu dùng trên máy phân tích huyết học của hãng SYSMEX/ Nhật Ban: XP100/KX21/ Pochi 100. Thông số kỹ thuật: Độ kiềm Ph : 7.0-8.0 Áp lực thẩm thấu < 1000 Osm. Thành phần nguyên liệu chính: - Organic quaternary ammonium salt 8.5 g/L - Sodium chloride 0.6 g/L Quy cách đóng gói: 500ml/chai",
+      "unit": "ml",
+      "quantity": 6500,
+      "unitPrice": 3600,
+      "amount": 23400000,
+      "contractorCode": "vn6001781808",
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "lotNo": "",
+      "decisionNo": "614/QĐ-KSBT",
+      "decisionDate": "2026-12-10T10:48:31",
+      "resultPublishedDate": "2026-12-10T10:48:31"
+    },
+    {
+      "id": "65afcb5d-9a15-4aae-abf3-d967dfee1d79",
+      "name": "Dung dịch pha loãng",
+      "model": "TES-DIL-1020",
+      "brand": "Dipack",
+      "manufacturer": "Công Ty TNHH điện tử và công nghệ sinh học Tesla Chi nhánh Hà Nội",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Nguyên lí : thuốc thử xét nghiệm huyết học : là dạng lỏng đẳng trương, có tính dẫn điện dùng để pha loãng mẫu máu phân tích huyết học của hãng SYSMEX/Nhật Bản: XS800/1000/XT1800/2000/4000/XP100/KX21/Pochi 100 Tính năng : dùng để pha loãng mẫu máu. Thông số kỹ thuật Độ kiềm Ph : 7.0 +- 0.5 Độ dẫn điện TDS <20uS/m Áp lực thẩm thấu <300 Osm. Thành phần nguyên liệu chính - Sodium Chloride 6.38 g/L - Boric Acid 1.0 g/L - Sodium Tetraborate 0.2 g/L EDTA-2K 0.2 g/L Bảo quản: Nhiệt độ 1-35 độ C Quy cách: Thùng/ 20Lit",
+      "unit": "lít",
+      "quantity": 200,
+      "unitPrice": 125000,
+      "amount": 25000000,
+      "contractorCode": "vn6001781808",
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "lotNo": "",
+      "decisionNo": "614/QĐ-KSBT",
+      "decisionDate": "2026-12-10T10:48:31",
+      "resultPublishedDate": "2026-12-10T10:48:31"
+    },
+    {
+      "id": "0fb86986-8ec7-48bc-9f5a-00f7e9f0d0c2",
+      "name": "Dung dịch rửa",
+      "model": "TES-CL-1023",
+      "brand": "EZ cellclean",
+      "manufacturer": "Công Ty TNHH điện tử và công nghệ sinh học Tesla Chi nhánh Hà Nội",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Nguyên lí : thuốc thử xét nghiệm huyết học, là dạng lỏng tác dụng làm giảm lực căng mặt ngoài của các chất bám dính bề mặt sử dụng cho máy phân tích huyết học Mindray,Nihon Kohden,Horiba, Sysmex... Tính năng : Dùng để rửa máy huyết học Thông số kỹ thuật: Độ kiềm Ph : 7.0 -8.5 Độ dẫn điện TDS <20uS/m. Áp lực thẩm thấu <500 Osm. Thành phần nguyên liệu chính: Sodium Hypochlorite (có chứa clo tỷ lệ 5.0%) Bảo quản: Nhiệt độ 1-35 độ C Quy cách: 50ml",
+      "unit": "ml",
+      "quantity": 100,
+      "unitPrice": 30000,
+      "amount": 3000000,
+      "contractorCode": "vn6001781808",
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "lotNo": "",
+      "decisionNo": "614/QĐ-KSBT",
+      "decisionDate": "2026-12-10T10:48:31",
+      "resultPublishedDate": "2026-12-10T10:48:31"
+    }
+  ],
   "requirements": {
     "total": 7,
     "items": [
@@ -149,6 +220,6 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-06T23:41:02.580Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-10T11:55:28.422Z"
 }

@@ -1,9 +1,65 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 1,
+  "bidders": [
+    {
+      "id": "98a20300-6133-4bb8-a4ad-80f76bc53d92",
+      "contractorCode": "vn0400495597",
+      "taxCode": "0400495597",
+      "contractorName": "CÔNG TY CỔ PHẦN BỆNH VIỆN ĐA KHOA HOÀN MỸ ĐÀ NẴNG",
+      "status": "won",
+      "lotNo": "BP2601054333",
+      "lotName": "Mua sắm dịch vụ khám sức khỏe định kỳ năm 2026",
+      "bidPrice": 158146105,
+      "finalPrice": 158146105,
+      "winningPrice": 158146105,
+      "reason": "",
+      "submittedAt": "2026-12-07T16:37:23.593",
+      "models": [
+        "Khám sức khoẻ định kỳ năm 2026"
+      ]
+    },
+    {
+      "id": "40adb9e8-cf8e-4795-b22b-e4a1f8838561",
+      "contractorCode": "vn0401557969",
+      "taxCode": "0401557969",
+      "contractorName": "Bệnh viện 199 Bộ Công an",
+      "status": "lost",
+      "lotNo": "BP2601054333",
+      "lotName": "Mua sắm dịch vụ khám sức khỏe định kỳ năm 2026",
+      "bidPrice": 164482200,
+      "finalPrice": 164482200,
+      "winningPrice": 0,
+      "reason": "xếp hạng 2",
+      "submittedAt": "2026-12-07T16:37:23.593",
+      "models": []
+    }
+  ],
+  "items": [
+    {
+      "id": "20261020163032290",
+      "name": "Khám sức khoẻ định kỳ năm 2026",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Gói",
+      "quantity": 1,
+      "unitPrice": 158146105,
+      "amount": 158146105,
+      "contractorCode": "vn0400495597",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN BỆNH VIỆN ĐA KHOA HOÀN MỸ ĐÀ NẴNG"
+      ],
+      "lotNo": "",
+      "decisionNo": "278/QĐ-BVM",
+      "decisionDate": "2026-12-07T16:37:22",
+      "resultPublishedDate": "2026-12-07T16:37:23"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -64,6 +120,6 @@
     "files": [],
     "disclosure": "public-structured-hsmt"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-06T23:31:16.788Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-10T11:46:41.882Z"
 }
