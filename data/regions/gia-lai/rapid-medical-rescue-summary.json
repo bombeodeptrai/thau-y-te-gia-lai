@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-10T15:06:24.768Z",
+  "rescuedAt": "2026-12-10T18:20:09.356Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 54,
+      "count": 55,
       "error": ""
     },
     {
@@ -281,17 +281,17 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 780,
+  "candidateCount": 781,
   "acceptedCount": 41,
-  "rejectedCount": 739,
+  "rejectedCount": 740,
   "rejectedReasons": {
     "excluded:xay dung": 276,
     "insufficient-medical-context": 189,
     "excluded:tu van": 174,
     "excluded:sua chua": 32,
     "excluded:xay lap": 19,
+    "excluded:bao hiem": 9,
     "excluded:cai tao": 8,
-    "excluded:bao hiem": 8,
     "excluded:cong nghe thong tin": 6,
     "excluded:thuc pham": 3,
     "excluded:may tinh": 3,
@@ -1365,8 +1365,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1235,
-  "afterCount": 1235,
+  "beforeCount": 1233,
+  "afterCount": 1233,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v26"
 }
