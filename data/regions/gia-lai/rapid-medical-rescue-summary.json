@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-10T08:49:20.777Z",
+  "rescuedAt": "2026-12-10T10:40:30.585Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,7 +12,7 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 193,
+      "count": 191,
       "error": ""
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "Địa danh Ayun Pa",
       "success": true,
-      "count": 6,
+      "count": 8,
       "error": ""
     },
     {
@@ -66,7 +66,7 @@
     {
       "name": "Địa danh Chư Păh",
       "success": true,
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 48,
+      "count": 49,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 50,
+      "count": 48,
       "error": ""
     },
     {
@@ -281,35 +281,35 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 785,
+  "candidateCount": 787,
   "acceptedCount": 39,
-  "rejectedCount": 746,
+  "rejectedCount": 748,
   "rejectedReasons": {
     "excluded:xay dung": 275,
-    "insufficient-medical-context": 197,
-    "excluded:tu van": 179,
-    "excluded:sua chua": 31,
+    "insufficient-medical-context": 195,
+    "excluded:tu van": 181,
+    "excluded:sua chua": 30,
     "excluded:xay lap": 19,
     "excluded:cai tao": 8,
     "excluded:bao hiem": 8,
     "excluded:cong nghe thong tin": 6,
     "excluded:thuc pham": 3,
-    "excluded:may tinh": 2,
+    "excluded:may tinh": 3,
+    "excluded:bao ve": 2,
     "excluded:cay xanh": 2,
     "excluded:tham dinh": 2,
     "excluded:van phong pham": 2,
+    "excluded:giam sat thi cong": 2,
     "excluded:ve sinh cong nghiep": 1,
     "excluded:may in": 1,
     "excluded:thiet bi tuong lua": 1,
     "excluded:cap dien": 1,
-    "excluded:bao ve": 1,
     "excluded:waste-operations": 1,
     "excluded:kiem dinh": 1,
     "excluded:bao tri": 1,
     "excluded:trang phuc": 1,
     "excluded:chat thai": 1,
-    "excluded:bao duong": 1,
-    "excluded:giam sat thi cong": 1
+    "excluded:bao duong": 1
   },
   "acceptedDiagnostics": [
     {
@@ -898,6 +898,41 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600633635",
+      "name": "Mua Phân vô cơ và Mùn Hữu cơ phục vụ sản xuất năm 2027 số 1",
+      "investor": "NHÀ MÁY VI SINH - CHI NHÁNH TỔNG CÔNG TY 15",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600633127",
+      "name": "Mua sắm máy đo gió kiểu hiện số, bộ lưu giữ số liệu và tích hợp truyền tin thay thế cho các trạm khí tượng ven biển phục vụ dự báo bão",
+      "investor": "Trung tâm Kỹ thuật quan trắc khí tượng thủy văn",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600629066",
+      "name": "Cung cấp dịch vụ chăm sóc cây xanh và cảnh quan, vệ sinh tạp vụ, bảo vệ tại Trung tâm Khám phá khoa học và Đổi mới sáng tạo năm 2027",
+      "investor": "Trung tâm Khám phá khoa học và đổi mới sáng tạo",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:bao ve",
+      "matched": [
+        "bao ve",
+        "cay xanh"
+      ]
+    },
+    {
       "notifyNo": "IB2600632648",
       "name": "Thi công xây dựng công trình + thiết bị",
       "investor": "TRUNG TÂM DỊCH VỤ SỰ NGHIỆP CÔNG XÃ MANG YANG",
@@ -1311,42 +1346,6 @@
       "reason": "insufficient-medical-context",
       "matched": [
         "cho he thong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600631103",
-      "name": "Mua sắm bổ sung một số hàng hóa rớt thầu, không có nhà thầu tham dự và một số hàng hóa phát sinh do nhu cầu sử dụng tăng cao của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
-      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
-      "accepted": false,
-      "score": 45,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "benh vien",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600623418",
-      "name": "Gói thầu số 01: Thuê phần mềm Quản lý Bệnh viện (HIS/LIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (RIS/PACS)",
-      "investor": "BỆNH VIỆN TÂM THẦN KINH PLEIKU",
-      "accepted": false,
-      "score": 90,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "benh vien",
-        "chan doan"
-      ]
-    },
-    {
-      "notifyNo": "IB2600622214",
-      "name": "27.12.HH Cung cấp cấu kiện gia công khu vực Đông Gia Lai",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
       ]
     }
   ],
