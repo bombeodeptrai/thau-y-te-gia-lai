@@ -40,11 +40,27 @@ test("DC2600000882: giữ MST 0110122265 dưới dạng văn bản trước khi 
   ctx.mtIsManagedSheet_ = () => true;
   ctx.mtMarkManagedSheet_ = ctx.mtEnsureSheetSize_ = () => {};
   ctx.mtManagedSheet_ = () => sheet;
+  ctx.mtVerifyTaxBatch_ = (_range, expected) => assert.equal(expected[0], "0110122265");
   ctx.mtWriteBidderSheet_({}, {name:"Gia Lai"}, [{notifyNo:"DC2600000882", taxCode:"0110122265"}], "");
   const i = calls.findIndex(x => x[0] === "setNumberFormat" && x[1] === "@");
   assert.deepEqual(calls[i-1], ["getRange", 3, 5, 1, 1]);
   assert.ok(i > calls.findIndex(x => x[0] === "clear"));
   assert.ok(calls.slice(i+1).some(x => x[0] === "setValues" && x[1][0][4] === "0110122265"));
+});
+
+test("MST bị Sheets ép số: sửa từ chuỗi nguồn, không báo thành công nếu vẫn sai", () => {
+  const ctx = { SpreadsheetApp: {newRichTextValue: () => ({setText: text => ({build: () => text})})} };
+  vm.runInNewContext(source, ctx);
+  const ids = ["0110122265", "", "0101234567-001"];
+  let cells = [[110122265], [""], [ids[2]]];
+  const range = {getValues: () => cells, setRichTextValues: values => {cells = values;}};
+  ctx.mtVerifyTaxBatch_(range, ids);
+  assert.deepEqual(Array.from(cells, row => row[0]), ids);
+  range.setRichTextValues = () => assert.fail("không ghi lại khi MST đúng");
+  ctx.mtVerifyTaxBatch_(range, ids);
+  cells[0][0] = 110122265;
+  range.setRichTextValues = () => {};
+  assert.throws(() => ctx.mtVerifyTaxBatch_(range, ids), /MST không khớp/);
 });
 
 test("IB2600610823: không điền giá 0 hoặc ngày 1970 khi chưa có kết quả", () => {
