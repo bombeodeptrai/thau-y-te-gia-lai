@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-11T00:31:32.512Z",
+  "auditedAt": "2026-12-11T05:15:35.369Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 629,
+      "count": 625,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 43,
+      "count": 42,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 16,
+      "count": 17,
       "error": ""
     },
     {
@@ -74,7 +74,7 @@
     {
       "term": "Chư Pưh",
       "success": true,
-      "count": 14,
+      "count": 15,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
     {
       "term": "Đak Pơ",
       "success": true,
-      "count": 14,
+      "count": 10,
       "error": ""
     },
     {
@@ -140,19 +140,19 @@
     {
       "term": "Mang Yang",
       "success": true,
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
       "term": "Phú Thiện",
       "success": true,
-      "count": 24,
+      "count": 19,
       "error": ""
     },
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 121,
+      "count": 123,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 105,
+      "count": 103,
       "error": ""
     },
     {
@@ -200,13 +200,13 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 124,
+      "count": 116,
       "error": ""
     },
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 36,
+      "count": 33,
       "error": ""
     },
     {
@@ -218,19 +218,19 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 35,
+      "count": 34,
       "error": ""
     },
     {
       "term": "An Lão",
       "success": true,
-      "count": 59,
+      "count": 56,
       "error": ""
     },
     {
       "term": "Hoài Ân",
       "success": true,
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -271,27 +271,27 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1592,
-  "acceptedCount": 46,
-  "rejectedCount": 1546,
+  "candidateCount": 1567,
+  "acceptedCount": 48,
+  "rejectedCount": 1519,
   "rejectedReasons": {
-    "excluded:xay dung": 512,
-    "excluded:tu van": 506,
-    "insufficient-medical-context": 318,
-    "excluded:sua chua": 53,
+    "excluded:xay dung": 505,
+    "excluded:tu van": 491,
+    "insufficient-medical-context": 315,
+    "excluded:sua chua": 54,
     "excluded:xay lap": 39,
     "excluded:thuc pham": 21,
     "excluded:cai tao": 15,
     "excluded:bao hiem": 13,
     "excluded:bao ve": 8,
-    "excluded:tham dinh": 7,
     "excluded:may tinh": 6,
+    "excluded:tham dinh": 6,
     "excluded:bao tri": 6,
     "excluded:giam sat thi cong": 5,
     "excluded:trang phuc": 5,
-    "excluded:tham tra bao cao kinh te": 5,
     "excluded:cong nghe thong tin": 4,
     "excluded:may in": 3,
+    "excluded:tham tra bao cao kinh te": 3,
     "excluded:cay xanh": 2,
     "excluded:quan ly du an": 2,
     "excluded:suat an": 2,
@@ -932,6 +932,41 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600198172",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường PTDTNT THPT số 1 tỉnh Gia Lai, hạng mục: Sửa chữa, cải tạo ký túc xá nữ, nhà đa năng; nâng cấp hệ thống phòng cháy, chữa cháy.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "cai tao",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "DC2600192364",
+      "name": "Gói thầu: mua sắm, lắp mới rèm vải che nắng phòng học dãy trường mới xây dựng 02 tầng 06 phòng ở phân Trường Cát Minh thuộc Trường Tiểu học số 1 Đề Gi.",
+      "investor": "Trường Tiểu học số 1 Đề Gi, thôn Cát Minh, xã Đề Gi, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "DC2600200847",
+      "name": "Sửa chữa tường rào nhà làm việc PGD Ia Ly thuộc Agribank CN Chư Pah Đông Gia Lai",
+      "investor": "NGÂN HÀNG NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN VIỆT NAM - CHI NHÁNH ĐÔNG GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:sua chua",
+      "matched": [
+        "sua chua"
+      ]
+    },
+    {
       "notifyNo": "DC2600200111",
       "name": "Thi công xây dựng công trình: Trụ sở Viện kiểm sát nhân dân khu vực 8 tỉnh Gia Lai. Hạng mục: Sửa chữa nhà làm việc, nhà công vụ, nhà bảo vệ và tường rào, cổng ngõ phía trước",
       "investor": "Viện kiểm sát nhân dân tỉnh Gia Lai",
@@ -1348,48 +1383,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "DC2600167079",
-      "name": "Tư vấn giám sát thi công xây dựng: Cải tạo, chỉnh trang khuôn viên phía trước Trường Mẫu giáo Ngô Mây, dọc tuyến Quốc lộ 19B",
-      "investor": "Ủy ban nhân dân xã Ngô Mây, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "cai tao",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600195026",
-      "name": "Toàn bộ khối lượng xây dựng công trình Tuyến mương Đồng Bé",
-      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600189985",
-      "name": "Bảo hiểm công trình",
-      "investor": "NGÂN HÀNG THƯƠNG MẠI CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM - CHI NHÁNH NAM GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:bao hiem",
-      "matched": [
-        "bao hiem"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1233,
-  "afterCount": 1233,
+  "beforeCount": 1235,
+  "afterCount": 1235,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v26"
 }
