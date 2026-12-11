@@ -1,4 +1,4 @@
-export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v26";
+export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v27";
 
 // The public search index omits the goods table. Keep only substantiated item
 // names keyed by the official notice; never generate a tender from this table.
@@ -223,6 +223,15 @@ export function classifyMedicalTender(item) {
   const equipmentService = matchedTerms(title, MEDICAL_EQUIPMENT_SERVICE_TERMS);
   const equipmentObject = matchedTerms(title, MEDICAL_EQUIPMENT_OBJECT_TERMS);
   const measurementServiceObject = matchedTerms(title, MEDICAL_MEASUREMENT_SERVICE_OBJECT_TERMS);
+  // Central gas utilities alone are ambiguous. Require a healthcare buyer
+  // and keep industrial, refrigeration and fire suppression systems out.
+  const hospitalGas = medicalInvestor.length && !matchedTerms(title,
+    ["cong nghiep", "phong chay", "chua chay", "kho lanh", "fire suppression", "refrigeration"]).length
+    ? matchedTerms(title, ["khi nen trung tam", "khi co2 trung tam", "khi oxy trung tam",
+        "central medical air", "central medical gas", "medical gas pipeline"]) : [];
+  const gasService = hospitalGas.length ? matchedTerms(title,
+    ["repair", "maintenance", "inspection", "calibration"]) : [];
+  equipmentService.push(...gasService);
   const contextualSupply = matchedTerms(title, MEDICAL_CONTEXT_SUPPLY_TERMS);
   const medicalWasteTitle = matchedTerms(title, MEDICAL_WASTE_TITLE_TERMS);
   const explicitMedicalWaste = matchedTerms(title, EXPLICIT_MEDICAL_WASTE_TERMS);
@@ -250,7 +259,7 @@ export function classifyMedicalTender(item) {
     && (contextualSupply.length > 0 || clinicalTextileBundle);
   const nonServiceExcluded = excluded.filter((term) => !equipmentService.includes(term));
   const medicalEquipmentService = equipmentService.length > 0
-    && (equipmentObject.length > 0
+    && (equipmentObject.length > 0 || hospitalGas.length > 0
       || (medicalInvestor.length > 0 && measurementServiceObject.length > 0))
     && nonServiceExcluded.length === 0;
   const contextualAllowedExcluded = contextualMedicalSupplies
@@ -366,6 +375,7 @@ export function classifyMedicalTender(item) {
       ...equipmentService,
       ...equipmentObject,
       ...measurementServiceObject,
+      ...hospitalGas,
       ...contextualSupply,
       ...medicalWasteTitle,
       ...medicalDrugTitle,
