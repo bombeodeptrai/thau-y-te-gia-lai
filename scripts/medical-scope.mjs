@@ -1,4 +1,4 @@
-export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v27";
+export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v28";
 
 // The public search index omits the goods table. Keep only substantiated item
 // names keyed by the official notice; never generate a tender from this table.
@@ -230,7 +230,7 @@ export function classifyMedicalTender(item) {
     ? matchedTerms(title, ["khi nen trung tam", "khi co2 trung tam", "khi oxy trung tam",
         "central medical air", "central medical gas", "medical gas pipeline"]) : [];
   const gasService = hospitalGas.length ? matchedTerms(title,
-    ["repair", "maintenance", "inspection", "calibration"]) : [];
+    ["repair", "maintenance", "inspection", "calibration", "lap dat", "installation"]) : [];
   equipmentService.push(...gasService);
   const contextualSupply = matchedTerms(title, MEDICAL_CONTEXT_SUPPLY_TERMS);
   const medicalWasteTitle = matchedTerms(title, MEDICAL_WASTE_TITLE_TERMS);
