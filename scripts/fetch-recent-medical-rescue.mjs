@@ -398,6 +398,24 @@ if (runClinicalHistory) {
 }
 
 const accepted = new Map();
+// Some historical results have no province code. Search each specific gas
+// system nationwide, then require official geography or a named local buyer.
+const gasHistoryVersion = "central-clinical-gas-1";
+const runGasHistory = slug === "gia-lai" && summaryFileName === "rapid-medical-rescue-summary.json"
+  && previous.collection?.gasHistoryVersion !== gasHistoryVersion;
+if (runGasHistory) {
+  const dates = muasamcongDateRange(now, 1095 * 86400000);
+  for (const term of ["khí nén trung tâm", "khí CO2 trung tâm", "khí oxy trung tâm",
+    "central medical air", "central medical gas", "medical gas pipeline"]) {
+    const rows = await fetchAllPages(page => locationPayload(page, dates.from, dates.to, term), term);
+    for (const row of rows) {
+      const local = (row.locations || []).some(loc => provinceCodes.includes(String(loc.provCode)))
+        || /\bGia Lai\b|Bình Định/iu.test(row.investorName || "");
+      const key = canonicalNotifyNo(row.notifyNo);
+      if (local && key && !sourceUnique.has(key) && classifyMedicalTender(row).accepted) sourceUnique.set(key, row);
+    }
+  }
+}
 const acceptedDiagnostics = [];
 const rejectedDiagnostics = [];
 const rejectedReasons = new Map();
@@ -459,6 +477,7 @@ const tenders = [...merged.values()].map(tender =>
 const fetchedAt = new Date().toISOString();
 
 const collection = { ...(previous.collection || {}) };
+if (runGasHistory) collection.gasHistoryVersion = gasHistoryVersion;
 if (runClinicalHistory) collection.clinicalGoodsHistoryVersion = historyVersion;
 delete collection.manualTenderOverrideCount;
 delete collection.lastManualTenderOverrideAt;
