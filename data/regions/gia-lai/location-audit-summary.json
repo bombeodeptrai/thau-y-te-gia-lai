@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-11T11:38:09.177Z",
+  "auditedAt": "2026-12-11T16:16:17.225Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
@@ -14,7 +14,7 @@
     {
       "term": "Bình Định",
       "success": true,
-      "count": 44,
+      "count": 43,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1565,
+  "candidateCount": 1564,
   "acceptedCount": 51,
-  "rejectedCount": 1514,
+  "rejectedCount": 1513,
   "rejectedReasons": {
     "excluded:xay dung": 510,
-    "excluded:tu van": 486,
-    "insufficient-medical-context": 311,
+    "excluded:tu van": 484,
+    "insufficient-medical-context": 312,
     "excluded:sua chua": 54,
     "excluded:xay lap": 41,
     "excluded:thuc pham": 21,
@@ -1384,8 +1384,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1236,
-  "afterCount": 1237,
-  "newCount": 1,
-  "filterStrategy": "unified-medical-scope-v27"
+  "beforeCount": 1238,
+  "afterCount": 1238,
+  "newCount": 0,
+  "filterStrategy": "unified-medical-scope-v28"
 }
