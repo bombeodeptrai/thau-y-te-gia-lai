@@ -348,11 +348,29 @@ function mtWriteTable_(sheet, title, headers, rows, frozenColumns) {
       .setValues(batch)
       .setVerticalAlignment("top")
       .setWrap(true);
+    if (taxColumn && batch.some(row => /^0\d/.test(row[taxColumn - 1]))) {
+      mtVerifyTaxBatch_(sheet.getRange(3 + start, taxColumn, batch.length, 1),
+        batch.map(row => row[taxColumn - 1]));
+    }
   }
 
   sheet.setFrozenRows(2);
   if (frozen > 0) sheet.setFrozenColumns(frozen);
   sheet.getRange(2, 1, Math.max(2, rows.length + 1), headers.length).createFilter();
+}
+
+function mtVerifyTaxBatch_(range, expected) {
+  const actual = range.getValues();
+  const changed = expected.some((value, i) => /^0\d/.test(value) && actual[i][0] !== value);
+  if (!changed) return;
+  // A text value is explicit even when Sheets has inferred a numeric column.
+  range.setRichTextValues(expected.map(value => [
+    SpreadsheetApp.newRichTextValue().setText(String(value || "")).build()
+  ]));
+  const repaired = range.getValues();
+  if (expected.some((value, i) => repaired[i][0] !== String(value || ""))) {
+    throw new Error("MST không khớp sau khi ghi Sheet; không cập nhật mốc đồng bộ.");
+  }
 }
 
 function mtEnsureSheetSize_(sheet, rows, columns) {
