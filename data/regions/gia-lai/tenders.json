@@ -1030,7 +1030,7 @@
       "publicDate": "2026-12-03T11:37:20.316",
       "price": 2539290000,
       "category": "Vật tư & hóa chất",
-      "status": "open",
+      "status": "urgent",
       "sourceStatus": "01",
       "statusForNotify": "",
       "bidderCount": 0,
@@ -2643,7 +2643,7 @@
         }
       ],
       "winningModels": [
-        "MD-U56 (OPI/\nMET/\nTHC/\nMDMA/AMP/\nKET\n"
+        "MD-U56 (OPI/ MET/ THC/ MDMA/AMP/ KET"
       ],
       "losingModels": [],
       "losingModelDisclosure": "Nguồn công khai chưa công bố",
@@ -96013,7 +96013,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-11T09:03:02.842Z",
+  "fetchedAt": "2026-12-11T10:01:21.282Z",
   "source": "muasamcong-public-api",
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
@@ -96050,12 +96050,17 @@
     "clinicalGoodsHistoryVersion": "clinical-goods-2",
     "filterStrategy": "unified-medical-scope-v26",
     "rescueStrategy": "province-codes-plus-all-location-terms-unified-medical-scope-v26",
-    "lastMedicalRescueAt": "2026-12-11T09:03:02.842Z",
-    "lastMedicalRescueDays": 14,
-    "lastMedicalRescueCandidateCount": 743,
-    "lastMedicalRescueMedicalCount": 45,
+    "lastMedicalRescueAt": "2026-12-11T10:01:21.282Z",
+    "lastMedicalRescueDays": 30,
+    "lastMedicalRescueCandidateCount": 1647,
+    "lastMedicalRescueMedicalCount": 64,
     "lastMedicalRescueNewCount": 0,
     "lastRemovedManualTenderCount": 0,
-    "lastRemovedRejectedStoredCount": 0
+    "lastRemovedRejectedStoredCount": 0,
+    "lastLocationAuditAt": "2026-12-11T10:00:34.439Z",
+    "lastLocationAuditDays": 30,
+    "lastLocationAuditCandidateCount": 1569,
+    "lastLocationAuditMedicalCount": 50,
+    "lastLocationAuditNewCount": 0
   }
 }
