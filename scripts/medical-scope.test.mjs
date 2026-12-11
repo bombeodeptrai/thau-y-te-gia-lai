@@ -9,6 +9,12 @@ import {
 
 const hospital = "Bệnh viện Đa khoa tỉnh";
 
+test("DC2600111801: lắp đặt khí oxy trung tâm bệnh viện", () => {
+  const name = "Lắp đặt, kết nối hệ thống khí oxy trung tâm phục vụ công tác khám, chữa bệnh";
+  assert.ok(isMedicalTender({notifyNo: "DC2600111801", name, investor: "Bệnh viện Đa khoa Gia Lai"}));
+  assert.equal(isMedicalTender({name: "Lắp đặt hệ thống khí oxy trung tâm công nghiệp", investor: hospital}), false);
+});
+
 test("IB2600629651: sửa hệ thống khí trung tâm bệnh viện, không nhận khí công nghiệp/PCCC", () => {
   const name = "Dịch vụ sửa chữa Hệ thống khí nén trung tâm và Hệ thống khí CO2 trung tâm";
   assert.ok(isMedicalTender({notifyNo: "IB2600629651", name, investor: hospital}));
