@@ -2685,7 +2685,7 @@
         }
       ],
       "winningModels": [
-        "MD-U56 (OPI/\nMET/\nTHC/\nMDMA/AMP/\nKET\n"
+        "MD-U56 (OPI/ MET/ THC/ MDMA/AMP/ KET"
       ],
       "losingModels": [],
       "losingModelDisclosure": "Nguồn công khai chưa công bố",
@@ -102786,7 +102786,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-11T20:24:12.701Z",
+  "fetchedAt": "2026-12-11T21:02:21.886Z",
   "source": "muasamcong-public-api",
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
@@ -102824,12 +102824,17 @@
     "clinicalGoodsHistoryVersion": "clinical-goods-2",
     "filterStrategy": "unified-medical-scope-v28",
     "rescueStrategy": "province-codes-plus-all-location-terms-unified-medical-scope-v28",
-    "lastMedicalRescueAt": "2026-12-11T20:24:12.701Z",
-    "lastMedicalRescueDays": 14,
-    "lastMedicalRescueCandidateCount": 730,
-    "lastMedicalRescueMedicalCount": 45,
+    "lastMedicalRescueAt": "2026-12-11T21:02:21.886Z",
+    "lastMedicalRescueDays": 30,
+    "lastMedicalRescueCandidateCount": 1641,
+    "lastMedicalRescueMedicalCount": 65,
     "lastMedicalRescueNewCount": 0,
     "lastRemovedManualTenderCount": 0,
-    "lastRemovedRejectedStoredCount": 0
+    "lastRemovedRejectedStoredCount": 0,
+    "lastLocationAuditAt": "2026-12-11T21:01:34.997Z",
+    "lastLocationAuditDays": 30,
+    "lastLocationAuditCandidateCount": 1564,
+    "lastLocationAuditMedicalCount": 51,
+    "lastLocationAuditNewCount": 0
   }
 }
