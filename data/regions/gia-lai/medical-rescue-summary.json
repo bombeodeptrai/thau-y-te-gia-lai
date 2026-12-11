@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-11T10:01:21.282Z",
+  "rescuedAt": "2026-12-11T10:16:38.922Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 340,
+      "count": 341,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 631,
+      "count": 630,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 76,
+      "count": 77,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 17,
+      "count": 16,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 113,
+      "count": 112,
       "error": ""
     },
     {
@@ -285,9 +285,9 @@
   "acceptedCount": 64,
   "rejectedCount": 1583,
   "rejectedReasons": {
-    "excluded:xay dung": 529,
+    "excluded:xay dung": 528,
     "excluded:tu van": 490,
-    "insufficient-medical-context": 339,
+    "insufficient-medical-context": 340,
     "excluded:sua chua": 57,
     "excluded:xay lap": 46,
     "excluded:thuc pham": 21,
@@ -948,6 +948,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600631925",
+      "name": "Gói thầu số 01: Xây dựng công trình",
+      "investor": "Ban quản lý xã Phú Túc",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
       "notifyNo": "IB2600634486",
       "name": "Thuê dịch vụ chỉnh lý tài liệu nền giấy năm 2026",
       "investor": "Thuế tỉnh Gia Lai",
@@ -1373,17 +1384,6 @@
       "notifyNo": "IB2600601046",
       "name": "Gói thầu 26DAY-G21: Cung cấp cáp nhôm bọc vặn xoắn 0,6kV ABC đến 70mm2 cho Đà Nẵng, Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
       "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600607918",
-      "name": "27.03.HH Cung cấp cột bê tông ly tâm, móng cột khu vực Tây Gia Lai",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
       "accepted": false,
       "score": 0,
       "reason": "insufficient-medical-context",
