@@ -1,40 +1,60 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 1,
   "bidders": [
     {
-      "id": "03159b35-d0ca-42b9-bc6e-46ea65eab892",
+      "id": "7c27dbf7-ab50-4a16-abcf-6c776147a713",
       "contractorCode": "vn0313206390",
-      "taxCode": "",
+      "taxCode": "0313206390",
       "contractorName": "CÔNG TY TNHH VIETMED HCM",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2400599082",
       "lotName": "mua sắm thiết bị y tế năm 2024, thuộc Đề án nâng cao năng lực hoạt động hệ thống y tế cơ sở của tỉnh Bình Định giai đoạn 2022 - 2025, do Trung tâm Y tế huyện Phù Mỹ thực hiện (đấu thầu lại)",
       "bidPrice": 836000000,
       "finalPrice": 836000000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "",
+      "reason": "xếp hạng 2",
+      "submittedAt": "2024-10-07T14:37:23.398",
       "models": []
     },
     {
-      "id": "4f6e049d-8e8b-400f-b476-f3237a934f84",
+      "id": "8090335f-6ed2-42c5-be9f-21d226658541",
       "contractorCode": "vn0106628926",
-      "taxCode": "",
+      "taxCode": "0106628926",
       "contractorName": "CÔNG TY TNHH ĐẦU TƯ VÀ THƯƠNG MẠI NGUYÊN HƯNG",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2400599082",
       "lotName": "mua sắm thiết bị y tế năm 2024, thuộc Đề án nâng cao năng lực hoạt động hệ thống y tế cơ sở của tỉnh Bình Định giai đoạn 2022 - 2025, do Trung tâm Y tế huyện Phù Mỹ thực hiện (đấu thầu lại)",
       "bidPrice": 797445600,
       "finalPrice": 797445600,
-      "winningPrice": 0,
+      "winningPrice": 797445600,
       "reason": "",
-      "submittedAt": "",
+      "submittedAt": "2024-10-07T14:37:23.398",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "0f39f2f0-c5c7-4309-a83d-fb70cf6eaa03",
+      "name": "Hệ thống kéo dãn cột sống",
+      "model": "PH-T5521",
+      "brand": "PH-T5521",
+      "manufacturer": "NihonMedix Co., Ltd",
+      "origin": "Nhật Bản",
+      "manufactureYear": "",
+      "specification": "Theo bảng thông số kỹ thuật nhà thầu tự chứng minh và đánh giá",
+      "unit": "Hệ thống",
+      "quantity": 2,
+      "unitPrice": 398722800,
+      "winnerNames": [
+        "CÔNG TY TNHH ĐẦU TƯ VÀ THƯƠNG MẠI NGUYÊN HƯNG"
+      ],
+      "decisionNo": "612/QĐ-TTYT",
+      "decisionDate": "2024-10-03T23:59:59",
+      "resultPublishedDate": "2024-10-07T14:37:36"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -59,7 +79,7 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
+  "modelDisclosure": "winning-bidders-only",
   "sourceIdentity": {
     "notifyNo": "IB2400350696",
     "notifyId": "0363d8ac-a94b-4e3b-875e-a9880c087f93",
@@ -67,5 +87,5 @@
     "bidForm": "DTRR",
     "sourceStage": "official-public-search"
   },
-  "fetchedAt": "2026-08-05T22:32:50.693Z"
+  "fetchedAt": "2026-12-11T12:04:07.272Z"
 }

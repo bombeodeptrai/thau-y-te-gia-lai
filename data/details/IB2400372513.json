@@ -1,70 +1,109 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 2,
   "bidders": [
     {
-      "id": "6ebd5c8a-eb48-472f-8800-05d0ed5a067b",
+      "id": "ceb8b306-4148-4ee3-864b-2a3d07f7876e",
       "contractorCode": "vn0302376496",
-      "taxCode": "",
+      "taxCode": "0302376496",
       "contractorName": "CÔNG TY TNHH M.D.S. TRUNG THIỆN",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2400242119",
       "lotName": "Phần 1: Hóa chất xét nghiệm giun sán tương thích với máy Elisa tự động",
       "bidPrice": 420000000,
       "finalPrice": 420000000,
-      "winningPrice": 0,
+      "winningPrice": 420000000,
       "reason": "",
-      "submittedAt": "",
+      "submittedAt": "2024-11-08T15:23:54.473",
       "models": []
     },
     {
-      "id": "61f73bb4-09bf-4733-a2d7-0a6730f40741",
+      "id": "fdc8ee35-5075-4e9f-a61d-53595e9735c7",
       "contractorCode": "vn0310913521",
-      "taxCode": "",
+      "taxCode": "0310913521",
       "contractorName": "CÔNG TY CỔ PHẦN THIẾT BỊ Y TẾ VIMEC",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "PP2400242119",
       "lotName": "Phần 1: Hóa chất xét nghiệm giun sán tương thích với máy Elisa tự động",
       "bidPrice": 418000000,
       "finalPrice": 418000000,
       "winningPrice": 0,
       "reason": "Chào thầu phần 1: Hoá chất xét nghiệm kháng thể IgG kháng sán dãi chó có độ đặc hiệu của hóa chất là 91,7% không đáp ứng tiêu chuẩn kỹ thuật theo E-HSMT (độ đặc hiệu >98%)",
-      "submittedAt": "",
+      "submittedAt": "2024-11-08T15:23:54.473",
       "models": []
     },
     {
-      "id": "94426c52-b340-4520-bba4-28b0a2a5f6b3",
+      "id": "52da3510-10f4-4300-9479-8a5dd24fdee9",
       "contractorCode": "vn0302376496",
-      "taxCode": "",
+      "taxCode": "0302376496",
       "contractorName": "CÔNG TY TNHH M.D.S. TRUNG THIỆN",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2400242120",
       "lotName": "Phần 2: Hóa chất xét nghiệm kháng thể H.Pylori tương thích với máy Elisa tự động",
       "bidPrice": 2646000000,
       "finalPrice": 2646000000,
-      "winningPrice": 0,
+      "winningPrice": 2646000000,
       "reason": "",
-      "submittedAt": "",
+      "submittedAt": "2024-11-08T15:23:54.474",
       "models": []
     },
     {
-      "id": "c881a8c9-f66a-4a66-900b-52134419b1dd",
+      "id": "8f89aa4e-ff36-4fd7-a2fb-07ae12493098",
       "contractorCode": "vn0310913521",
-      "taxCode": "",
+      "taxCode": "0310913521",
       "contractorName": "CÔNG TY CỔ PHẦN THIẾT BỊ Y TẾ VIMEC",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "PP2400242120",
       "lotName": "Phần 2: Hóa chất xét nghiệm kháng thể H.Pylori tương thích với máy Elisa tự động",
       "bidPrice": 2640000000,
       "finalPrice": 2640000000,
       "winningPrice": 0,
       "reason": "Chào thầu phần 2: Hoá chất xét nghiệm kháng thể H.Pylori IgG có độ nhạy của hóa chất là 92,7% không đáp ứng tiêu chuẩn kỹ thuật theo E-HSMT (độ nhạy ≥98%)",
-      "submittedAt": "",
+      "submittedAt": "2024-11-08T15:23:54.474",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "af57e3ff-7c35-4062-b4bb-c6a0614e200d",
+      "name": "Bộ xét nghiệm kháng thể H.Pylori IgG",
+      "model": "HELG0220",
+      "brand": "Helicobacter pylori IgG",
+      "manufacturer": "Gold Standard",
+      "origin": "Đức",
+      "manufactureYear": "2024",
+      "specification": "Bộ hóa chất xét nghiệm phát hiện kháng thể H.Pylori IgG. \r\n- Độ nhạy: 98.08%\r\n- Độ đặc hiệu: 93%\r\n- Quy cách: 96 test/ hộp",
+      "unit": "hộp",
+      "quantity": 800,
+      "unitPrice": 3307500,
+      "winnerNames": [
+        "CÔNG TY TNHH M.D.S. TRUNG THIỆN"
+      ],
+      "decisionNo": "333/QD-VSR",
+      "decisionDate": "2024-11-08T23:59:59",
+      "resultPublishedDate": "2024-11-08T15:24:42"
+    },
+    {
+      "id": "80df0c06-5969-45db-807e-6fa2cfca3367",
+      "name": "Bộ xét nghiệm kháng thể IgG kháng sán dãi chó",
+      "model": "ECHG0130",
+      "brand": "Echinococcus IgG",
+      "manufacturer": "Gold Standard",
+      "origin": "Đức",
+      "manufactureYear": "2024",
+      "specification": "Echinococcus IgG  được chỉ định để xét nghiệm kháng thể kháng Echinococcus trong huyết thanh hoặc huyết tương \r\n- Độ nhạy: 97.22%\r\n- Độ đặc hiệu: 98.82%\r\n- Quy cách: 96 test/ hộp",
+      "unit": "hộp",
+      "quantity": 100,
+      "unitPrice": 4200000,
+      "winnerNames": [
+        "CÔNG TY TNHH M.D.S. TRUNG THIỆN"
+      ],
+      "decisionNo": "333/QD-VSR",
+      "decisionDate": "2024-11-08T23:59:59",
+      "resultPublishedDate": "2024-11-08T15:24:42"
+    }
+  ],
   "requirements": {
     "total": 2,
     "items": [
@@ -99,7 +138,7 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
+  "modelDisclosure": "winning-bidders-only",
   "sourceIdentity": {
     "notifyNo": "IB2400372513",
     "notifyId": "a4cb0283-93ae-474d-9ed9-bb0892dc30d9",
@@ -107,5 +146,5 @@
     "bidForm": "DTRR",
     "sourceStage": "official-public-search"
   },
-  "fetchedAt": "2026-09-28T06:27:07.992Z"
+  "fetchedAt": "2026-12-11T12:03:59.662Z"
 }

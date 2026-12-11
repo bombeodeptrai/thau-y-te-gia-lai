@@ -1,55 +1,75 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 1,
   "bidders": [
     {
-      "id": "a525edd1-5252-47e2-ac47-d9171f202c94",
+      "id": "3a6789a3-885d-4307-adb3-a3546da67fee",
       "contractorCode": "vn0106628926",
-      "taxCode": "",
+      "taxCode": "0106628926",
       "contractorName": "CÔNG TY TNHH ĐẦU TƯ VÀ THƯƠNG MẠI NGUYÊN HƯNG",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2400702634",
       "lotName": "Mua sắm thiết bị y tế năm 2024, thuộc Đề án nâng cao năng lực hoạt động hệ thống y tế cơ sở của tỉnh Bình Định giai đoạn 2022 - 2025, do Trung tâm Y tế huyện Vân Canh thực hiện (đấu thầu lại)",
       "bidPrice": 140000000,
       "finalPrice": 140000000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "",
+      "reason": "Thực hiện đánh giá E-HSDT theo Quy trình 2, nhà thầu có giá thấp nhất đã đã tất cả các yêu cầu, không đánh giá các nhà thầu tiếp theo",
+      "submittedAt": "2024-11-18T09:14:43.373",
       "models": []
     },
     {
-      "id": "12e25bc5-b027-4409-8df2-628d31668ad3",
+      "id": "b68d36dd-d350-4026-a8de-725307409b9a",
       "contractorCode": "vn0109849514",
-      "taxCode": "",
+      "taxCode": "0109849514",
       "contractorName": "Công ty cổ phần y học chính xác",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2400702634",
       "lotName": "Mua sắm thiết bị y tế năm 2024, thuộc Đề án nâng cao năng lực hoạt động hệ thống y tế cơ sở của tỉnh Bình Định giai đoạn 2022 - 2025, do Trung tâm Y tế huyện Vân Canh thực hiện (đấu thầu lại)",
       "bidPrice": 168000000,
       "finalPrice": 168000000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "",
+      "reason": "Thực hiện đánh giá E-HSDT theo Quy trình 2, nhà thầu có giá thấp nhất đã đã tất cả các yêu cầu, không đánh giá các nhà thầu tiếp theo",
+      "submittedAt": "2024-11-18T09:14:43.373",
       "models": []
     },
     {
-      "id": "f0cfdfed-e1a3-4541-879b-e401d041f0d9",
+      "id": "4fbb7252-5a1a-44ed-a7f6-f849c4a62799",
       "contractorCode": "vn4101134695",
-      "taxCode": "",
+      "taxCode": "4101134695",
       "contractorName": "CÔNG TY TNHH KIẾN TẠO",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2400702634",
       "lotName": "Mua sắm thiết bị y tế năm 2024, thuộc Đề án nâng cao năng lực hoạt động hệ thống y tế cơ sở của tỉnh Bình Định giai đoạn 2022 - 2025, do Trung tâm Y tế huyện Vân Canh thực hiện (đấu thầu lại)",
       "bidPrice": 136000000,
       "finalPrice": 136000000,
-      "winningPrice": 0,
+      "winningPrice": 136000000,
       "reason": "",
-      "submittedAt": "",
+      "submittedAt": "2024-11-18T09:14:43.373",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "a0604175-d80a-4189-931e-8837b848b31a",
+      "name": "Dao mổ điện cao tần",
+      "model": "DT-400S",
+      "brand": "DaiWha",
+      "manufacturer": "DaiWha",
+      "origin": "Hàn Quốc",
+      "manufactureYear": "2023 trở về sau",
+      "specification": "Nhà thầu đính kèm theo E-HSDT",
+      "unit": "cái",
+      "quantity": 1,
+      "unitPrice": 136000000,
+      "winnerNames": [
+        "CÔNG TY TNHH KIẾN TẠO"
+      ],
+      "decisionNo": "311/QĐ-TTYT",
+      "decisionDate": "2024-11-15T23:59:59",
+      "resultPublishedDate": "2024-11-18T09:14:48"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -74,7 +94,7 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
+  "modelDisclosure": "winning-bidders-only",
   "sourceIdentity": {
     "notifyNo": "IB2400431463",
     "notifyId": "51fbf2ac-1b18-4f33-aee0-a4b358d3a16a",
@@ -82,5 +102,5 @@
     "bidForm": "CHCT",
     "sourceStage": "official-public-search"
   },
-  "fetchedAt": "2026-08-05T16:23:57.365Z"
+  "fetchedAt": "2026-12-11T12:03:42.669Z"
 }
