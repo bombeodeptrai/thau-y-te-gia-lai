@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-11T10:15:53.970Z",
+  "auditedAt": "2026-12-11T11:38:09.177Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 630,
+      "count": 628,
       "error": ""
     },
     {
@@ -271,14 +271,14 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1567,
-  "acceptedCount": 50,
-  "rejectedCount": 1517,
+  "candidateCount": 1565,
+  "acceptedCount": 51,
+  "rejectedCount": 1514,
   "rejectedReasons": {
-    "excluded:xay dung": 511,
-    "excluded:tu van": 488,
-    "insufficient-medical-context": 310,
-    "excluded:sua chua": 55,
+    "excluded:xay dung": 510,
+    "excluded:tu van": 486,
+    "insufficient-medical-context": 311,
+    "excluded:sua chua": 54,
     "excluded:xay lap": 41,
     "excluded:thuc pham": 21,
     "excluded:cai tao": 16,
@@ -307,6 +307,21 @@
     "excluded:may phat dien": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600629651",
+      "name": "Dịch vụ sửa chữa Hệ thống khí nén trung tâm và Hệ thống khí CO2 trung tâm",
+      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "accepted": true,
+      "score": 115,
+      "reason": "medical-equipment-service+medical-investor",
+      "matched": [
+        "benh vien",
+        "da khoa",
+        "sua chua",
+        "khi nen trung tam",
+        "khi co2 trung tam"
+      ]
+    },
     {
       "notifyNo": "IB2600629628",
       "name": "Dịch vụ sửa chữa, kiểm định 05 máy thở Drager Babylog 8000 Plus",
@@ -907,29 +922,21 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600614097",
-      "name": "Mua vật tư y tế, hóa chất, vật tư xét nghiệm và thiết bị y tế phục vụ công tác khám chữa bệnh của Trung tâm Y tế Hoài Nhơn năm 2027 - 2028",
-      "investor": "Trung tâm Y tế Hoài Nhơn",
-      "accepted": true,
-      "score": 280,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "thiet bi y te",
-        "vat tu y te",
-        "vat tu xet nghiem",
-        "trung tam y te",
-        "hoa chat",
-        "xet nghiem",
-        "vat tu",
-        "mua",
-        "kham chua benh",
-        "chua benh"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600193452",
+      "name": "Gói thầu: Mua sắm hàng hóa và thiết bị dạy học của Trung Tâm GDNN-GDTX tỉnh Gia Lai",
+      "investor": "Trung tâm Giáo dục nghề nghiệp - Giáo dục thường xuyên tỉnh Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "DC2600203287",
       "name": "Gói thầu số 01: Tư vấn lập E-HSMT và đánh giá E-HSDT",
@@ -1052,17 +1059,6 @@
       "reason": "excluded:ve sinh cong nghiep",
       "matched": [
         "ve sinh cong nghiep"
-      ]
-    },
-    {
-      "notifyNo": "IB2600629651",
-      "name": "Dịch vụ sửa chữa Hệ thống khí nén trung tâm và Hệ thống khí CO2 trung tâm",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua"
       ]
     },
     {
@@ -1388,8 +1384,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1237,
+  "beforeCount": 1236,
   "afterCount": 1237,
-  "newCount": 0,
-  "filterStrategy": "unified-medical-scope-v26"
+  "newCount": 1,
+  "filterStrategy": "unified-medical-scope-v27"
 }
