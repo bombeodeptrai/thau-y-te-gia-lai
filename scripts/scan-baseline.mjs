@@ -1,5 +1,6 @@
 import { isMedicalTender } from "./medical-scope.mjs";
 import { tenderRegionSlugs } from "./region-membership.mjs";
+import displayTime from "../display-time.js";
 
 function isManualTender(item) {
   return Boolean(
@@ -15,7 +16,7 @@ export function shouldRetainStoredTender(item, {
 } = {}) {
   if (isManualTender(item)) return false;
   const coverageCutoff = Number(now) - Math.max(1, Number(scanDays) || 1) * 86_400_000;
-  const publishedAt = new Date(item?.publicDate || 0).getTime();
+  const publishedAt = displayTime.sourceDateTimestamp(item?.publicDate);
   if (!publishedAt || publishedAt < coverageCutoff) return false;
   return isMedicalTender({
     notifyNo: item?.notifyNo,

@@ -8,6 +8,17 @@ import {
 
 const now = Date.parse("2026-09-21T06:00:00.000Z");
 
+test("IB2300364030: giờ công bố không có múi giờ vẫn hết hạn đúng sau 1.095 ngày", () => {
+  const item = { notifyNo: "IB2300364030", name: "Bảo dưỡng thiết bị y tế",
+    publicDate: "2023-12-13T08:55:21" };
+  for (const publicDate of [item.publicDate, "2023-12-13T01:55:21Z"]) {
+    assert.equal(shouldRetainStoredTender({ ...item, publicDate },
+      { now: Date.parse("2026-12-12T08:55:21+07:00") }), true);
+    assert.equal(shouldRetainStoredTender({ ...item, publicDate },
+      { now: Date.parse("2026-12-12T08:55:22+07:00") }), false);
+  }
+});
+
 test("ngưỡng quét chỉ tính gói y tế còn trong 1.095 ngày", () => {
   const payload = {
     tenders: [
