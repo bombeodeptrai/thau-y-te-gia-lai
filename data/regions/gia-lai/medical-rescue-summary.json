@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-12T01:47:26.181Z",
+  "rescuedAt": "2026-12-12T05:54:58.820Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,19 +12,19 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 337,
+      "count": 335,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 626,
+      "count": 625,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 43,
+      "count": 39,
       "error": ""
     },
     {
@@ -126,7 +126,7 @@
     {
       "name": "Địa danh Ia Pa",
       "success": true,
-      "count": 8,
+      "count": 6,
       "error": ""
     },
     {
@@ -161,9 +161,9 @@
     },
     {
       "name": "Địa danh Quy Nhơn",
-      "success": true,
-      "count": 122,
-      "error": ""
+      "success": false,
+      "count": 0,
+      "error": "Nguồn không trả JSON: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"><html xmlns=\"http://www.w3.org/1999/xhtml\"><head><META HTTP-EQUIV=\"CONTENT-TYP…"
     },
     {
       "name": "Địa danh Thành phố Quy Nhơn",
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 104,
+      "count": 108,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 111,
+      "count": 97,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 56,
+      "count": 62,
       "error": ""
     },
     {
@@ -280,43 +280,42 @@
       "error": ""
     }
   ],
-  "successfulStrategyCount": 45,
-  "candidateCount": 1638,
-  "acceptedCount": 65,
-  "rejectedCount": 1573,
+  "successfulStrategyCount": 44,
+  "candidateCount": 1541,
+  "acceptedCount": 66,
+  "rejectedCount": 1475,
   "rejectedReasons": {
-    "excluded:xay dung": 527,
-    "excluded:tu van": 484,
-    "insufficient-medical-context": 341,
-    "excluded:sua chua": 56,
-    "excluded:xay lap": 43,
-    "excluded:thuc pham": 21,
-    "excluded:cai tao": 16,
+    "excluded:xay dung": 500,
+    "excluded:tu van": 447,
+    "insufficient-medical-context": 326,
+    "excluded:sua chua": 51,
+    "excluded:xay lap": 37,
+    "excluded:thuc pham": 20,
+    "excluded:cai tao": 14,
     "excluded:bao hiem": 13,
-    "excluded:bao ve": 10,
+    "excluded:bao ve": 9,
     "excluded:may tinh": 7,
     "excluded:cong nghe thong tin": 6,
     "excluded:tham dinh": 6,
-    "excluded:giam sat thi cong": 5,
     "excluded:trang phuc": 4,
-    "excluded:bao tri": 4,
+    "excluded:giam sat thi cong": 4,
     "excluded:ve sinh cong nghiep": 3,
     "excluded:may in": 3,
+    "excluded:bao tri": 3,
     "excluded:tham tra bao cao kinh te": 3,
-    "excluded:suat an": 2,
     "excluded:kiem dinh": 2,
     "excluded:cay xanh": 2,
     "excluded:quan ly du an": 2,
     "excluded:chat thai": 2,
     "excluded:van phong pham": 2,
     "excluded:bao duong": 2,
+    "excluded:suat an": 1,
     "excluded:thiet bi tuong lua": 1,
     "excluded:cap dien": 1,
     "excluded:waste-operations": 1,
     "excluded:tu dien": 1,
     "excluded:xang dau": 1,
-    "excluded:in an": 1,
-    "excluded:may phat dien": 1
+    "excluded:in an": 1
   },
   "acceptedDiagnostics": [
     {
@@ -1394,8 +1393,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1237,
-  "afterCount": 1237,
+  "beforeCount": 1238,
+  "afterCount": 1238,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-12T01:46:44.771Z",
+  "auditedAt": "2026-12-12T05:53:50.886Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 627,
+      "count": 625,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 43,
+      "count": 39,
       "error": ""
     },
     {
@@ -116,7 +116,7 @@
     {
       "term": "Ia Pa",
       "success": true,
-      "count": 8,
+      "count": 6,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 122,
+      "count": 125,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 104,
+      "count": 108,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 111,
+      "count": 97,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 56,
+      "count": 62,
       "error": ""
     },
     {
@@ -271,17 +271,17 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1562,
-  "acceptedCount": 51,
-  "rejectedCount": 1511,
+  "candidateCount": 1553,
+  "acceptedCount": 52,
+  "rejectedCount": 1501,
   "rejectedReasons": {
-    "excluded:xay dung": 510,
-    "excluded:tu van": 483,
-    "insufficient-medical-context": 311,
+    "excluded:xay dung": 514,
+    "excluded:tu van": 475,
+    "insufficient-medical-context": 307,
     "excluded:sua chua": 54,
-    "excluded:xay lap": 41,
-    "excluded:thuc pham": 21,
-    "excluded:cai tao": 16,
+    "excluded:xay lap": 40,
+    "excluded:thuc pham": 20,
+    "excluded:cai tao": 17,
     "excluded:bao hiem": 12,
     "excluded:bao ve": 8,
     "excluded:may tinh": 7,
@@ -295,7 +295,6 @@
     "excluded:ve sinh cong nghiep": 2,
     "excluded:cay xanh": 2,
     "excluded:quan ly du an": 2,
-    "excluded:suat an": 2,
     "excluded:chat thai": 2,
     "excluded:van phong pham": 2,
     "excluded:bao duong": 2,
@@ -304,9 +303,22 @@
     "excluded:xang dau": 1,
     "excluded:in an": 1,
     "excluded:waste-operations": 1,
-    "excluded:may phat dien": 1
+    "excluded:may phat dien": 1,
+    "excluded:suat an": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600635253",
+      "name": "Mua que test ma tuý phục vụ công tác",
+      "investor": "Công an tỉnh Gia Lai",
+      "accepted": true,
+      "score": 100,
+      "reason": "explicit-medical-title",
+      "matched": [
+        "test ma tuy",
+        "mua"
+      ]
+    },
     {
       "notifyNo": "IB2600629651",
       "name": "Dịch vụ sửa chữa Hệ thống khí nén trung tâm và Hệ thống khí CO2 trung tâm",
@@ -907,24 +919,29 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600615954",
-      "name": "Mua sắm chiếu, nệm, đồ vải tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 135,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "khăn trải bàn mổ",
-        "khăn gói đồ hấp",
-        "trung tam y te",
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600200041",
+      "name": "Cắm mốc giải phóng mặt bằng",
+      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600202320",
+      "name": "Tư vấn lập nhiệm vụ khảo sát, thiết kế và dự toán chi phí bước thiết kế bản vẽ thi công",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
     {
       "notifyNo": "DC2600193452",
       "name": "Gói thầu: Mua sắm hàng hóa và thiết bị dạy học của Trung Tâm GDNN-GDTX tỉnh Gia Lai",
@@ -1358,34 +1375,12 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "DC2600196182",
-      "name": "Tư vấn kiểm toán độc lập",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600632296",
-      "name": "Gói thầu số 3: Mua sắm, trang bị bổ sung thiết bị mạng nội bộ; bổ sung thiết bị lưu trữ, sao lưu dữ liệu, phần mềm và các thiết bị công nghệ thông tin phục vụ hoạt động chuyên môn; Mua sắm bổ sung trang thiết bị phục vụ hệ thống họp trực tuyến",
-      "investor": "Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cong nghe thong tin",
-      "matched": [
-        "cong nghe thong tin"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1237,
-  "afterCount": 1237,
+  "beforeCount": 1238,
+  "afterCount": 1238,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
