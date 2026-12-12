@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-12T10:31:31.045Z",
+  "rescuedAt": "2026-12-12T15:16:18.653Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 329,
+      "count": 332,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 627,
+      "count": 628,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 64,
+      "count": 65,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 35,
+      "count": 32,
       "error": ""
     },
     {
@@ -150,7 +150,7 @@
     {
       "name": "Địa danh Mang Yang",
       "success": true,
-      "count": 9,
+      "count": 11,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 101,
+      "count": 100,
       "error": ""
     },
     {
@@ -281,18 +281,18 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1601,
+  "candidateCount": 1600,
   "acceptedCount": 62,
-  "rejectedCount": 1539,
+  "rejectedCount": 1538,
   "rejectedReasons": {
-    "excluded:xay dung": 529,
-    "excluded:tu van": 454,
-    "insufficient-medical-context": 339,
+    "excluded:xay dung": 530,
+    "excluded:tu van": 453,
+    "insufficient-medical-context": 338,
     "excluded:sua chua": 54,
     "excluded:xay lap": 42,
     "excluded:thuc pham": 20,
-    "excluded:cai tao": 17,
-    "excluded:bao hiem": 13,
+    "excluded:cai tao": 18,
+    "excluded:bao hiem": 12,
     "excluded:bao ve": 10,
     "excluded:may tinh": 7,
     "excluded:cong nghe thong tin": 6,
@@ -948,6 +948,53 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600634465",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT Quốc học Quy Nhơn, hạng mục: Xây mới nhà học 03 tầng, 18 phòng; cải tạo nhà để xe học sinh, sân bê tông; các hạng mục phụ và thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "cai tao"
+      ]
+    },
+    {
+      "notifyNo": "IB2600616128",
+      "name": "Gói thầu số 3: Thi công xây dựng Dự án: Sửa chữa mặt đường Km1605 - Km1606 đường Hồ Chí Minh, tỉnh Gia Lai",
+      "investor": "Khu Quản lý đường bộ III",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600616214",
+      "name": "Gói thầu số 3: Thi công xây dựng Dự án: Sửa chữa mặt đường các đoạn Km1568+800 - Km1569+300; Km1569+900 - Km1571+00, Km1574+00 - Km1574+800, Km1587 - Km1588; Sửa chữa các cầu: cầu Dốc Đoạn Km1596+450, Cầu Ia Tô Ven 2 Km1569+584 đường Hồ Chí Minh; cầu Ia Thông Km13+709 (Tuyến tránh Pleiku), tỉnh Gia Lai",
+      "investor": "Khu Quản lý đường bộ III",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600614719",
+      "name": "Gói thầu số 3: Thi công xây dựng",
+      "investor": "Khu Quản lý đường bộ III",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
       "notifyNo": "IB2600633823",
       "name": "27.13.HH Cung cấp cấu kiện gia công khu vực Tây Gia Lai",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
@@ -1347,56 +1394,12 @@
       "matched": [
         "cung cap"
       ]
-    },
-    {
-      "notifyNo": "IB2600601313",
-      "name": "Gói thầu 26DAY-G32: Cung cấp cáp bọc trung áp các loại đến 150mm2 cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
-      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600601375",
-      "name": "Gói thầu 26DAY-G33: Cung cấp cáp bọc trung áp 185mm2 cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
-      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600601418",
-      "name": "Gói thầu 26DAY-G34: Cung cấp cáp bọc trung áp trên 185mm2 cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
-      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600600678",
-      "name": "Gói thầu 26DAY-G27: Cung cấp cáp ngầm trung áp các loại cho Quảng Ngãi, Gia Lai, Đăk Lăk và Khánh Hòa",
-      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1238,
-  "afterCount": 1238,
+  "beforeCount": 1236,
+  "afterCount": 1236,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
