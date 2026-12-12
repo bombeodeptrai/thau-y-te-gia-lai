@@ -1,9 +1,75 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 1,
+  "bidders": [
+    {
+      "id": "bb1adf20-bbee-461b-806c-4506feba3bd1",
+      "contractorCode": "vn0305127353",
+      "taxCode": "0305127353",
+      "contractorName": "CÔNG TY CỔ PHẦN KỸ THUẬT THÁI DƯƠNG",
+      "status": "lost",
+      "lotNo": "PP2400117517",
+      "lotName": "Bộ dẫn lưu thận ra da",
+      "bidPrice": 0,
+      "finalPrice": 0,
+      "winningPrice": 0,
+      "reason": "Không đáp ứng yêu cầu kỹ thuật",
+      "submittedAt": "2024-07-30T15:57:48.874",
+      "models": []
+    },
+    {
+      "id": "e8a874d5-89a8-4b47-871d-62c9c3a13c6d",
+      "contractorCode": "vn0102637711",
+      "taxCode": "0102637711",
+      "contractorName": "CÔNG TY TNHH ĐẦU TƯ VÀ THƯƠNG MẠI THĂNG LONG QUỐC TẾ",
+      "status": "lost",
+      "lotNo": "PP2400117517",
+      "lotName": "Bộ dẫn lưu thận ra da",
+      "bidPrice": 0,
+      "finalPrice": 0,
+      "winningPrice": 0,
+      "reason": "Không đáp ứng yêu cầu kỹ thuật",
+      "submittedAt": "2024-07-30T15:57:48.874",
+      "models": []
+    },
+    {
+      "id": "3a02137d-178e-4549-9c02-fb81fd543522",
+      "contractorCode": "vn0102637711",
+      "taxCode": "0102637711",
+      "contractorName": "CÔNG TY TNHH ĐẦU TƯ VÀ THƯƠNG MẠI THĂNG LONG QUỐC TẾ",
+      "status": "won",
+      "lotNo": "PP2400117518",
+      "lotName": "Rọ lấy sỏi",
+      "bidPrice": 0,
+      "finalPrice": 0,
+      "winningPrice": 48000000,
+      "reason": "",
+      "submittedAt": "2024-07-30T15:57:48.874",
+      "models": []
+    }
+  ],
+  "items": [
+    {
+      "id": "e583b862-768d-4c64-9275-754139c5e906",
+      "name": "Rọ lấy sỏi",
+      "model": "SB4NS-22120",
+      "brand": "SB4NS-22120",
+      "manufacturer": "Well Lead Medical Co., Ltd",
+      "origin": "Trung Quốc",
+      "manufactureYear": "2024",
+      "specification": "- Kích cỡ: 2.2Fr\r\n- Đường kính mở của rọ: 10mm;\r\n- Dài: 120 cm, loại 4 dây\r\n- Chất liệu: Nitinol\r\n- Thiết kế tay cầm linh hoạt có thể tháo lắp được, dễ dàng thao tác bằng một tay.\r\n- Hạn sử dụng:  60 tháng\r\nĐạt tiêu chuẩn chất lượng ISO 13485, CE",
+      "unit": "Cái",
+      "quantity": 12,
+      "unitPrice": 4000000,
+      "winnerNames": [
+        "CÔNG TY TNHH ĐẦU TƯ VÀ THƯƠNG MẠI THĂNG LONG QUỐC TẾ"
+      ],
+      "decisionNo": "493/QĐ-BV",
+      "decisionDate": "2024-07-29T23:59:59",
+      "resultPublishedDate": "2024-07-30T15:59:30"
+    }
+  ],
   "requirements": {
     "total": 2,
     "items": [
@@ -38,7 +104,7 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
+  "modelDisclosure": "winning-bidders-only",
   "sourceIdentity": {
     "notifyNo": "IB2400255989",
     "notifyId": "IB2400255989",
@@ -46,5 +112,5 @@
     "bidForm": "CDTRG",
     "sourceStage": "official-public-search"
   },
-  "fetchedAt": "2026-08-05T22:33:04.761Z"
+  "fetchedAt": "2026-12-12T23:01:27.542Z"
 }
