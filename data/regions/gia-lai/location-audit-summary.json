@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-13T09:30:42.245Z",
+  "auditedAt": "2026-12-13T13:28:05.851Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 618,
+      "count": 615,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 38,
+      "count": 37,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "term": "Chư Sê",
       "success": true,
-      "count": 19,
+      "count": 20,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 108,
+      "count": 104,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 96,
+      "count": 94,
       "error": ""
     },
     {
@@ -218,7 +218,7 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 33,
+      "count": 31,
       "error": ""
     },
     {
@@ -271,21 +271,21 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1477,
-  "acceptedCount": 47,
-  "rejectedCount": 1430,
+  "candidateCount": 1466,
+  "acceptedCount": 45,
+  "rejectedCount": 1421,
   "rejectedReasons": {
-    "excluded:xay dung": 498,
-    "excluded:tu van": 429,
+    "excluded:xay dung": 495,
+    "excluded:tu van": 424,
     "insufficient-medical-context": 306,
     "excluded:sua chua": 51,
-    "excluded:xay lap": 37,
+    "excluded:xay lap": 38,
     "excluded:thuc pham": 20,
     "excluded:cai tao": 17,
-    "excluded:bao hiem": 11,
+    "excluded:bao hiem": 10,
     "excluded:bao ve": 8,
     "excluded:may tinh": 7,
-    "excluded:tham dinh": 6,
+    "excluded:tham dinh": 5,
     "excluded:giam sat thi cong": 5,
     "excluded:cong nghe thong tin": 4,
     "excluded:may in": 3,
@@ -612,25 +612,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600599032",
-      "name": "Mua sắm hóa chất sử dụng trên máy miễn dịch tự động bằng phương pháp điện hóa phát quang tại Bệnh viện Đa khoa Gia Lai",
-      "investor": "Bệnh viện Đa khoa Gia Lai",
-      "accepted": true,
-      "score": 135,
-      "reason": "medical-investor+laboratory-supply+laboratory-analyzer-context+machine-usage-context",
-      "matched": [
-        "benh vien",
-        "da khoa",
-        "hoa chat",
-        "mien dich",
-        "may mien dich",
-        "su dung tren may",
-        "dung tren may",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
       "notifyNo": "IB2600620191",
       "name": "Gói thầu số 1: Sửa chữa Thiết bị y tế năm 2026",
       "investor": "TRUNG TÂM Y TẾ PLEIKU",
@@ -926,9 +907,49 @@
         "mua",
         "mua sam"
       ]
+    },
+    {
+      "notifyNo": "IB2600618979",
+      "name": "Gói thầu số 1: Mua sắm vật tư y tế, công cụ và dụng cụ",
+      "investor": "Trung tâm Y tế Tuy Phước",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "trung tam y te",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600203853",
+      "name": "Tư vấn giám sát thi công xây dựng phần thô (cọc, móng, thân)",
+      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600203880",
+      "name": "Bảo hiểm công trình xây dựng phần thô (cọc, móng, thân)",
+      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "bao hiem"
+      ]
+    },
     {
       "notifyNo": "DC2600205256",
       "name": "Gói thầu: Cung cấp nước uống giữa buổi cho cán bộ tham dự lớp bồi dưỡng, cập nhật kiến thức cho cán bộ thuộc diện Tỉnh uỷ Gia Lai quản lý năm 2026",
@@ -1354,33 +1375,6 @@
       "reason": "excluded:xay dung",
       "matched": [
         "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600198123",
-      "name": "Tư vấn lập E-HSMT và đánh giá E-HSDT. Dự án: Trường THPT Quốc học Quy Nhơn, hạng mục: Xây mới nhà học 03 tầng, 18 phòng; cải tạo nhà để xe học sinh, sân bê tông; các hạng mục phụ và thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cai tao",
-      "matched": [
-        "cai tao",
-        "tu van",
-        "lap e hsmt",
-        "danh gia e hsdt"
-      ]
-    },
-    {
-      "notifyNo": "DC2600198142",
-      "name": "Tư vấn thẩm định E-HSMT và kết quả lựa chọn nhà thầu. Dự án: Trường THPT Quốc học Quy Nhơn, hạng mục: Xây mới nhà học 03 tầng, 18 phòng; cải tạo nhà để xe học sinh, sân bê tông; các hạng mục phụ và thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cai tao",
-      "matched": [
-        "cai tao",
-        "tu van",
-        "tham dinh"
       ]
     }
   ],

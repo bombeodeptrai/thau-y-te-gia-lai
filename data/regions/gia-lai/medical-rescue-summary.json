@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-13T09:31:25.793Z",
+  "rescuedAt": "2026-12-13T13:28:42.438Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,13 +18,13 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 618,
+      "count": 615,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 38,
+      "count": 37,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 19,
+      "count": 20,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 108,
+      "count": 104,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 96,
+      "count": 94,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 33,
+      "count": 31,
       "error": ""
     },
     {
@@ -281,22 +281,22 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1553,
-  "acceptedCount": 60,
-  "rejectedCount": 1493,
+  "candidateCount": 1542,
+  "acceptedCount": 58,
+  "rejectedCount": 1484,
   "rejectedReasons": {
-    "excluded:xay dung": 516,
-    "excluded:tu van": 431,
+    "excluded:xay dung": 513,
+    "excluded:tu van": 426,
     "insufficient-medical-context": 335,
     "excluded:sua chua": 53,
-    "excluded:xay lap": 39,
+    "excluded:xay lap": 40,
     "excluded:thuc pham": 20,
     "excluded:cai tao": 17,
-    "excluded:bao hiem": 12,
+    "excluded:bao hiem": 11,
     "excluded:bao ve": 10,
     "excluded:may tinh": 7,
     "excluded:cong nghe thong tin": 6,
-    "excluded:tham dinh": 6,
+    "excluded:tham dinh": 5,
     "excluded:giam sat thi cong": 5,
     "excluded:trang phuc": 4,
     "excluded:ve sinh cong nghiep": 3,
@@ -948,6 +948,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600635675",
+      "name": "Xây lắp",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay lap",
+      "matched": [
+        "xay lap"
+      ]
+    },
+    {
       "notifyNo": "IB2600634465",
       "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT Quốc học Quy Nhơn, hạng mục: Xây mới nhà học 03 tầng, 18 phòng; cải tạo nhà để xe học sinh, sân bê tông; các hạng mục phụ và thiết bị.",
       "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
@@ -1382,17 +1393,6 @@
       "reason": "excluded:xay dung",
       "matched": [
         "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600601189",
-      "name": "Gói thầu 26DAY-G20: Cung cấp dây nhôm lõi thép các loại cho Gia Lai, Đăk Lăk và Khánh Hòa",
-      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
       ]
     }
   ],
