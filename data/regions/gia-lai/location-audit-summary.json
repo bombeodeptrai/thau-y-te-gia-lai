@@ -1,26 +1,26 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-13T04:45:43.764Z",
+  "auditedAt": "2026-12-13T09:30:42.245Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 622,
+      "count": 618,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 39,
+      "count": 38,
       "error": ""
     },
     {
       "term": "Pleiku",
       "success": true,
-      "count": 55,
+      "count": 53,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 100,
+      "count": 97,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 97,
+      "count": 96,
       "error": ""
     },
     {
@@ -218,7 +218,7 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 34,
+      "count": 33,
       "error": ""
     },
     {
@@ -271,25 +271,25 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1489,
-  "acceptedCount": 48,
-  "rejectedCount": 1441,
+  "candidateCount": 1477,
+  "acceptedCount": 47,
+  "rejectedCount": 1430,
   "rejectedReasons": {
-    "excluded:xay dung": 503,
-    "excluded:tu van": 431,
-    "insufficient-medical-context": 307,
+    "excluded:xay dung": 498,
+    "excluded:tu van": 429,
+    "insufficient-medical-context": 306,
     "excluded:sua chua": 51,
-    "excluded:xay lap": 38,
+    "excluded:xay lap": 37,
     "excluded:thuc pham": 20,
-    "excluded:cai tao": 18,
+    "excluded:cai tao": 17,
     "excluded:bao hiem": 11,
     "excluded:bao ve": 8,
     "excluded:may tinh": 7,
     "excluded:tham dinh": 6,
     "excluded:giam sat thi cong": 5,
     "excluded:cong nghe thong tin": 4,
-    "excluded:bao tri": 4,
     "excluded:may in": 3,
+    "excluded:bao tri": 3,
     "excluded:trang phuc": 3,
     "excluded:tham tra bao cao kinh te": 3,
     "excluded:ve sinh cong nghiep": 2,
@@ -1386,8 +1386,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1236,
-  "afterCount": 1236,
+  "beforeCount": 1235,
+  "afterCount": 1235,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
