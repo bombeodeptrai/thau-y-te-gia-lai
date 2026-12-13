@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-13T00:08:48.180Z",
+  "auditedAt": "2026-12-13T04:45:43.764Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 628,
+      "count": 622,
       "error": ""
     },
     {
@@ -20,7 +20,7 @@
     {
       "term": "Pleiku",
       "success": true,
-      "count": 65,
+      "count": 55,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
     {
       "term": "Đak Pơ",
       "success": true,
-      "count": 10,
+      "count": 6,
       "error": ""
     },
     {
@@ -116,7 +116,7 @@
     {
       "term": "Ia Pa",
       "success": true,
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
@@ -146,13 +146,13 @@
     {
       "term": "Phú Thiện",
       "success": true,
-      "count": 11,
+      "count": 4,
       "error": ""
     },
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 120,
+      "count": 115,
       "error": ""
     },
     {
@@ -194,7 +194,7 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 58,
+      "count": 55,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 63,
+      "count": 62,
       "error": ""
     },
     {
@@ -271,15 +271,15 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1523,
-  "acceptedCount": 49,
-  "rejectedCount": 1474,
+  "candidateCount": 1489,
+  "acceptedCount": 48,
+  "rejectedCount": 1441,
   "rejectedReasons": {
-    "excluded:xay dung": 512,
-    "excluded:tu van": 451,
-    "insufficient-medical-context": 308,
-    "excluded:sua chua": 52,
-    "excluded:xay lap": 40,
+    "excluded:xay dung": 503,
+    "excluded:tu van": 431,
+    "insufficient-medical-context": 307,
+    "excluded:sua chua": 51,
+    "excluded:xay lap": 38,
     "excluded:thuc pham": 20,
     "excluded:cai tao": 18,
     "excluded:bao hiem": 11,
@@ -930,6 +930,27 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600205256",
+      "name": "Gói thầu: Cung cấp nước uống giữa buổi cho cán bộ tham dự lớp bồi dưỡng, cập nhật kiến thức cho cán bộ thuộc diện Tỉnh uỷ Gia Lai quản lý năm 2026",
+      "investor": "Ban Tổ chức Tỉnh uỷ Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "thuoc",
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "DC2600197315",
+      "name": "In tái bản ấn phẩm quảng bá du lịch phục vụ các sự kiện của tỉnh trong quý IV năm 2026",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "IB2600634465",
       "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT Quốc học Quy Nhơn, hạng mục: Xây mới nhà học 03 tầng, 18 phòng; cải tạo nhà để xe học sinh, sân bê tông; các hạng mục phụ và thiết bị.",
       "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
@@ -1361,24 +1382,6 @@
         "tu van",
         "tham dinh"
       ]
-    },
-    {
-      "notifyNo": "DC2600198336",
-      "name": "gói thầu số 02",
-      "investor": "BAN QUẢN LÝ PHƯỜNG AN KHÊ, TỈNH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600198305",
-      "name": "gói thầu số 01",
-      "investor": "BAN QUẢN LÝ PHƯỜNG AN KHÊ, TỈNH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
