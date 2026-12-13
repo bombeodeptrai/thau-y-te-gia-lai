@@ -348,7 +348,7 @@ function mtWriteTable_(sheet, title, headers, rows, frozenColumns) {
       .setValues(batch)
       .setVerticalAlignment("top")
       .setWrap(true);
-    if (taxColumn && batch.some(row => /^0\d/.test(row[taxColumn - 1]))) {
+    if (taxColumn && batch.some(row => row[taxColumn - 1] !== "")) {
       mtVerifyTaxBatch_(sheet.getRange(3 + start, taxColumn, batch.length, 1),
         batch.map(row => row[taxColumn - 1]));
     }
@@ -361,7 +361,7 @@ function mtWriteTable_(sheet, title, headers, rows, frozenColumns) {
 
 function mtVerifyTaxBatch_(range, expected) {
   const actual = range.getValues();
-  const changed = expected.some((value, i) => /^0\d/.test(value) && actual[i][0] !== value);
+  const changed = expected.some((value, i) => actual[i][0] !== value);
   if (!changed) return;
   // A text value is explicit even when Sheets has inferred a numeric column.
   range.setRichTextValues(expected.map(value => [
