@@ -63,6 +63,14 @@ test("MST bị Sheets ép số: sửa từ chuỗi nguồn, không báo thành c
   assert.throws(() => ctx.mtVerifyTaxBatch_(range, ids), /MST không khớp/);
 });
 
+test("sửa cả lô MST bị ép số dù không mã nào bắt đầu bằng 0", () => {
+  const ctx = { SpreadsheetApp: {newRichTextValue: () => ({setText: text => ({build: () => text})})} };
+  vm.runInNewContext(source, ctx);
+  let cells = [[4101432853]];
+  ctx.mtVerifyTaxBatch_({getValues: () => cells, setRichTextValues: rows => { cells = rows; }}, ["4101432853"]);
+  assert.equal(cells[0][0], "4101432853");
+});
+
 test("IB2600610823: không điền giá 0 hoặc ngày 1970 khi chưa có kết quả", () => {
   const ctx = {};
   vm.runInNewContext(source, ctx);
