@@ -1,26 +1,26 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-14T06:27:52.677Z",
+  "auditedAt": "2026-12-14T11:15:34.183Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 617,
+      "count": 637,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 37,
+      "count": 38,
       "error": ""
     },
     {
       "term": "Pleiku",
       "success": true,
-      "count": 53,
+      "count": 54,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 24,
+      "count": 25,
       "error": ""
     },
     {
@@ -74,7 +74,7 @@
     {
       "term": "Chư Pưh",
       "success": true,
-      "count": 18,
+      "count": 19,
       "error": ""
     },
     {
@@ -146,13 +146,13 @@
     {
       "term": "Phú Thiện",
       "success": true,
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 115,
+      "count": 109,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 93,
+      "count": 99,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 100,
+      "count": 107,
       "error": ""
     },
     {
@@ -194,7 +194,7 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 56,
+      "count": 53,
       "error": ""
     },
     {
@@ -218,13 +218,13 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 35,
+      "count": 36,
       "error": ""
     },
     {
       "term": "An Lão",
       "success": true,
-      "count": 62,
+      "count": 50,
       "error": ""
     },
     {
@@ -271,15 +271,15 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1471,
-  "acceptedCount": 47,
-  "rejectedCount": 1424,
+  "candidateCount": 1490,
+  "acceptedCount": 48,
+  "rejectedCount": 1442,
   "rejectedReasons": {
-    "excluded:xay dung": 499,
-    "excluded:tu van": 418,
-    "insufficient-medical-context": 310,
+    "excluded:xay dung": 509,
+    "excluded:tu van": 414,
+    "insufficient-medical-context": 319,
     "excluded:sua chua": 53,
-    "excluded:xay lap": 36,
+    "excluded:xay lap": 38,
     "excluded:thuc pham": 20,
     "excluded:cai tao": 18,
     "excluded:bao hiem": 10,
@@ -288,20 +288,20 @@
     "excluded:tham dinh": 5,
     "excluded:giam sat thi cong": 5,
     "excluded:cong nghe thong tin": 4,
+    "excluded:trang phuc": 4,
+    "excluded:van phong pham": 3,
     "excluded:may in": 3,
     "excluded:bao tri": 3,
-    "excluded:trang phuc": 3,
     "excluded:tham tra bao cao kinh te": 3,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:cay xanh": 2,
     "excluded:quan ly du an": 2,
-    "excluded:chat thai": 2,
-    "excluded:van phong pham": 2,
     "excluded:bao duong": 2,
     "excluded:thiet bi tuong lua": 1,
     "excluded:kiem dinh": 1,
     "excluded:xang dau": 1,
     "excluded:in an": 1,
+    "excluded:chat thai": 1,
     "excluded:waste-operations": 1,
     "excluded:may phat dien": 1,
     "excluded:suat an": 1
@@ -926,6 +926,272 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600204467",
+      "name": "Tư vấn lập nhiệm vụ khảo sát bước thiết kế bản vẽ thi công",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600208861",
+      "name": "Tư vấn giám sát thi công rà phá bom mìn, vật nổ",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600204420",
+      "name": "Thi công rà phá bom mìn, vật nổ",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600201327",
+      "name": "Tư vấn thẩm định hồ sơ yêu cầu và kết quả lựa chọn nhà thầu gói thầu Thi công xây dựng và lắp đặt thiết bị công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "tham dinh"
+      ]
+    },
+    {
+      "notifyNo": "DC2600194229",
+      "name": "Mua văn phòng phẩm tại Bệnh viện Mắt Gia Lai từ Quý 4/2026 đến hết Quý 3/2027",
+      "investor": "BỆNH VIỆN MẮT TỈNH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:van phong pham",
+      "matched": [
+        "van phong pham"
+      ]
+    },
+    {
+      "notifyNo": "DC2600204145",
+      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và thiết bị công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600204109",
+      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và lắp đặt thiết bị công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600204135",
+      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và thiết bị công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600190972",
+      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và lắp đặt thiết bị công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600190248",
+      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và thiết bị công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600196421",
+      "name": "Tổ chức sắp xếp, chỉnh lý hoàn thiện kỹ thuật bảo quản và bố trí hồ sơ người có công với cách mạng đang lưu trữ tại Trung tâm Lưu trữ lịch sử tỉnh (phần dịch vụ chỉnh lý, hoàn thiện kỹ thuật bảo quản và lắp đặt giá lưu trữ)",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600203548",
+      "name": "Bảo hiểm công trình xây dựng",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "bao hiem"
+      ]
+    },
+    {
+      "notifyNo": "DC2600190890",
+      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và thiết bị công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "IB2600636423",
+      "name": "Cung cấp báo năm 2026 cho đại biểu HĐND tỉnh",
+      "investor": "Văn phòng Đoàn ĐBQH và HĐND tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "DC2600194445",
+      "name": "Thi công xây dựng công trình và Chi phí thiết bị",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "DC2600194427",
+      "name": "Tư vấn giám sát thi công xây dựng",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600194408",
+      "name": "Tư vấn quản lý dự án",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "quan ly du an"
+      ]
+    },
+    {
+      "notifyNo": "DC2600194234",
+      "name": "Tư vấn quản lý dự án",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "quan ly du an"
+      ]
+    },
+    {
+      "notifyNo": "DC2600194300",
+      "name": "Tư vấn giám sát thi công xây dựng",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600194335",
+      "name": "Thi công xây dựng công trình và Chi phí thiết bị",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "DC2600203603",
+      "name": "Cung cấp, cho thuê các điều kiện tổ chức các hoạt động Ngày hội khởi nghiệp năm 2026",
+      "investor": "HỘI LIÊN HIỆP PHỤ NỮ TỈNH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "DC2600207230",
+      "name": "Tư vấn lập nhiệm vụ quy hoạch chi tiết tỷ lệ 1/500 khu vực núi Một, phường Quy Nhơn",
+      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "IB2600636010",
+      "name": "Gói thầu số 02: Mua sắm 01 xe ô tô 07 chỗ, 02 cầu phục vụ công tác chung của cơ quan Tỉnh đoàn Gia Lai",
+      "investor": "Đoàn TNCS Hồ Chí Minh tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "DC2600206862",
       "name": "Tổ chức tham quan, học tập kinh nghiệm tại các tỉnh Gia Lai- Khánh Hòa- Lâm Đồng và thành phố Đà Nẵng",
       "investor": "Phòng Văn hóa - Xã hội xã Nam Giang",
@@ -1108,276 +1374,12 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "DC2600204519",
-      "name": "Thi công xây dựng chợ",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600200041",
-      "name": "Cắm mốc giải phóng mặt bằng",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600202320",
-      "name": "Tư vấn lập nhiệm vụ khảo sát, thiết kế và dự toán chi phí bước thiết kế bản vẽ thi công",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600193452",
-      "name": "Gói thầu: Mua sắm hàng hóa và thiết bị dạy học của Trung Tâm GDNN-GDTX tỉnh Gia Lai",
-      "investor": "Trung tâm Giáo dục nghề nghiệp - Giáo dục thường xuyên tỉnh Gia Lai",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "DC2600203287",
-      "name": "Gói thầu số 01: Tư vấn lập E-HSMT và đánh giá E-HSDT",
-      "investor": "Đoàn TNCS Hồ Chí Minh tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van",
-        "lap e hsmt",
-        "danh gia e hsdt"
-      ]
-    },
-    {
-      "notifyNo": "DC2600199429",
-      "name": "Thi công xây dựng cộng trình: Bê tông sân, Lát gạch nền, vỉa hè một số khu vực nhà Tang lễ; nhà Kỹ thuật nghiệp vụ (hành lang, sảnh tầng 01); Nhà để xe máy sau khoa Tim mạch can thiệp; Nhà khoa Giải phẫu bệnh; Nhà khoa Khám bệnh thuộc Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600188753",
-      "name": "Gói thầu: Lập trích đo phục vụ đấu giá quyền sử dụng đất và cấp GCNQSDĐ, quyền sở hữu tài sản gắn liền với đất tại các cơ sở nhà, đất dôi dư trên địa bàn xã Ngô Mây, tỉnh Gia Lai.",
-      "investor": "Ủy ban nhân dân xã Ngô Mây, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:may tinh",
-      "matched": [
-        "may tinh"
-      ]
-    },
-    {
-      "notifyNo": "IB2600634486",
-      "name": "Thuê dịch vụ chỉnh lý tài liệu nền giấy năm 2026",
-      "investor": "Thuế tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600203018",
-      "name": "Sửa chữa nhà làm việc PGD Chư Á thuộc Agribank chi nhánh Đông Gia Lai",
-      "investor": "NGÂN HÀNG NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN VIỆT NAM - CHI NHÁNH ĐÔNG GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600202765",
-      "name": "Gói 02: Tư vấn lập HSMT và đánh giá HSDT",
-      "investor": "Công ty phát triển hạ tầng khu kinh tế tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600202901",
-      "name": "Tư vấn giám sát thi công xây dựng",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600202789",
-      "name": "Gói: Tư vấn thẩm định HSMT và thẩm định KQ LCNT",
-      "investor": "Công ty phát triển hạ tầng khu kinh tế tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van",
-        "tham dinh"
-      ]
-    },
-    {
-      "notifyNo": "DC2600202831",
-      "name": "Sửa chữa nhà làm việc số 1, số 3 và tường rào thoáng mặt trước tại Hội sở Agribank chi nhánh Đông Gia Lai",
-      "investor": "NGÂN HÀNG NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN VIỆT NAM - CHI NHÁNH ĐÔNG GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600628831",
-      "name": "Toàn bộ khối lượng thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600629223",
-      "name": "Cung cấp dịch vụ Vệ sinh công nghiệp năm 2026-2028 của Bệnh viện Đa khoa Gia Lai",
-      "investor": "Bệnh viện Đa khoa Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:ve sinh cong nghiep",
-      "matched": [
-        "ve sinh cong nghiep"
-      ]
-    },
-    {
-      "notifyNo": "DC2600201992",
-      "name": "Dịch vụ kiểm tra, sửa chữa 02 tủ đông sâu Evermed PDF 530",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600202435",
-      "name": "Công trình: Sửa chữa, ốp lại mảng tường và các trụ đá phía sau Trung tâm Hội nghị tỉnh; Hạng mục: Sửa chữa, ốp lại mảng tường và các trụ đá phía sau hướng đường Nguyễn Tất Thành của Trung tâm hội nghị tỉnh",
-      "investor": "Trung tâm Văn hóa tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600198172",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường PTDTNT THPT số 1 tỉnh Gia Lai, hạng mục: Sửa chữa, cải tạo ký túc xá nữ, nhà đa năng; nâng cấp hệ thống phòng cháy, chữa cháy.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "cai tao",
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600192364",
-      "name": "Gói thầu: mua sắm, lắp mới rèm vải che nắng phòng học dãy trường mới xây dựng 02 tầng 06 phòng ở phân Trường Cát Minh thuộc Trường Tiểu học số 1 Đề Gi.",
-      "investor": "Trường Tiểu học số 1 Đề Gi, thôn Cát Minh, xã Đề Gi, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600200847",
-      "name": "Sửa chữa tường rào nhà làm việc PGD Ia Ly thuộc Agribank CN Chư Pah Đông Gia Lai",
-      "investor": "NGÂN HÀNG NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN VIỆT NAM - CHI NHÁNH ĐÔNG GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600200111",
-      "name": "Thi công xây dựng công trình: Trụ sở Viện kiểm sát nhân dân khu vực 8 tỉnh Gia Lai. Hạng mục: Sửa chữa nhà làm việc, nhà công vụ, nhà bảo vệ và tường rào, cổng ngõ phía trước",
-      "investor": "Viện kiểm sát nhân dân tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua",
-        "bao ve"
-      ]
-    },
-    {
-      "notifyNo": "DC2600200093",
-      "name": "Tư vấn giám sát công trình: Trụ sở Viện kiểm sát nhân dân khu vực 8 tỉnh Gia Lai. Hạng mục: Sửa chữa nhà làm việc, nhà công vụ, nhà bảo vệ và tường rào, cổng ngõ phía trước",
-      "investor": "Viện kiểm sát nhân dân tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua",
-        "tu van",
-        "bao ve"
-      ]
-    },
-    {
-      "notifyNo": "DC2600200069",
-      "name": "Tư vấn quản lý dự án công trình: Trụ sở Viện kiểm sát nhân dân khu vực 8 tỉnh Gia Lai. Hạng mục: Sửa chữa nhà làm việc, nhà công vụ, nhà bảo vệ và tường rào, cổng ngõ phía trước",
-      "investor": "Viện kiểm sát nhân dân tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua",
-        "tu van",
-        "quan ly du an",
-        "bao ve"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1237,
-  "afterCount": 1237,
+  "beforeCount": 1235,
+  "afterCount": 1235,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
