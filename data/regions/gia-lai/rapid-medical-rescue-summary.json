@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-14T01:18:20.519Z",
+  "rescuedAt": "2026-12-14T01:48:25.163Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 325,
+      "count": 324,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -228,13 +228,13 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
@@ -282,13 +282,13 @@
   ],
   "successfulStrategyCount": 45,
   "candidateCount": 733,
-  "acceptedCount": 35,
-  "rejectedCount": 698,
+  "acceptedCount": 34,
+  "rejectedCount": 699,
   "rejectedReasons": {
-    "excluded:xay dung": 277,
+    "excluded:xay dung": 278,
     "insufficient-medical-context": 182,
-    "excluded:tu van": 144,
-    "excluded:sua chua": 27,
+    "excluded:tu van": 145,
+    "excluded:sua chua": 26,
     "excluded:xay lap": 18,
     "excluded:cai tao": 10,
     "excluded:bao hiem": 9,
@@ -841,17 +841,6 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "DC2600157304",
-      "name": "May trang phục y tế và đồ vải tại Trung tâm Y tế An Lão năm 2026",
-      "investor": "Trung tâm Y tế An Lão",
-      "accepted": true,
-      "score": 105,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "trung tam y te"
-      ]
     }
   ],
   "rejectedDiagnostics": [
@@ -1306,8 +1295,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1235,
+  "beforeCount": 1236,
   "afterCount": 1236,
-  "newCount": 1,
+  "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
