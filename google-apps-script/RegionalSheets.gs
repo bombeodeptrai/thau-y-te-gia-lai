@@ -110,8 +110,13 @@ function syncMienTrungSheets() {
 
 function mtGiaLaiCountPending_(properties, item) {
   if (!item || item.slug !== MT_DEFAULT_REGION_SLUG || !item.initialized) return false;
-  const written = properties.getProperty("MT_GIA_LAI_WRITTEN_COUNT");
-  return written == null || String(item.tenderCount) !== written;
+  return [
+    ["tenderCount", "MT_GIA_LAI_WRITTEN_COUNT"],
+    ["bidderCount", "MT_GIA_LAI_WRITTEN_BIDDERS"],
+    ["equipmentCount", "MT_GIA_LAI_WRITTEN_EQUIPMENT"]
+  ].some(function(pair) {
+    return item[pair[0]] != null && String(item[pair[0]]) !== properties.getProperty(pair[1]);
+  });
 }
 
 function mtRegionSyncIsStale_(lastSyncValue, nowMs) {
@@ -179,7 +184,11 @@ function mtSyncRegion_(ss, region) {
   mtWriteEquipmentSheet_(ss, region, equipmentPayload.equipment || [], fetchedAt);
   mtRepairGiaLaiLegacyView_(ss, region);
   if (region.slug === MT_DEFAULT_REGION_SLUG) {
-    PropertiesService.getScriptProperties().setProperty("MT_GIA_LAI_WRITTEN_COUNT", String((tenderPayload.tenders || []).length));
+    PropertiesService.getScriptProperties().setProperties({
+      MT_GIA_LAI_WRITTEN_COUNT: String(tenderPayload.tenders.length),
+      MT_GIA_LAI_WRITTEN_BIDDERS: String(bidderPayload.bidders.length),
+      MT_GIA_LAI_WRITTEN_EQUIPMENT: String(equipmentPayload.equipment.length)
+    });
   }
   PropertiesService.getScriptProperties().setProperty(MT_LAST_SYNC_PREFIX + region.slug, new Date().toISOString());
 }
@@ -232,7 +241,7 @@ function mtWriteSummary_(ss, regions, coverage, fetchedAt) {
       mtDate_(lastSync),
       !item.initialized ? "Đang khởi tạo" : mtRegionSyncIsStale_(lastSync, Date.now())
         ? "Sheet chưa đồng bộ hoặc đã trễ" : mtGiaLaiCountPending_(properties, item)
-          ? "Sheet chưa khớp số gói nguồn" : "Đã đồng bộ Sheet"
+          ? "Sheet chưa khớp số gói, nhà thầu hoặc thiết bị" : "Đã đồng bộ Sheet"
     ];
   });
   mtWriteTable_(mtManagedSheet_(ss, "Tổng hợp"), "Cơ sở dữ liệu đấu thầu y tế khu vực miền Trung", headers, rows, 0);
