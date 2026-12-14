@@ -137,6 +137,21 @@ test("không coi 1228 gói đã ghi là đồng bộ đủ khi nguồn tăng lê
   }
 });
 
+test("số gói không đổi nhưng thiếu thiết bị hoặc nhà thầu vẫn phải đồng bộ", () => {
+  const ctx = {};
+  vm.runInNewContext(source, ctx);
+  const item = { slug: "gia-lai", initialized: true, tenderCount: 1235, bidderCount: 31396, equipmentCount: 23694 };
+  const saved = { MT_GIA_LAI_WRITTEN_COUNT: "1235", MT_GIA_LAI_WRITTEN_BIDDERS: "31396" };
+  const pending = () => ctx.mtGiaLaiCountPending_({getProperty: key => saved[key] ?? null}, item);
+  assert.equal(pending(), true);
+  saved.MT_GIA_LAI_WRITTEN_EQUIPMENT = "23681";
+  assert.equal(pending(), true);
+  saved.MT_GIA_LAI_WRITTEN_EQUIPMENT = "23694";
+  assert.equal(pending(), false);
+  saved.MT_GIA_LAI_WRITTEN_BIDDERS = "31395";
+  assert.equal(pending(), true);
+});
+
 test("cài trigger riêng để Gia Lai tiếp tục tự đồng bộ sau lần khởi tạo", () => {
   assert.match(
     source,
