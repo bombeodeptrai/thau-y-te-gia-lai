@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-14T03:45:48.431Z",
+  "auditedAt": "2026-12-14T06:27:52.677Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 616,
+      "count": 617,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 108,
+      "count": 100,
       "error": ""
     },
     {
@@ -200,13 +200,13 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 90,
+      "count": 91,
       "error": ""
     },
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 36,
+      "count": 40,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1473,
+  "candidateCount": 1471,
   "acceptedCount": 47,
-  "rejectedCount": 1426,
+  "rejectedCount": 1424,
   "rejectedReasons": {
-    "excluded:xay dung": 495,
-    "excluded:tu van": 426,
-    "insufficient-medical-context": 308,
+    "excluded:xay dung": 499,
+    "excluded:tu van": 418,
+    "insufficient-medical-context": 310,
     "excluded:sua chua": 53,
     "excluded:xay lap": 36,
     "excluded:thuc pham": 20,
@@ -926,6 +926,15 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600206862",
+      "name": "Tổ chức tham quan, học tập kinh nghiệm tại các tỉnh Gia Lai- Khánh Hòa- Lâm Đồng và thành phố Đà Nẵng",
+      "investor": "Phòng Văn hóa - Xã hội xã Nam Giang",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "DC2600197647",
       "name": "Khử trùng tài liệu các kho bảo quản",
       "investor": "Trung tâm Lưu trữ Lịch sử tỉnh Gia Lai",
@@ -1362,17 +1371,6 @@
         "tu van",
         "quan ly du an",
         "bao ve"
-      ]
-    },
-    {
-      "notifyNo": "DC2600198188",
-      "name": "Tư vấn lựa chọn nhà thầu",
-      "investor": "Thuế tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
       ]
     }
   ],

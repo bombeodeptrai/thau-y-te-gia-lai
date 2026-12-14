@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-14T03:46:40.293Z",
+  "rescuedAt": "2026-12-14T06:28:37.322Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 328,
+      "count": 329,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 616,
+      "count": 617,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 108,
+      "count": 100,
       "error": ""
     },
     {
@@ -210,13 +210,13 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 90,
+      "count": 91,
       "error": ""
     },
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 36,
+      "count": 40,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1548,
+  "candidateCount": 1546,
   "acceptedCount": 60,
-  "rejectedCount": 1488,
+  "rejectedCount": 1486,
   "rejectedReasons": {
-    "excluded:xay dung": 513,
-    "excluded:tu van": 428,
-    "insufficient-medical-context": 336,
+    "excluded:xay dung": 517,
+    "excluded:tu van": 420,
+    "insufficient-medical-context": 338,
     "excluded:sua chua": 55,
     "excluded:xay lap": 38,
     "excluded:thuc pham": 20,
@@ -949,6 +949,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600634045",
+      "name": "Cung cấp xi măng thực hiện Chương trình bê tông hóa giao thông nông thôn năm 2026 trên địa bàn xã Phù Mỹ Đông",
+      "investor": "Ban Quản lý xã Phù Mỹ Đông",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
       "notifyNo": "IB2600635675",
       "name": "Xây lắp",
       "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
@@ -1384,17 +1395,6 @@
       "score": 10,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "IB2600631969",
-      "name": "Gói thầu 01: Thi công xây dựng công trình và cung cấp, lắp đặt thiết bị",
-      "investor": "Ban Quản lý xã Mang Yang, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
