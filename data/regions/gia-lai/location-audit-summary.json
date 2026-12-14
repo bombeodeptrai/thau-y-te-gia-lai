@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-14T11:15:34.183Z",
+  "auditedAt": "2026-12-14T16:00:54.046Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 637,
+      "count": 634,
       "error": ""
     },
     {
@@ -74,7 +74,7 @@
     {
       "term": "Chư Pưh",
       "success": true,
-      "count": 19,
+      "count": 17,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 99,
+      "count": 101,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
     {
       "term": "Tuy Phước",
       "success": true,
-      "count": 50,
+      "count": 64,
       "error": ""
     },
     {
@@ -271,15 +271,15 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1490,
+  "candidateCount": 1502,
   "acceptedCount": 48,
-  "rejectedCount": 1442,
+  "rejectedCount": 1454,
   "rejectedReasons": {
-    "excluded:xay dung": 509,
-    "excluded:tu van": 414,
-    "insufficient-medical-context": 319,
-    "excluded:sua chua": 53,
-    "excluded:xay lap": 38,
+    "excluded:xay dung": 516,
+    "excluded:tu van": 417,
+    "insufficient-medical-context": 316,
+    "excluded:sua chua": 57,
+    "excluded:xay lap": 39,
     "excluded:thuc pham": 20,
     "excluded:cai tao": 18,
     "excluded:bao hiem": 10,
@@ -926,6 +926,41 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600196077",
+      "name": "Tư vấn khảo sát địa chất và lập Báo cáo nghiên cứu khả thi (điều chỉnh bổ sung)",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600198770",
+      "name": "Tư vấn giám sát khảo sát xây dựng (điều chỉnh bổ sung)",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600203111",
+      "name": "Tư vấn lập hồ sơ mời thầu và đánh giá hồ sơ dự thầu gói thầu thi công xây dựng công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
       "notifyNo": "DC2600204467",
       "name": "Tư vấn lập nhiệm vụ khảo sát bước thiết kế bản vẽ thi công",
       "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
@@ -1344,36 +1379,6 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "DC2600198280",
-      "name": "gói thầu số 02",
-      "investor": "BAN QUẢN LÝ PHƯỜNG AN KHÊ, TỈNH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600197577",
-      "name": "gói thấu số 01",
-      "investor": "BAN QUẢN LÝ PHƯỜNG AN KHÊ, TỈNH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600181992",
-      "name": "Mua sắm học phẩm kỳ I năm học 2026 - 2027 cho học sinh nội trú theo Nghị định số 66/2025/NĐ-CP",
-      "investor": "TRƯỜNG PHỔ THÔNG DÂN TỘC NỘI TRÚ TRUNG HỌC PHỔ THÔNG ĐÔNG GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "removedManualCount": 0,
