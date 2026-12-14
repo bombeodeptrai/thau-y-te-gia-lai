@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-13T23:00:41.405Z",
+  "auditedAt": "2026-12-14T03:45:48.431Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 615,
+      "count": 616,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
     {
       "term": "Ayun Pa",
       "success": true,
-      "count": 20,
+      "count": 22,
       "error": ""
     },
     {
@@ -74,7 +74,7 @@
     {
       "term": "Chư Pưh",
       "success": true,
-      "count": 16,
+      "count": 18,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 97,
+      "count": 93,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 105,
+      "count": 108,
       "error": ""
     },
     {
@@ -194,13 +194,13 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 55,
+      "count": 56,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 94,
+      "count": 90,
       "error": ""
     },
     {
@@ -218,7 +218,7 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 31,
+      "count": 35,
       "error": ""
     },
     {
@@ -271,17 +271,17 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1468,
-  "acceptedCount": 45,
-  "rejectedCount": 1423,
+  "candidateCount": 1473,
+  "acceptedCount": 47,
+  "rejectedCount": 1426,
   "rejectedReasons": {
-    "excluded:xay dung": 496,
-    "excluded:tu van": 425,
-    "insufficient-medical-context": 306,
-    "excluded:sua chua": 51,
-    "excluded:xay lap": 38,
+    "excluded:xay dung": 495,
+    "excluded:tu van": 426,
+    "insufficient-medical-context": 308,
+    "excluded:sua chua": 53,
+    "excluded:xay lap": 36,
     "excluded:thuc pham": 20,
-    "excluded:cai tao": 17,
+    "excluded:cai tao": 18,
     "excluded:bao hiem": 10,
     "excluded:bao ve": 8,
     "excluded:may tinh": 7,
@@ -926,6 +926,37 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600197647",
+      "name": "Khử trùng tài liệu các kho bảo quản",
+      "investor": "Trung tâm Lưu trữ Lịch sử tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600206123",
+      "name": "Tư vấn lập hồ sơ điều chỉnh cục bộ Quy hoạch chung xã Ia Hrú, tỉnh Gia Lai đến năm 2045",
+      "investor": "Phòng Kinh tế xã Ia Hrú",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600202101",
+      "name": "Gói thầu số 2: Xây dựng các cụm pano tuyên truyền về tảo hôn và hôn nhân cận huyết thống",
+      "investor": "SỞ DÂN TỘC VÀ TÔN GIÁO TỈNH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
       "notifyNo": "DC2600203853",
       "name": "Tư vấn giám sát thi công xây dựng phần thô (cọc, móng, thân)",
       "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
@@ -1343,45 +1374,12 @@
       "matched": [
         "tu van"
       ]
-    },
-    {
-      "notifyNo": "DC2600198060",
-      "name": "Toàn bộ khối lượng Dự án: Xây dựng Trụ sở làm việc Công ty TNHH Lâm nghiệp Gia Lai.",
-      "investor": "CÔNG TY TNHH LÂM NGHIỆP QUY NHƠN",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600191384",
-      "name": "Mua sắm máy tính xách tay phục vụ chuyển đổi số năm 2026",
-      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN KHAI THÁC CÔNG TRÌNH THỦY LỢI GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:may tinh",
-      "matched": [
-        "may tinh"
-      ]
-    },
-    {
-      "notifyNo": "DC2600194637",
-      "name": "Thẩm tra thiết kế và dự toán xây dựng công trình",
-      "investor": "Trung tâm Nước sạch nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1235,
-  "afterCount": 1235,
+  "beforeCount": 1237,
+  "afterCount": 1237,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

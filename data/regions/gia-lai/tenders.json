@@ -26,7 +26,7 @@
       "status": "open",
       "sourceStatus": "01",
       "statusForNotify": "",
-      "bidderCount": null,
+      "bidderCount": 0,
       "sourceBidderCount": null,
       "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=reoffer-price-step-1&id=1b9a5883-d5b6-4170-ace9-99a3f99dae33&notifyId=1b9a5883-d5b6-4170-ace9-99a3f99dae33&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600635857&planNo=PL2600458157&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
       "winnerNames": [],
@@ -2817,7 +2817,7 @@
         }
       ],
       "winningModels": [
-        "MD-U56 (OPI/\nMET/\nTHC/\nMDMA/AMP/\nKET\n"
+        "MD-U56 (OPI/ MET/ THC/ MDMA/AMP/ KET"
       ],
       "losingModels": [],
       "losingModelDisclosure": "Nguồn công khai chưa công bố",
@@ -103521,7 +103521,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-14T03:34:17.149Z",
+  "fetchedAt": "2026-12-14T03:46:40.293Z",
   "source": "muasamcong-public-api",
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
@@ -103559,12 +103559,17 @@
     "clinicalGoodsHistoryVersion": "clinical-goods-2",
     "filterStrategy": "unified-medical-scope-v28",
     "rescueStrategy": "province-codes-plus-all-location-terms-unified-medical-scope-v28",
-    "lastMedicalRescueAt": "2026-12-14T03:34:17.149Z",
-    "lastMedicalRescueDays": 14,
-    "lastMedicalRescueCandidateCount": 738,
-    "lastMedicalRescueMedicalCount": 35,
-    "lastMedicalRescueNewCount": 1,
+    "lastMedicalRescueAt": "2026-12-14T03:46:40.293Z",
+    "lastMedicalRescueDays": 30,
+    "lastMedicalRescueCandidateCount": 1548,
+    "lastMedicalRescueMedicalCount": 60,
+    "lastMedicalRescueNewCount": 0,
     "lastRemovedManualTenderCount": 0,
-    "lastRemovedRejectedStoredCount": 0
+    "lastRemovedRejectedStoredCount": 0,
+    "lastLocationAuditAt": "2026-12-14T03:45:48.431Z",
+    "lastLocationAuditDays": 30,
+    "lastLocationAuditCandidateCount": 1473,
+    "lastLocationAuditMedicalCount": 47,
+    "lastLocationAuditNewCount": 0
   }
 }
