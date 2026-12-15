@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-14T20:46:24.049Z",
+  "auditedAt": "2026-12-15T01:31:31.402Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 634,
+      "count": 635,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 109,
+      "count": 110,
       "error": ""
     },
     {
@@ -194,7 +194,7 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 53,
+      "count": 55,
       "error": ""
     },
     {
@@ -230,7 +230,7 @@
     {
       "term": "Hoài Ân",
       "success": true,
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1501,
-  "acceptedCount": 48,
-  "rejectedCount": 1453,
+  "candidateCount": 1505,
+  "acceptedCount": 49,
+  "rejectedCount": 1456,
   "rejectedReasons": {
     "excluded:xay dung": 515,
-    "excluded:tu van": 417,
-    "insufficient-medical-context": 316,
+    "excluded:tu van": 419,
+    "insufficient-medical-context": 317,
     "excluded:sua chua": 57,
     "excluded:xay lap": 39,
     "excluded:thuc pham": 20,
@@ -793,6 +793,24 @@
       ]
     },
     {
+      "notifyNo": "IB2600636536",
+      "name": "Mua sắm vật tư y tế, hóa chất phục vụ công tác khám bệnh, chữa bệnh của Bệnh viện Tâm thần Quy Nhơn năm 2027-2028 (24 tháng)",
+      "investor": "Bệnh viện Tâm thần Quy Nhơn",
+      "accepted": true,
+      "score": 220,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle",
+      "matched": [
+        "vat tu y te",
+        "benh vien",
+        "hoa chat",
+        "vat tu",
+        "mua",
+        "mua sam",
+        "kham benh",
+        "chua benh"
+      ]
+    },
+    {
       "notifyNo": "IB2600627197",
       "name": "Cung cấp dịch vụ bảo trì, bảo dưỡng thiết bị y tế của Trung tâm Y tế An Nhơn năm 2026-2027",
       "investor": "TRUNG TÂM Y TẾ AN NHƠN",
@@ -907,24 +925,18 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600618979",
-      "name": "Gói thầu số 1: Mua sắm vật tư y tế, công cụ và dụng cụ",
-      "investor": "Trung tâm Y tế Tuy Phước",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "trung tam y te",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600182044",
+      "name": "Tổ chức chương trình truyền thông tại xã Chơ Long và xã Hoài Ân,",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
     {
       "notifyNo": "DC2600196077",
       "name": "Tư vấn khảo sát địa chất và lập Báo cáo nghiên cứu khả thi (điều chỉnh bổ sung)",
@@ -1370,21 +1382,12 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "DC2600203593",
-      "name": "gói thầu số 03",
-      "investor": "BAN QUẢN LÝ PHƯỜNG AN KHÊ, TỈNH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
   "beforeCount": 1235,
-  "afterCount": 1235,
-  "newCount": 0,
+  "afterCount": 1236,
+  "newCount": 1,
   "filterStrategy": "unified-medical-scope-v28"
 }
