@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-15T14:30:39.544Z",
+  "auditedAt": "2026-12-15T19:15:48.368Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 657,
+      "count": 658,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
     {
       "term": "Tuy Phước",
       "success": true,
-      "count": 73,
+      "count": 74,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 50,
+      "count": 38,
       "error": ""
     },
     {
@@ -271,12 +271,12 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1559,
+  "candidateCount": 1547,
   "acceptedCount": 50,
-  "rejectedCount": 1509,
+  "rejectedCount": 1497,
   "rejectedReasons": {
-    "excluded:xay dung": 531,
-    "excluded:tu van": 429,
+    "excluded:xay dung": 528,
+    "excluded:tu van": 420,
     "insufficient-medical-context": 341,
     "excluded:sua chua": 60,
     "excluded:xay lap": 39,
@@ -927,6 +927,32 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600143715",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT An Lão (nay là Trường trung học cơ sở và trung học phổ thông An Lão). Hạng mục: Sửa chữa, cải tạo dãy nhà 02 tầng 10 phòng học (dãy C); xây dựng mới nhà vệ sinh, nhà xe giáo viên, các hạng mục phụ và trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "cai tao",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "DC2600127886",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT Số 2 Tuy Phước, hạng mục: Sửa chữa, cải tạo nhà lớp học 02 tầng (dãy A, B); xây dựng mới các hạng mục phụ và trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "cai tao",
+        "sua chua"
+      ]
+    },
+    {
       "notifyNo": "DC2600174195",
       "name": "“Mua sắm máy photocopy siêu tốc năm 2026”",
       "investor": "Thi hành án dân sự tỉnh Gia Lai",
@@ -1362,27 +1388,6 @@
       "matched": [
         "xay dung",
         "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600196421",
-      "name": "Tổ chức sắp xếp, chỉnh lý hoàn thiện kỹ thuật bảo quản và bố trí hồ sơ người có công với cách mạng đang lưu trữ tại Trung tâm Lưu trữ lịch sử tỉnh (phần dịch vụ chỉnh lý, hoàn thiện kỹ thuật bảo quản và lắp đặt giá lưu trữ)",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600203548",
-      "name": "Bảo hiểm công trình xây dựng",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "bao hiem"
       ]
     }
   ],
