@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-14T23:03:33.434Z",
+  "rescuedAt": "2026-12-15T01:33:31.259Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 198,
+      "count": 199,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 328,
+      "count": 329,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 59,
+      "count": 60,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 22,
+      "count": 24,
       "error": ""
     },
     {
@@ -240,7 +240,7 @@
     {
       "name": "Địa danh Hoài Ân",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -281,18 +281,18 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 779,
-  "acceptedCount": 45,
-  "rejectedCount": 734,
+  "candidateCount": 771,
+  "acceptedCount": 34,
+  "rejectedCount": 737,
   "rejectedReasons": {
-    "excluded:xay dung": 303,
+    "excluded:xay dung": 305,
     "insufficient-medical-context": 181,
-    "excluded:tu van": 147,
+    "excluded:tu van": 149,
     "excluded:sua chua": 31,
     "excluded:xay lap": 21,
     "excluded:cai tao": 11,
     "excluded:bao hiem": 8,
-    "excluded:cong nghe thong tin": 5,
+    "excluded:cong nghe thong tin": 4,
     "excluded:van phong pham": 3,
     "excluded:may tinh": 3,
     "excluded:ve sinh cong nghiep": 2,
@@ -313,6 +313,24 @@
     "excluded:bao duong": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600636536",
+      "name": "Mua sắm vật tư y tế, hóa chất phục vụ công tác khám bệnh, chữa bệnh của Bệnh viện Tâm thần Quy Nhơn năm 2027-2028 (24 tháng)",
+      "investor": "Bệnh viện Tâm thần Quy Nhơn",
+      "accepted": true,
+      "score": 220,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle",
+      "matched": [
+        "vat tu y te",
+        "benh vien",
+        "hoa chat",
+        "vat tu",
+        "mua",
+        "mua sam",
+        "kham benh",
+        "chua benh"
+      ]
+    },
     {
       "notifyNo": "IB2600636373",
       "name": "Mua sắm hóa chất y tế, sinh phẩm để phục vụ công tác khám bệnh, chữa bệnh của Trung tâm Y tế Vĩnh Thạnh năm 2027 - 2028",
@@ -820,104 +838,6 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600621134",
-      "name": "Mua sắm đồ vải năm 2026 của Trung tâm Y tế Ayun Pa",
-      "investor": "Trung Tâm Y Tế Ayun Pa",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "trung tam y te",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600615954",
-      "name": "Mua sắm chiếu, nệm, đồ vải tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 135,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "khăn trải bàn mổ",
-        "khăn gói đồ hấp",
-        "trung tam y te",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600566906",
-      "name": "Cung cấp đồ vải, quần áo người bệnh tại Trung tâm Y tế Phù Cát năm 2026",
-      "investor": "Trung tâm Y tế Phù Cát",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "trung tam y te",
-        "quan ao nguoi benh",
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600388994",
-      "name": "Mua sắm Trang phục y tế và đồ vải của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
-      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "benh vien",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600384423",
-      "name": "Cung ứng đồ vải chuyên môn của Bệnh viện ĐKKV Bồng Sơn",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "benh vien",
-        "da khoa",
-        "cung ung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600394945",
-      "name": "Mua sắm chiếu, nệm, đồ vải phục vụ khám chữa bệnh năm 2026 tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 155,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "đồ vải phục vụ khám chữa bệnh",
-        "trung tam y te",
-        "mua",
-        "mua sam",
-        "kham chua benh",
-        "chua benh"
-      ]
-    },
-    {
-      "notifyNo": "IB2600237961",
-      "name": "Mua sắm trang phục bảo hộ lao động cho viên chức người lao động, quần áo người bệnh, áo người nhà bệnh nhân và Drap trải giường, đồ vải phục vụ chuyên môn tại Bệnh viện Lao và Bệnh phổi Quy Nhơn năm 2026",
-      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
-      "accepted": true,
-      "score": 115,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "benh vien",
-        "quan ao nguoi benh",
-        "mua",
-        "mua sam",
-        "benh nhan"
-      ]
     }
   ],
   "rejectedDiagnostics": [
@@ -1376,7 +1296,7 @@
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
   "beforeCount": 1235,
-  "afterCount": 1235,
-  "newCount": 0,
+  "afterCount": 1236,
+  "newCount": 1,
   "filterStrategy": "unified-medical-scope-v28"
 }
