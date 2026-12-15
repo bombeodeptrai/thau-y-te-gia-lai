@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-15T05:06:24.932Z",
+  "auditedAt": "2026-12-15T09:45:44.263Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 646,
+      "count": 649,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 36,
+      "count": 37,
       "error": ""
     },
     {
@@ -62,13 +62,13 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 18,
+      "count": 22,
       "error": ""
     },
     {
       "term": "Chư Sê",
       "success": true,
-      "count": 20,
+      "count": 22,
       "error": ""
     },
     {
@@ -116,7 +116,7 @@
     {
       "term": "Ia Pa",
       "success": true,
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 111,
+      "count": 112,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 107,
+      "count": 110,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
     {
       "term": "Tuy Phước",
       "success": true,
-      "count": 63,
+      "count": 73,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 40,
+      "count": 42,
       "error": ""
     },
     {
@@ -230,7 +230,7 @@
     {
       "term": "Hoài Ân",
       "success": true,
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
@@ -271,14 +271,14 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1520,
-  "acceptedCount": 49,
-  "rejectedCount": 1471,
+  "candidateCount": 1548,
+  "acceptedCount": 50,
+  "rejectedCount": 1498,
   "rejectedReasons": {
-    "excluded:xay dung": 522,
-    "excluded:tu van": 421,
-    "insufficient-medical-context": 321,
-    "excluded:sua chua": 59,
+    "excluded:xay dung": 529,
+    "excluded:tu van": 427,
+    "insufficient-medical-context": 334,
+    "excluded:sua chua": 60,
     "excluded:xay lap": 39,
     "excluded:thuc pham": 20,
     "excluded:cai tao": 18,
@@ -793,6 +793,22 @@
       ]
     },
     {
+      "notifyNo": "IB2600635494",
+      "name": "Mua sắm thuốc Generic phục vụ công tác khám, chữa bệnh của Trung tâm Y tế Quy Nhơn năm 2026-2027 (Đợt 2)",
+      "investor": "Trung tâm Y tế Quy Nhơn",
+      "accepted": true,
+      "score": 145,
+      "reason": "medical-investor+medical-drug-supply",
+      "matched": [
+        "trung tam y te",
+        "thuoc",
+        "mua",
+        "mua sam",
+        "kham chua benh",
+        "chua benh"
+      ]
+    },
+    {
       "notifyNo": "IB2600636536",
       "name": "Mua sắm vật tư y tế, hóa chất phục vụ công tác khám bệnh, chữa bệnh của Bệnh viện Tâm thần Quy Nhơn năm 2027-2028 (24 tháng)",
       "investor": "Bệnh viện Tâm thần Quy Nhơn",
@@ -907,27 +923,52 @@
         "kham chua benh",
         "chua benh"
       ]
-    },
-    {
-      "notifyNo": "IB2600620331",
-      "name": "Gói thầu số 2: Mua sắm hóa chất y tế và sinh phẩm chẩn đoán invitro",
-      "investor": "Trung tâm Y tế Tuy Phước",
-      "accepted": true,
-      "score": 280,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "hoa chat y te",
-        "sinh pham chan doan",
-        "trung tam y te",
-        "hoa chat",
-        "sinh pham",
-        "chan doan",
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600212274",
+      "name": "Mua sắm phụ kiện bộ đàm phục vụ đảm bảo ANTT Hội nghị ISOM",
+      "investor": "Công an tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "DC2600210966",
+      "name": "Thuê dịch vụ CNTT cho Trang thông tin điện tử 135 xã, phường",
+      "investor": "Trung tâm Phục vụ hành chính công tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600637028",
+      "name": "Tư vấn khảo sát, lập Báo cáo nghiên cứu khả thi và cắm cọc giải phóng mặt bằng",
+      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600211236",
+      "name": "Sửa chữa đường xuống bãi rác và xử lý bãi rác tại xã Ia Nan, tỉnh Gia Lai",
+      "investor": "ỦY BAN NHÂN DÂN XÃ IA NAN TỈNH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:sua chua",
+      "matched": [
+        "sua chua"
+      ]
+    },
     {
       "notifyNo": "DC2600209112",
       "name": "Tư vấn lập eHSMT và Đánh giá eHSDT",
@@ -1341,53 +1382,12 @@
       "matched": [
         "cung cap"
       ]
-    },
-    {
-      "notifyNo": "DC2600207230",
-      "name": "Tư vấn lập nhiệm vụ quy hoạch chi tiết tỷ lệ 1/500 khu vực núi Một, phường Quy Nhơn",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600636010",
-      "name": "Gói thầu số 02: Mua sắm 01 xe ô tô 07 chỗ, 02 cầu phục vụ công tác chung của cơ quan Tỉnh đoàn Gia Lai",
-      "investor": "Đoàn TNCS Hồ Chí Minh tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "DC2600206862",
-      "name": "Tổ chức tham quan, học tập kinh nghiệm tại các tỉnh Gia Lai- Khánh Hòa- Lâm Đồng và thành phố Đà Nẵng",
-      "investor": "Phòng Văn hóa - Xã hội xã Nam Giang",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600197647",
-      "name": "Khử trùng tài liệu các kho bảo quản",
-      "investor": "Trung tâm Lưu trữ Lịch sử tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1236,
-  "afterCount": 1236,
+  "beforeCount": 1237,
+  "afterCount": 1237,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
