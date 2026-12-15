@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-15T01:32:12.620Z",
+  "rescuedAt": "2026-12-15T05:07:00.006Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,19 +12,19 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 332,
+      "count": 334,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 635,
+      "count": 646,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 38,
+      "count": 36,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 17,
+      "count": 18,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 16,
+      "count": 18,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 32,
+      "count": 33,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 110,
+      "count": 111,
       "error": ""
     },
     {
@@ -198,13 +198,13 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 64,
+      "count": 63,
       "error": ""
     },
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 55,
+      "count": 57,
       "error": ""
     },
     {
@@ -281,14 +281,14 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1579,
+  "candidateCount": 1595,
   "acceptedCount": 62,
-  "rejectedCount": 1517,
+  "rejectedCount": 1533,
   "rejectedReasons": {
-    "excluded:xay dung": 532,
-    "excluded:tu van": 421,
-    "insufficient-medical-context": 345,
-    "excluded:sua chua": 59,
+    "excluded:xay dung": 540,
+    "excluded:tu van": 423,
+    "insufficient-medical-context": 349,
+    "excluded:sua chua": 61,
     "excluded:xay lap": 41,
     "excluded:thuc pham": 20,
     "excluded:cai tao": 18,
@@ -957,6 +957,24 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600636980",
+      "name": "Gói thầu 01: Đầu tư 02 máy kéo + 03 dàn cày 7 chảo",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ PRÔNG",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600635955",
+      "name": "Gói 01: Hệ thống quan trắc nước thải tự động",
+      "investor": "Công ty phát triển hạ tầng khu kinh tế tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "IB2600633407",
       "name": "Thuê phần mềm quản lý bệnh viện (HIS/LIS), phần mềm quản lý bệnh án điện tử (EMR), phần mềm quản lý chẩn đoán hình ảnh (RIS/PACS) tại Bệnh viện Lao và Bệnh phổi Pleiku năm 2027 - 2030",
       "investor": "Bệnh viện Lao và Bệnh phổi Pleiku",
@@ -1384,29 +1402,6 @@
       "score": 10,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "IB2600632296",
-      "name": "Gói thầu số 3: Mua sắm, trang bị bổ sung thiết bị mạng nội bộ; bổ sung thiết bị lưu trữ, sao lưu dữ liệu, phần mềm và các thiết bị công nghệ thông tin phục vụ hoạt động chuyên môn; Mua sắm bổ sung trang thiết bị phục vụ hệ thống họp trực tuyến",
-      "investor": "Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cong nghe thong tin",
-      "matched": [
-        "cong nghe thong tin"
-      ]
-    },
-    {
-      "notifyNo": "IB2600632202",
-      "name": "Thi công xây dựng Dự án: Đầu tư ô chôn lấp tạm tại khu vực sân ủ lên men thuộc Khu xử lý chất thải rắn Long Mỹ",
-      "investor": "Ban Quản lý dịch vụ công Quy Nhơn",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "chat thai"
-      ]
     }
   ],
   "removedManualCount": 0,
