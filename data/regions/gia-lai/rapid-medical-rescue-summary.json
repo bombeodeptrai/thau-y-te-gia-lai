@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-15T05:15:35.235Z",
+  "rescuedAt": "2026-12-15T08:03:29.667Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,13 +18,13 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 331,
+      "count": 330,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 13,
+      "count": 12,
       "error": ""
     },
     {
@@ -72,13 +72,13 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 11,
+      "count": 15,
       "error": ""
     },
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -126,7 +126,7 @@
     {
       "name": "Địa danh Ia Pa",
       "success": true,
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 56,
+      "count": 57,
       "error": ""
     },
     {
@@ -198,7 +198,7 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 23,
+      "count": 31,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 28,
+      "count": 29,
       "error": ""
     },
     {
@@ -281,17 +281,17 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 767,
-  "acceptedCount": 34,
-  "rejectedCount": 733,
+  "candidateCount": 793,
+  "acceptedCount": 46,
+  "rejectedCount": 747,
   "rejectedReasons": {
-    "excluded:xay dung": 306,
-    "insufficient-medical-context": 173,
-    "excluded:tu van": 154,
-    "excluded:sua chua": 33,
-    "excluded:xay lap": 19,
+    "excluded:xay dung": 310,
+    "insufficient-medical-context": 180,
+    "excluded:tu van": 158,
+    "excluded:sua chua": 34,
+    "excluded:xay lap": 18,
     "excluded:cai tao": 11,
-    "excluded:bao hiem": 7,
+    "excluded:bao hiem": 6,
     "excluded:cong nghe thong tin": 4,
     "excluded:van phong pham": 3,
     "excluded:may tinh": 3,
@@ -838,9 +838,104 @@
         "mua",
         "mua sam"
       ]
+    },
+    {
+      "notifyNo": "IB2600621134",
+      "name": "Mua sắm đồ vải năm 2026 của Trung tâm Y tế Ayun Pa",
+      "investor": "Trung Tâm Y Tế Ayun Pa",
+      "accepted": true,
+      "score": 95,
+      "reason": "medical-investor+medical-context-supply",
+      "matched": [
+        "trung tam y te",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600615954",
+      "name": "Mua sắm chiếu, nệm, đồ vải tại Trung tâm Y tế An Nhơn",
+      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
+      "accepted": true,
+      "score": 135,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "khăn trải bàn mổ",
+        "khăn gói đồ hấp",
+        "trung tam y te",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600566906",
+      "name": "Cung cấp đồ vải, quần áo người bệnh tại Trung tâm Y tế Phù Cát năm 2026",
+      "investor": "Trung tâm Y tế Phù Cát",
+      "accepted": true,
+      "score": 95,
+      "reason": "medical-investor+medical-context-supply",
+      "matched": [
+        "trung tam y te",
+        "quan ao nguoi benh",
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600388994",
+      "name": "Mua sắm Trang phục y tế và đồ vải của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
+      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
+      "accepted": true,
+      "score": 95,
+      "reason": "medical-investor+medical-context-supply",
+      "matched": [
+        "benh vien",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600384423",
+      "name": "Cung ứng đồ vải chuyên môn của Bệnh viện ĐKKV Bồng Sơn",
+      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
+      "accepted": true,
+      "score": 95,
+      "reason": "medical-investor+medical-context-supply",
+      "matched": [
+        "benh vien",
+        "da khoa",
+        "cung ung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600394945",
+      "name": "Mua sắm chiếu, nệm, đồ vải phục vụ khám chữa bệnh năm 2026 tại Trung tâm Y tế An Nhơn",
+      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
+      "accepted": true,
+      "score": 155,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "đồ vải phục vụ khám chữa bệnh",
+        "trung tam y te",
+        "mua",
+        "mua sam",
+        "kham chua benh",
+        "chua benh"
+      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600635384",
+      "name": "Mua vật tư khai thác vườn cây cao su năm 2027",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "vat tu",
+        "mua"
+      ]
+    },
     {
       "notifyNo": "IB2600636980",
       "name": "Gói thầu 01: Đầu tư 02 máy kéo + 03 dàn cày 7 chảo",
@@ -1278,15 +1373,6 @@
       "matched": [
         "cai tao"
       ]
-    },
-    {
-      "notifyNo": "IB2600632608",
-      "name": "Quản lý vận hành nhà máy xử lý nước thải Nhơn Bình, nhà máy xử lý nước thải 2A, các trạm bơm và hệ thống giếng tách, tuyến ống áp lực giai đoạn 2027 - 2028",
-      "investor": "Ban Quản lý dịch vụ công Quy Nhơn",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
