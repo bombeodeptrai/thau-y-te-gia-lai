@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-15T09:45:44.263Z",
+  "auditedAt": "2026-12-15T14:30:39.544Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 649,
+      "count": 657,
       "error": ""
     },
     {
@@ -20,7 +20,7 @@
     {
       "term": "Pleiku",
       "success": true,
-      "count": 54,
+      "count": 55,
       "error": ""
     },
     {
@@ -104,7 +104,7 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 33,
+      "count": 32,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 42,
+      "count": 45,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1548,
+  "candidateCount": 1559,
   "acceptedCount": 50,
-  "rejectedCount": 1498,
+  "rejectedCount": 1509,
   "rejectedReasons": {
-    "excluded:xay dung": 529,
-    "excluded:tu van": 427,
-    "insufficient-medical-context": 334,
+    "excluded:xay dung": 531,
+    "excluded:tu van": 429,
+    "insufficient-medical-context": 341,
     "excluded:sua chua": 60,
     "excluded:xay lap": 39,
     "excluded:thuc pham": 20,
@@ -927,6 +927,114 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600174195",
+      "name": "“Mua sắm máy photocopy siêu tốc năm 2026”",
+      "investor": "Thi hành án dân sự tỉnh Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600637490",
+      "name": "Mua sắm hàng hóa và phần mềm thương mại",
+      "investor": "Chi cục Kiểm lâm Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "DC2600192057",
+      "name": "Thẩm tra báo cáo nghiên cứu khả thi",
+      "investor": "BÁO VÀ PHÁT THANH, TRUYỀN HÌNH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600209661",
+      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị. Dự án: Trường THPT Võ Văn Kiệt. Hạng mục: Xây mới khối nhà 02 tầng, gồm 04 phòng lý thuyết, 03 phòng bộ môn và các hạng mục phụ trợ.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600209665",
+      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị. Dự án: Trường THPT Lê Thánh Tông, hạng mục: Xây mới khối nhà 03 tầng, gồm 13 phòng và các hạng mục phụ, trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600209653",
+      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị. Dự án: Trường THPT Trần Phú. Hạng mục: Nhà 02 tầng gồm 06 phòng lý thuyết, 02 phòng bộ môn, 01 phòng hội đồng, 01 thư viện, 01 văn phòng, 01 phòng hiệu trưởng, 02 phòng phó hiệu trưởng, 01 phòng y tế, 01 phòng truyền thống - đoàn đội; các hạng mục phụ trợ và trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600209659",
+      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị.Dự án: Trường THPT Pleime, hạng mục: Dãy nhà 03 tầng 10 phòng học lý thuyết, 02 phòng học bộ môn; các hạng mục phụ và thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600191513",
+      "name": "Tư vấn quản lý dự án Công trình Trường Mầm non Tuổi Ngọc, xã Ia Pia, tỉnh Gia Lai",
+      "investor": "Phòng Kinh tế",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "quan ly du an"
+      ]
+    },
+    {
+      "notifyNo": "DC2600191688",
+      "name": "Tư vấn lập báo cáo kinh tế kỹ thuật Công trình Trường Mầm non Tuổi Ngọc, xã Ia Pia, tỉnh Gia Lai",
+      "investor": "Phòng Kinh tế",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
       "notifyNo": "DC2600212274",
       "name": "Mua sắm phụ kiện bộ đàm phục vụ đảm bảo ANTT Hội nghị ISOM",
       "investor": "Công an tỉnh Gia Lai",
@@ -1276,118 +1384,12 @@
         "xay dung",
         "bao hiem"
       ]
-    },
-    {
-      "notifyNo": "DC2600190890",
-      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600636423",
-      "name": "Cung cấp báo năm 2026 cho đại biểu HĐND tỉnh",
-      "investor": "Văn phòng Đoàn ĐBQH và HĐND tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "DC2600194445",
-      "name": "Thi công xây dựng công trình và Chi phí thiết bị",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600194427",
-      "name": "Tư vấn giám sát thi công xây dựng",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600194408",
-      "name": "Tư vấn quản lý dự án",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van",
-        "quan ly du an"
-      ]
-    },
-    {
-      "notifyNo": "DC2600194234",
-      "name": "Tư vấn quản lý dự án",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van",
-        "quan ly du an"
-      ]
-    },
-    {
-      "notifyNo": "DC2600194300",
-      "name": "Tư vấn giám sát thi công xây dựng",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600194335",
-      "name": "Thi công xây dựng công trình và Chi phí thiết bị",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600203603",
-      "name": "Cung cấp, cho thuê các điều kiện tổ chức các hoạt động Ngày hội khởi nghiệp năm 2026",
-      "investor": "HỘI LIÊN HIỆP PHỤ NỮ TỈNH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1237,
-  "afterCount": 1237,
+  "beforeCount": 1235,
+  "afterCount": 1235,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

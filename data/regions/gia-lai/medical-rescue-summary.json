@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-15T09:46:32.295Z",
+  "rescuedAt": "2026-12-15T14:31:24.755Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 338,
+      "count": 339,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 649,
+      "count": 657,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 54,
+      "count": 55,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 33,
+      "count": 32,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 42,
+      "count": 45,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1624,
+  "candidateCount": 1636,
   "acceptedCount": 63,
-  "rejectedCount": 1561,
+  "rejectedCount": 1573,
   "rejectedReasons": {
-    "excluded:xay dung": 548,
-    "excluded:tu van": 429,
-    "insufficient-medical-context": 362,
+    "excluded:xay dung": 551,
+    "excluded:tu van": 431,
+    "insufficient-medical-context": 369,
     "excluded:sua chua": 62,
     "excluded:xay lap": 41,
     "excluded:thuc pham": 20,
@@ -957,6 +957,51 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600637181",
+      "name": "Thi công xây dựng công trình",
+      "investor": "VĂN PHÒNG HĐND VÀ UBND XÃ AYUN",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600623750",
+      "name": "Bảo hiểm tài sản giai đoạn 2027 - 2029",
+      "investor": "TỔNG CÔNG TY CẢNG HÀNG KHÔNG VIỆT NAM - CTCP",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:bao hiem",
+      "matched": [
+        "bao hiem"
+      ]
+    },
+    {
+      "notifyNo": "IB2600613208",
+      "name": "Gói thầu số 9.1: Cung cấp, lắp đặt hệ thống thiết bị cơ điện, SCADA phục vụ vận hành khai thác",
+      "investor": "Ban Quản lý dự án 85",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600637490",
+      "name": "Mua sắm hàng hóa và phần mềm thương mại",
+      "investor": "Chi cục Kiểm lâm Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "IB2600626233",
       "name": "Xây dựng và lắp đặt thiết bị",
       "investor": "NGÂN HÀNG NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN VIỆT NAM CHI NHÁNH BÌNH ĐỊNH",
@@ -1358,59 +1403,12 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600632954",
-      "name": "Gói thầu số 03: Mua sắm thức ăn hỗn hợp cho đàn giống thủy sản",
-      "investor": "TRUNG TÂM GIỐNG NÔNG NGHIỆP",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600632364",
-      "name": "Toàn bộ khối lượng xây dựng công trình và thiết bị.Dự án: Trường Trung học phổ thông Hoài Ân, hạng mục: Xây mới nhà học 03 tầng 15 phòng học lý thuyết; nhà thi đấu đa năng; các hạng mục phụ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600632320",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường Trung học phổ thông Số 1 Phù Cát, hạng mục: xây dựng mới dãy nhà 03 tầng 18 phòng; cải tạo dãy nhà 02 tầng 08 phòng học, khu hiệu bộ; sửa chữa sân đường nội bộ, tường rào; xây dựng mới các hạng mục phụ khác và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "cai tao",
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600632280",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án Trường THPTchuyên Hùng Vương, hạng mục: Ký túc xá và các hạng mục phụ.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1237,
-  "afterCount": 1237,
+  "beforeCount": 1235,
+  "afterCount": 1235,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
