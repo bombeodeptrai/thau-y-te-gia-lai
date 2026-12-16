@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-16T03:46:30.732Z",
+  "rescuedAt": "2026-12-16T08:31:38.183Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,19 +12,19 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 341,
+      "count": 340,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 659,
+      "count": 663,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 37,
+      "count": 36,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 26,
+      "count": 24,
       "error": ""
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "Địa danh Ayun Pa",
       "success": true,
-      "count": 22,
+      "count": 23,
       "error": ""
     },
     {
@@ -72,13 +72,13 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 24,
+      "count": 23,
       "error": ""
     },
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 22,
+      "count": 21,
       "error": ""
     },
     {
@@ -90,7 +90,7 @@
     {
       "name": "Địa danh Đak Đoa",
       "success": true,
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -132,7 +132,7 @@
     {
       "name": "Địa danh Kbang",
       "success": true,
-      "count": 17,
+      "count": 18,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 115,
+      "count": 114,
       "error": ""
     },
     {
@@ -198,7 +198,7 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 74,
+      "count": 75,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 45,
+      "count": 47,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 36,
+      "count": 26,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1624,
+  "candidateCount": 1617,
   "acceptedCount": 65,
-  "rejectedCount": 1559,
+  "rejectedCount": 1552,
   "rejectedReasons": {
-    "excluded:xay dung": 551,
-    "excluded:tu van": 411,
-    "insufficient-medical-context": 367,
+    "excluded:xay dung": 550,
+    "excluded:tu van": 403,
+    "insufficient-medical-context": 368,
     "excluded:sua chua": 62,
     "excluded:xay lap": 46,
     "excluded:cai tao": 20,
@@ -297,8 +297,8 @@
     "excluded:may tinh": 7,
     "excluded:cong nghe thong tin": 6,
     "excluded:trang phuc": 5,
+    "excluded:giam sat thi cong": 5,
     "excluded:tham dinh": 5,
-    "excluded:giam sat thi cong": 4,
     "excluded:ve sinh cong nghiep": 3,
     "excluded:may in": 3,
     "excluded:van phong pham": 3,
@@ -960,6 +960,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600635796",
+      "name": "Thuê phần mềm Quản lý Bệnh viện (HIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (PACS) tại Trung tâm Y tế Ayun Pa",
+      "investor": "Trung Tâm Y Tế Ayun Pa",
+      "accepted": false,
+      "score": 90,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "trung tam y te",
+        "chan doan"
+      ]
+    },
+    {
       "notifyNo": "IB2600638235",
       "name": "Mua sắm phân bón (gói số 2)",
       "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ PRÔNG",
@@ -1390,17 +1402,6 @@
       "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
       "accepted": false,
       "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600595413",
-      "name": "Gói thầu 26TBT-G36: Cung cấp LBS",
-      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
-      "accepted": false,
-      "score": 0,
       "reason": "insufficient-medical-context",
       "matched": [
         "cung cap"
