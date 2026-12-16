@@ -2050,7 +2050,7 @@
       "notifyId": "b3b688a7-4c35-48ec-90e6-fadddbdf1f58",
       "bidId": "2dcc05fa-322d-444d-9f86-6cf4e534da90",
       "bidOpenId": "",
-      "inputResultId": "6b516df8-d89e-4bc3-ae66-382ad1e311f8",
+      "inputResultId": "3850cce6-f210-41bc-ae5e-be9f094b4fa1",
       "bidForm": "CGTTRG",
       "processApply": "LDT",
       "stepCode": "notify-contractor-step-4-kqlcnt",
@@ -2070,15 +2070,16 @@
       "category": "Vật tư & hóa chất",
       "status": "awarded",
       "sourceStatus": "01",
-      "statusForNotify": "DHKQLCNT",
+      "statusForNotify": "CNTTT",
       "bidderCount": 3,
-      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=b3b688a7-4c35-48ec-90e6-fadddbdf1f58&notifyId=b3b688a7-4c35-48ec-90e6-fadddbdf1f58&inputResultId=6b516df8-d89e-4bc3-ae66-382ad1e311f8&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600621926&planNo=PL2600427977&pno=&step=kqlcnt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=b3b688a7-4c35-48ec-90e6-fadddbdf1f58&notifyId=b3b688a7-4c35-48ec-90e6-fadddbdf1f58&inputResultId=3850cce6-f210-41bc-ae5e-be9f094b4fa1&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600621926&planNo=PL2600427977&pno=&step=kqlcnt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
       "winnerNames": [
-        "Công ty TNHH thương mại & dịch vụ kỹ thuật thiết bị y tế Tân Hồng Sơn"
+        "Công ty TNHH thương mại & dịch vụ kỹ thuật thiết bị y tế Tân Hồng Sơn",
+        "CÔNG TY CỔ PHẦN ĐẦU TƯ VÀ PHÁT TRIỂN Y TẾ TRUNG THỊNH PHÁT"
       ],
-      "winningPrice": 52980000,
-      "decisionDate": "2026-12-10T11:16:21",
-      "resultPublishedDate": "2026-12-10T11:16:22",
+      "winningPrice": 57662280,
+      "decisionDate": "2026-12-16T15:55:38",
+      "resultPublishedDate": "2026-12-16T15:55:39",
       "hasResult": true,
       "participantNames": [
         "Công ty TNHH thương mại & dịch vụ kỹ thuật thiết bị y tế Tân Hồng Sơn",
@@ -3192,7 +3193,7 @@
         }
       ],
       "winningModels": [
-        "MD-U56 (OPI/\nMET/\nTHC/\nMDMA/AMP/\nKET\n"
+        "MD-U56 (OPI/ MET/ THC/ MDMA/AMP/ KET"
       ],
       "losingModels": [],
       "losingModelDisclosure": "Nguồn công khai chưa công bố",
@@ -103482,7 +103483,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-16T12:48:41.399Z",
+  "fetchedAt": "2026-12-16T13:17:03.823Z",
   "source": "muasamcong-public-api",
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
@@ -103520,12 +103521,17 @@
     "clinicalGoodsHistoryVersion": "clinical-goods-2",
     "filterStrategy": "unified-medical-scope-v28",
     "rescueStrategy": "province-codes-plus-all-location-terms-unified-medical-scope-v28",
-    "lastMedicalRescueAt": "2026-12-16T12:48:41.399Z",
-    "lastMedicalRescueDays": 14,
-    "lastMedicalRescueCandidateCount": 762,
-    "lastMedicalRescueMedicalCount": 43,
+    "lastMedicalRescueAt": "2026-12-16T13:17:03.823Z",
+    "lastMedicalRescueDays": 30,
+    "lastMedicalRescueCandidateCount": 1613,
+    "lastMedicalRescueMedicalCount": 64,
     "lastMedicalRescueNewCount": 0,
     "lastRemovedManualTenderCount": 0,
-    "lastRemovedRejectedStoredCount": 0
+    "lastRemovedRejectedStoredCount": 0,
+    "lastLocationAuditAt": "2026-12-16T13:16:26.689Z",
+    "lastLocationAuditDays": 30,
+    "lastLocationAuditCandidateCount": 1537,
+    "lastLocationAuditMedicalCount": 50,
+    "lastLocationAuditNewCount": 0
   }
 }
