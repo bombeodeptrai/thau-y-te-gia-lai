@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-16T00:01:19.282Z",
+  "rescuedAt": "2026-12-16T03:46:30.732Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 338,
+      "count": 341,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 658,
+      "count": 659,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 55,
+      "count": 46,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 25,
+      "count": 26,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 22,
+      "count": 24,
       "error": ""
     },
     {
@@ -90,7 +90,7 @@
     {
       "name": "Địa danh Đak Đoa",
       "success": true,
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
@@ -144,7 +144,7 @@
     {
       "name": "Địa danh Krông Pa",
       "success": true,
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 112,
+      "count": 115,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 101,
+      "count": 104,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 110,
+      "count": 109,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 57,
+      "count": 60,
       "error": ""
     },
     {
@@ -222,7 +222,7 @@
     {
       "name": "Địa danh Vân Canh",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -282,28 +282,29 @@
   ],
   "successfulStrategyCount": 45,
   "candidateCount": 1624,
-  "acceptedCount": 63,
-  "rejectedCount": 1561,
+  "acceptedCount": 65,
+  "rejectedCount": 1559,
   "rejectedReasons": {
-    "excluded:xay dung": 548,
-    "excluded:tu van": 422,
-    "insufficient-medical-context": 369,
+    "excluded:xay dung": 551,
+    "excluded:tu van": 411,
+    "insufficient-medical-context": 367,
     "excluded:sua chua": 62,
-    "excluded:xay lap": 41,
+    "excluded:xay lap": 46,
+    "excluded:cai tao": 20,
     "excluded:thuc pham": 20,
-    "excluded:cai tao": 18,
     "excluded:bao hiem": 11,
     "excluded:bao ve": 10,
     "excluded:may tinh": 7,
     "excluded:cong nghe thong tin": 6,
     "excluded:trang phuc": 5,
     "excluded:tham dinh": 5,
-    "excluded:giam sat thi cong": 5,
+    "excluded:giam sat thi cong": 4,
     "excluded:ve sinh cong nghiep": 3,
     "excluded:may in": 3,
     "excluded:van phong pham": 3,
     "excluded:bao tri": 3,
     "excluded:tham tra bao cao kinh te": 3,
+    "excluded:phan bon": 2,
     "excluded:kiem dinh": 2,
     "excluded:cay xanh": 2,
     "excluded:quan ly du an": 2,
@@ -319,6 +320,37 @@
     "excluded:may phat dien": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600638306",
+      "name": "Cung cấp dịch vụ sửa chữa máy siêu âm chẩn đoán màu Logiq P7",
+      "investor": "Trung tâm Y tế Vân Canh",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-equipment-service+medical-investor+laboratory-analyzer-context",
+      "matched": [
+        "may sieu am",
+        "trung tam y te",
+        "sua chua",
+        "chan doan",
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600638180",
+      "name": "Mua sắm hóa chất xét nghiệm, chương trình ngoại kiểm và hóa chất phục vụ công tác chuyên môn năm 2026, 2027 (đợt 2)",
+      "investor": "Trung tâm Y tế Krông Pa",
+      "accepted": true,
+      "score": 230,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context",
+      "matched": [
+        "hoa chat xet nghiem",
+        "trung tam y te",
+        "hoa chat",
+        "xet nghiem",
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600635494",
       "name": "Mua sắm thuốc Generic phục vụ công tác khám, chữa bệnh của Trung tâm Y tế Quy Nhơn năm 2026-2027 (Đợt 2)",
@@ -924,38 +956,31 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600613281",
-      "name": "Gói thầu số 1: vật tư y tế, công cụ, dụng cụ y tế",
-      "investor": "Trung tâm Y tế Vân Canh",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "dung cu y te",
-        "trung tam y te",
-        "vat tu"
-      ]
-    },
-    {
-      "notifyNo": "IB2600615954",
-      "name": "Mua sắm chiếu, nệm, đồ vải tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 135,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "khăn trải bàn mổ",
-        "khăn gói đồ hấp",
-        "trung tam y te",
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600638235",
+      "name": "Mua sắm phân bón (gói số 2)",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ PRÔNG",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:phan bon",
+      "matched": [
+        "phan bon"
+      ]
+    },
+    {
+      "notifyNo": "IB2600638183",
+      "name": "Mua sắm phân bón (gói số 1)",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ PRÔNG",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:phan bon",
+      "matched": [
+        "phan bon"
+      ]
+    },
     {
       "notifyNo": "IB2600637181",
       "name": "Thi công xây dựng công trình",
@@ -1380,35 +1405,12 @@
       "matched": [
         "cung cap"
       ]
-    },
-    {
-      "notifyNo": "IB2600594228",
-      "name": "Gói thầu 26TBT-G35: Cung cấp Recloser",
-      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600632942",
-      "name": "Gói thầu số 02: Mua sắm thức ăn hỗn hợp cho đàn gia súc",
-      "investor": "TRUNG TÂM GIỐNG NÔNG NGHIỆP",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1235,
-  "afterCount": 1235,
+  "beforeCount": 1237,
+  "afterCount": 1237,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

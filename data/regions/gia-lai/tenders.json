@@ -2023,7 +2023,7 @@
       "category": "Vật tư & hóa chất",
       "status": "awarded",
       "sourceStatus": "01",
-      "statusForNotify": "CNTTT",
+      "statusForNotify": "DHKQLCNT",
       "bidderCount": 3,
       "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=b3b688a7-4c35-48ec-90e6-fadddbdf1f58&notifyId=b3b688a7-4c35-48ec-90e6-fadddbdf1f58&inputResultId=6b516df8-d89e-4bc3-ae66-382ad1e311f8&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600621926&planNo=PL2600427977&pno=&step=kqlcnt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
       "winnerNames": [
@@ -2150,11 +2150,11 @@
       "id": "6d478f17-72e7-45f8-ab75-6612d654273f",
       "notifyId": "6d478f17-72e7-45f8-ab75-6612d654273f",
       "bidId": "9d499b97-8760-4229-bda5-694a7a212366",
-      "bidOpenId": "",
+      "bidOpenId": "04b9b98a-1f61-43b8-ae19-4678401f5705",
       "inputResultId": "",
       "bidForm": "DTRR",
       "processApply": "LDT",
-      "stepCode": "notify-contractor-step-1-tbmt",
+      "stepCode": "notify-contractor-step-2-kqmt",
       "notifyNo": "IB2600613768",
       "name": "Gói thầu số 3: Mua hóa chất y tế, vật tư xét nghiệm và sinh phẩm chẩn đoán in vitro",
       "regionSlug": "gia-lai",
@@ -2169,11 +2169,11 @@
       "publicDate": "2026-11-26T10:43:10.17",
       "price": 17720675646,
       "category": "Vật tư & hóa chất",
-      "status": "urgent",
-      "sourceStatus": "01",
-      "statusForNotify": "",
-      "bidderCount": 0,
-      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-1-tbmt&id=6d478f17-72e7-45f8-ab75-6612d654273f&notifyId=6d478f17-72e7-45f8-ab75-6612d654273f&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600613768&planNo=PL2600376378&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=DTRR",
+      "status": "evaluating",
+      "sourceStatus": "OPEN_BID",
+      "statusForNotify": "DXT",
+      "bidderCount": 25,
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-2-kqmt&id=6d478f17-72e7-45f8-ab75-6612d654273f&notifyId=6d478f17-72e7-45f8-ab75-6612d654273f&inputResultId=&bidOpenId=04b9b98a-1f61-43b8-ae19-4678401f5705&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600613768&planNo=PL2600376378&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=DTRR",
       "winnerNames": [],
       "winningPrice": 0,
       "decisionDate": "",
@@ -2185,7 +2185,7 @@
       "winningModels": [],
       "losingModels": [],
       "losingModelDisclosure": "",
-      "sourceBidderCount": null,
+      "sourceBidderCount": 25,
       "sourceStage": "official-public-search"
     },
     {
@@ -3111,7 +3111,7 @@
         }
       ],
       "winningModels": [
-        "MD-U56 (OPI/\nMET/\nTHC/\nMDMA/AMP/\nKET\n"
+        "MD-U56 (OPI/ MET/ THC/ MDMA/AMP/ KET"
       ],
       "losingModels": [],
       "losingModelDisclosure": "Nguồn công khai chưa công bố",
@@ -103401,7 +103401,7 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-16T03:48:30.575Z",
+  "fetchedAt": "2026-12-16T03:46:30.732Z",
   "source": "muasamcong-public-api",
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
@@ -103439,12 +103439,17 @@
     "clinicalGoodsHistoryVersion": "clinical-goods-2",
     "filterStrategy": "unified-medical-scope-v28",
     "rescueStrategy": "province-codes-plus-all-location-terms-unified-medical-scope-v28",
-    "lastMedicalRescueAt": "2026-12-16T03:48:30.575Z",
-    "lastMedicalRescueDays": 14,
-    "lastMedicalRescueCandidateCount": 758,
-    "lastMedicalRescueMedicalCount": 31,
+    "lastMedicalRescueAt": "2026-12-16T03:46:30.732Z",
+    "lastMedicalRescueDays": 30,
+    "lastMedicalRescueCandidateCount": 1624,
+    "lastMedicalRescueMedicalCount": 65,
     "lastMedicalRescueNewCount": 0,
     "lastRemovedManualTenderCount": 0,
-    "lastRemovedRejectedStoredCount": 0
+    "lastRemovedRejectedStoredCount": 0,
+    "lastLocationAuditAt": "2026-12-16T03:45:52.539Z",
+    "lastLocationAuditDays": 30,
+    "lastLocationAuditCandidateCount": 1548,
+    "lastLocationAuditMedicalCount": 52,
+    "lastLocationAuditNewCount": 0
   }
 }

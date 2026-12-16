@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-16T00:00:40.892Z",
+  "auditedAt": "2026-12-16T03:45:52.539Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 658,
+      "count": 659,
       "error": ""
     },
     {
@@ -20,7 +20,7 @@
     {
       "term": "Pleiku",
       "success": true,
-      "count": 55,
+      "count": 46,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 25,
+      "count": 26,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 22,
+      "count": 24,
       "error": ""
     },
     {
@@ -80,7 +80,7 @@
     {
       "term": "Đak Đoa",
       "success": true,
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
@@ -134,7 +134,7 @@
     {
       "term": "Krông Pa",
       "success": true,
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 112,
+      "count": 115,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 101,
+      "count": 104,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 110,
+      "count": 109,
       "error": ""
     },
     {
@@ -194,7 +194,7 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 57,
+      "count": 60,
       "error": ""
     },
     {
@@ -212,7 +212,7 @@
     {
       "term": "Vân Canh",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -271,23 +271,23 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1547,
-  "acceptedCount": 50,
-  "rejectedCount": 1497,
+  "candidateCount": 1548,
+  "acceptedCount": 52,
+  "rejectedCount": 1496,
   "rejectedReasons": {
-    "excluded:xay dung": 528,
-    "excluded:tu van": 420,
-    "insufficient-medical-context": 341,
+    "excluded:xay dung": 531,
+    "excluded:tu van": 410,
+    "insufficient-medical-context": 339,
     "excluded:sua chua": 60,
-    "excluded:xay lap": 39,
+    "excluded:xay lap": 44,
+    "excluded:cai tao": 20,
     "excluded:thuc pham": 20,
-    "excluded:cai tao": 18,
     "excluded:bao hiem": 10,
     "excluded:bao ve": 8,
     "excluded:may tinh": 7,
     "excluded:tham dinh": 5,
-    "excluded:giam sat thi cong": 5,
     "excluded:cong nghe thong tin": 4,
+    "excluded:giam sat thi cong": 4,
     "excluded:trang phuc": 4,
     "excluded:van phong pham": 3,
     "excluded:may in": 3,
@@ -296,6 +296,7 @@
     "excluded:ve sinh cong nghiep": 2,
     "excluded:cay xanh": 2,
     "excluded:quan ly du an": 2,
+    "excluded:phan bon": 2,
     "excluded:bao duong": 2,
     "excluded:thiet bi tuong lua": 1,
     "excluded:kiem dinh": 1,
@@ -763,6 +764,22 @@
       ]
     },
     {
+      "notifyNo": "IB2600638180",
+      "name": "Mua sắm hóa chất xét nghiệm, chương trình ngoại kiểm và hóa chất phục vụ công tác chuyên môn năm 2026, 2027 (đợt 2)",
+      "investor": "Trung tâm Y tế Krông Pa",
+      "accepted": true,
+      "score": 230,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context",
+      "matched": [
+        "hoa chat xet nghiem",
+        "trung tam y te",
+        "hoa chat",
+        "xet nghiem",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "IB2600633057",
       "name": "Mua sắm dụng cụ và vật tư y tế năm 2027",
       "investor": "Trung tâm Y tế Krông Pa",
@@ -903,29 +920,74 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600614097",
-      "name": "Mua vật tư y tế, hóa chất, vật tư xét nghiệm và thiết bị y tế phục vụ công tác khám chữa bệnh của Trung tâm Y tế Hoài Nhơn năm 2027 - 2028",
-      "investor": "Trung tâm Y tế Hoài Nhơn",
-      "accepted": true,
-      "score": 280,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "thiet bi y te",
-        "vat tu y te",
-        "vat tu xet nghiem",
-        "trung tam y te",
-        "hoa chat",
-        "xet nghiem",
-        "vat tu",
-        "mua",
-        "kham chua benh",
-        "chua benh"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600199116",
+      "name": "Tư vấn giám sát thi công xây dựng: Đầu tư hoàn thiện hạ tầng các cơ sở nhà đất dôi dư trên địa bàn xã Ngô Mây năm 2026.",
+      "investor": "Ủy ban nhân dân xã Ngô Mây, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600199103",
+      "name": "Toàn bộ khối lượng thi công xây dựng: Đầu tư hoàn thiện hạ tầng các cơ sở nhà đất dôi dư trên địa bàn xã Ngô Mây năm 2026.",
+      "investor": "Ủy ban nhân dân xã Ngô Mây, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "DC2600213901",
+      "name": "“Toàn bộ khối lượng thi công xây dựng và thiết bị” thuộc Công trình cải tạo, sửa chữa trụ sở làm việc số 1057 Trần Hưng Đạo, phường Quy Nhơn của Sở Công Thương",
+      "investor": "Sở Công Thương Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "cai tao",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "DC2600213780",
+      "name": "“Tư vấn Giám sát thi công” thuộc Công trình cải tạo, sửa chữa trụ sở làm việc số 1057 Trần Hưng Đạo, phường Quy Nhơn của Sở Công Thương”",
+      "investor": "Sở Công Thương Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cai tao",
+      "matched": [
+        "cai tao",
+        "sua chua",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600213741",
+      "name": "Tư vấn Quản lý dự án thuộc Công trình cải tạo, sửa chữa trụ sở làm việc số 1057 Trần Hưng Đạo, phường Quy Nhơn của Sở Công Thương",
+      "investor": "Sở Công Thương Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cai tao",
+      "matched": [
+        "cai tao",
+        "sua chua",
+        "tu van",
+        "quan ly du an"
+      ]
+    },
     {
       "notifyNo": "DC2600143715",
       "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT An Lão (nay là Trường trung học cơ sở và trung học phổ thông An Lão). Hạng mục: Sửa chữa, cải tạo dãy nhà 02 tầng 10 phòng học (dãy C); xây dựng mới nhà vệ sinh, nhà xe giáo viên, các hạng mục phụ và trang thiết bị.",
@@ -1329,72 +1391,12 @@
       "matched": [
         "van phong pham"
       ]
-    },
-    {
-      "notifyNo": "DC2600204145",
-      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600204109",
-      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600204135",
-      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600190972",
-      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600190248",
-      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1235,
-  "afterCount": 1235,
+  "beforeCount": 1237,
+  "afterCount": 1237,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
