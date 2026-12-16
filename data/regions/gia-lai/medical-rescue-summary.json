@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-16T13:17:03.823Z",
+  "rescuedAt": "2026-12-16T15:26:41.157Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 338,
+      "count": 339,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 654,
+      "count": 671,
       "error": ""
     },
     {
@@ -132,7 +132,7 @@
     {
       "name": "Địa danh Kbang",
       "success": true,
-      "count": 18,
+      "count": 17,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 115,
+      "count": 116,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 104,
+      "count": 102,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1613,
+  "candidateCount": 1628,
   "acceptedCount": 64,
-  "rejectedCount": 1549,
+  "rejectedCount": 1564,
   "rejectedReasons": {
-    "excluded:xay dung": 542,
-    "excluded:tu van": 403,
-    "insufficient-medical-context": 374,
+    "excluded:xay dung": 557,
+    "excluded:tu van": 402,
+    "insufficient-medical-context": 375,
     "excluded:sua chua": 62,
     "excluded:xay lap": 47,
     "excluded:cai tao": 20,
@@ -953,6 +953,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600639179",
+      "name": "Mua sắm xe ô tô phục vụ công tác chung",
+      "investor": "Văn phòng HĐND&UBND Xã Bình Dương",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "IB2600637656",
       "name": "Tư vấn giám sát thi công xây dựng xây lắp toàn tuyến",
       "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
@@ -1389,18 +1401,6 @@
       "reason": "excluded:xay dung",
       "matched": [
         "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600633068",
-      "name": "Mua sắm bộ điều chế, đèn phát và bộ lưu điện thay thế cho các trạm ra đa thời tiết",
-      "investor": "Trung tâm Kỹ thuật quan trắc khí tượng thủy văn",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
       ]
     }
   ],
