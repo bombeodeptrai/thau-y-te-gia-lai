@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-17T10:30:55.157Z",
+  "auditedAt": "2026-12-17T15:07:06.045Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 662,
+      "count": 651,
       "error": ""
     },
     {
@@ -20,7 +20,7 @@
     {
       "term": "Pleiku",
       "success": true,
-      "count": 45,
+      "count": 44,
       "error": ""
     },
     {
@@ -146,7 +146,7 @@
     {
       "term": "Phú Thiện",
       "success": true,
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 100,
+      "count": 99,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 52,
+      "count": 53,
       "error": ""
     },
     {
@@ -218,19 +218,19 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 23,
+      "count": 21,
       "error": ""
     },
     {
       "term": "An Lão",
       "success": true,
-      "count": 37,
+      "count": 32,
       "error": ""
     },
     {
       "term": "Hoài Ân",
       "success": true,
-      "count": 9,
+      "count": 10,
       "error": ""
     },
     {
@@ -271,19 +271,19 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1510,
+  "candidateCount": 1498,
   "acceptedCount": 48,
-  "rejectedCount": 1462,
+  "rejectedCount": 1450,
   "rejectedReasons": {
-    "excluded:xay dung": 528,
-    "excluded:tu van": 379,
-    "insufficient-medical-context": 348,
-    "excluded:sua chua": 60,
+    "excluded:xay dung": 529,
+    "excluded:tu van": 368,
+    "insufficient-medical-context": 344,
+    "excluded:sua chua": 61,
     "excluded:xay lap": 38,
     "excluded:cai tao": 22,
     "excluded:thuc pham": 19,
     "excluded:bao hiem": 9,
-    "excluded:may tinh": 7,
+    "excluded:may tinh": 8,
     "excluded:bao ve": 6,
     "excluded:giam sat thi cong": 5,
     "excluded:tham dinh": 5,
@@ -292,10 +292,10 @@
     "excluded:van phong pham": 3,
     "excluded:may in": 3,
     "excluded:bao tri": 3,
+    "excluded:tham tra bao cao kinh te": 2,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:cay xanh": 2,
     "excluded:phan bon": 2,
-    "excluded:tham tra bao cao kinh te": 2,
     "excluded:bao duong": 2,
     "excluded:thiet bi tuong lua": 1,
     "excluded:kiem dinh": 1,
@@ -929,6 +929,30 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600208629",
+      "name": "Thẩm tra Báo cáo kinh tế kỹ thuật nhiệm vụ: Mua sắm thiết bị thí nghiệm Lý, Hóa, Sinh cho ngành Sư phạm Khoa học tự nhiên - Phân hiệu Gia Lai",
+      "investor": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tham tra bao cao kinh te",
+      "matched": [
+        "tham tra bao cao kinh te"
+      ]
+    },
+    {
+      "notifyNo": "DC2600208759",
+      "name": "Kiểm toán công trinh:Thi công xây dựng thuộc công trình: Cải tạo, sửa chữa khu nhà A Phân hiệu Gia Lai Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+      "investor": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "cai tao",
+        "sua chua"
+      ]
+    },
+    {
       "notifyNo": "DC2600218682",
       "name": "Đầu tư lắp đặt hệ thống camera an ninh tại xã Ia Hrú, tỉnh Gia Lai",
       "investor": "Công an xã Ia Hrú",
@@ -1361,35 +1385,12 @@
       "matched": [
         "giam sat thi cong"
       ]
-    },
-    {
-      "notifyNo": "DC2600214544",
-      "name": "Mua lịch Công an nhân dân năm 2027",
-      "investor": "Công an tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600212617",
-      "name": "Tư vấn thẩm định E-HSMT và thẩm định kết quả lựa chọn nhà thầu",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van",
-        "tham dinh"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1235,
-  "afterCount": 1235,
+  "beforeCount": 1233,
+  "afterCount": 1233,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
