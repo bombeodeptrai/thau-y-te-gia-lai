@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-17T05:52:07.643Z",
+  "auditedAt": "2026-12-17T10:30:55.157Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 670,
+      "count": 662,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 35,
+      "count": 31,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 24,
+      "count": 23,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
     {
       "term": "Ayun Pa",
       "success": true,
-      "count": 23,
+      "count": 13,
       "error": ""
     },
     {
@@ -104,13 +104,13 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 32,
+      "count": 31,
       "error": ""
     },
     {
       "term": "Ia Grai",
       "success": true,
-      "count": 13,
+      "count": 11,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 116,
+      "count": 113,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 101,
+      "count": 100,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 109,
+      "count": 108,
       "error": ""
     },
     {
@@ -200,25 +200,25 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 84,
+      "count": 80,
       "error": ""
     },
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 49,
+      "count": 52,
       "error": ""
     },
     {
       "term": "Vân Canh",
       "success": true,
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 25,
+      "count": 23,
       "error": ""
     },
     {
@@ -271,20 +271,20 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1542,
+  "candidateCount": 1510,
   "acceptedCount": 48,
-  "rejectedCount": 1494,
+  "rejectedCount": 1462,
   "rejectedReasons": {
-    "excluded:xay dung": 531,
-    "excluded:tu van": 398,
-    "insufficient-medical-context": 349,
+    "excluded:xay dung": 528,
+    "excluded:tu van": 379,
+    "insufficient-medical-context": 348,
     "excluded:sua chua": 60,
-    "excluded:xay lap": 45,
-    "excluded:cai tao": 21,
+    "excluded:xay lap": 38,
+    "excluded:cai tao": 22,
     "excluded:thuc pham": 19,
     "excluded:bao hiem": 9,
-    "excluded:may tinh": 8,
-    "excluded:bao ve": 8,
+    "excluded:may tinh": 7,
+    "excluded:bao ve": 6,
     "excluded:giam sat thi cong": 5,
     "excluded:tham dinh": 5,
     "excluded:cong nghe thong tin": 4,
@@ -929,6 +929,47 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600218682",
+      "name": "Đầu tư lắp đặt hệ thống camera an ninh tại xã Ia Hrú, tỉnh Gia Lai",
+      "investor": "Công an xã Ia Hrú",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600212993",
+      "name": "Công in Báo Gia Lai Xuân Đinh Mùi năm 2027",
+      "investor": "BÁO VÀ PHÁT THANH, TRUYỀN HÌNH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600639477",
+      "name": "Mua sắm 01 xe ô tô 07 chỗ, 2 cầu phục vụ công tác chung của Hội LHPN tỉnh Gia Lai",
+      "investor": "HỘI LIÊN HIỆP PHỤ NỮ TỈNH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "DC2600217219",
+      "name": "Mua bàn ghế phục vụ học sinh ăn bán trú Trường Tiểu học Võ Thị Sáu",
+      "investor": "BAN QUẢN LÝ PHƯỜNG AN KHÊ, TỈNH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua"
+      ]
+    },
+    {
       "notifyNo": "DC2600209528",
       "name": "Tư vấn lập thiết kế bản vẽ thi công - dự toán",
       "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
@@ -1343,62 +1384,12 @@
         "tu van",
         "tham dinh"
       ]
-    },
-    {
-      "notifyNo": "DC2600212596",
-      "name": "Tư vấn lập E- HSMT và đánh giá E-HSDT gói thầu mua sắm thiết bị, phần mềm",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van",
-        "lap e hsmt",
-        "danh gia e hsdt"
-      ]
-    },
-    {
-      "notifyNo": "DC2600199116",
-      "name": "Tư vấn giám sát thi công xây dựng: Đầu tư hoàn thiện hạ tầng các cơ sở nhà đất dôi dư trên địa bàn xã Ngô Mây năm 2026.",
-      "investor": "Ủy ban nhân dân xã Ngô Mây, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600199103",
-      "name": "Toàn bộ khối lượng thi công xây dựng: Đầu tư hoàn thiện hạ tầng các cơ sở nhà đất dôi dư trên địa bàn xã Ngô Mây năm 2026.",
-      "investor": "Ủy ban nhân dân xã Ngô Mây, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600213901",
-      "name": "“Toàn bộ khối lượng thi công xây dựng và thiết bị” thuộc Công trình cải tạo, sửa chữa trụ sở làm việc số 1057 Trần Hưng Đạo, phường Quy Nhơn của Sở Công Thương",
-      "investor": "Sở Công Thương Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "cai tao",
-        "sua chua"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1238,
-  "afterCount": 1238,
+  "beforeCount": 1235,
+  "afterCount": 1235,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
