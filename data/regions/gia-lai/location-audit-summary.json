@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-16T23:04:47.888Z",
+  "auditedAt": "2026-12-17T03:45:58.835Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
@@ -20,7 +20,7 @@
     {
       "term": "Pleiku",
       "success": true,
-      "count": 46,
+      "count": 45,
       "error": ""
     },
     {
@@ -140,7 +140,7 @@
     {
       "term": "Mang Yang",
       "success": true,
-      "count": 10,
+      "count": 11,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 116,
+      "count": 118,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 110,
+      "count": 109,
       "error": ""
     },
     {
@@ -194,13 +194,13 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 61,
+      "count": 58,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 87,
+      "count": 85,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 38,
+      "count": 37,
       "error": ""
     },
     {
@@ -260,7 +260,7 @@
     {
       "term": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 14,
+      "count": 15,
       "error": ""
     },
     {
@@ -271,16 +271,16 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1551,
-  "acceptedCount": 50,
-  "rejectedCount": 1501,
+  "candidateCount": 1546,
+  "acceptedCount": 48,
+  "rejectedCount": 1498,
   "rejectedReasons": {
-    "excluded:xay dung": 536,
-    "excluded:tu van": 401,
-    "insufficient-medical-context": 347,
+    "excluded:xay dung": 534,
+    "excluded:tu van": 398,
+    "insufficient-medical-context": 350,
     "excluded:sua chua": 60,
     "excluded:xay lap": 45,
-    "excluded:cai tao": 20,
+    "excluded:cai tao": 21,
     "excluded:thuc pham": 19,
     "excluded:bao hiem": 9,
     "excluded:may tinh": 8,
@@ -292,15 +292,15 @@
     "excluded:van phong pham": 3,
     "excluded:may in": 3,
     "excluded:bao tri": 3,
-    "excluded:tham tra bao cao kinh te": 3,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:cay xanh": 2,
-    "excluded:quan ly du an": 2,
     "excluded:phan bon": 2,
+    "excluded:tham tra bao cao kinh te": 2,
     "excluded:bao duong": 2,
     "excluded:thiet bi tuong lua": 1,
     "excluded:kiem dinh": 1,
     "excluded:xang dau": 1,
+    "excluded:quan ly du an": 1,
     "excluded:in an": 1,
     "excluded:chat thai": 1,
     "excluded:waste-operations": 1,
@@ -565,21 +565,6 @@
       ]
     },
     {
-      "notifyNo": "DC2600121909",
-      "name": "Mua sắm thuốc, thiết bị, vật tư y tế bảo đảm quân y cho 135 Ban CHQS xã, phường trên địa bàn tỉnh Gia Lai",
-      "investor": "Bộ Chỉ huy Quân Sự tỉnh Gia Lai",
-      "accepted": true,
-      "score": 110,
-      "reason": "explicit-medical-title",
-      "matched": [
-        "vat tu y te",
-        "thuoc",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
       "notifyNo": "IB2600620191",
       "name": "Gói thầu số 1: Sửa chữa Thiết bị y tế năm 2026",
       "investor": "TRUNG TÂM Y TẾ PLEIKU",
@@ -604,21 +589,6 @@
         "trung tam y te",
         "hoa chat",
         "xet nghiem",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600609403",
-      "name": "Gói thầu số 1: Mua sắm Vật tư y tế giai đoạn 2027-2028 (Gồm 205 mặt hàng tương ứng 205 phần)",
-      "investor": "TRUNG TÂM Y TẾ PLEIKU",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "trung tam y te",
-        "vat tu",
         "mua",
         "mua sam"
       ]
@@ -925,9 +895,96 @@
         "mua",
         "mua sam"
       ]
+    },
+    {
+      "notifyNo": "IB2600618979",
+      "name": "Gói thầu số 1: Mua sắm vật tư y tế, công cụ và dụng cụ",
+      "investor": "Trung tâm Y tế Tuy Phước",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "trung tam y te",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600638306",
+      "name": "Cung cấp dịch vụ sửa chữa máy siêu âm chẩn đoán màu Logiq P7",
+      "investor": "Trung tâm Y tế Vân Canh",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-equipment-service+medical-investor+laboratory-analyzer-context",
+      "matched": [
+        "may sieu am",
+        "trung tam y te",
+        "sua chua",
+        "chan doan",
+        "cung cap"
+      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600209528",
+      "name": "Tư vấn lập thiết kế bản vẽ thi công - dự toán",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600211054",
+      "name": "Đầu tư lắp đặt hệ thống camera an ninh tại xã Ia Mơ, tỉnh Gia Lai",
+      "investor": "CÔNG AN XÃ IA MƠ",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600217111",
+      "name": "Mua sắm thiết bị phục vụ công tác dạy và học Trường PTDTNT THPT số 1 tỉnh Gia Lai năm 2026",
+      "investor": "Trường PTDTNT THPT số 1 tỉnh Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600638781",
+      "name": "Gói thầu số 02: Mua săm 01 xe ô tô 07 chỗ, 02 cầu phục vụ công tác chung của cơ | quan Hội Cựu chiến binh tỉnh Gia Lai",
+      "investor": "Hội cựu chiến binh tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "DC2600216945",
+      "name": "Cung cấp chương trình ngoại kiểm năm 2027 tại Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "accepted": false,
+      "score": 35,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "benh vien",
+        "da khoa",
+        "cung cap"
+      ]
+    },
     {
       "notifyNo": "DC2600196039",
       "name": "Tư vấn lập Nhiệm vụ điều chỉnh tổng thể Quy hoạch chi tiết tỷ lệ 1/500 Khu đô thị mới Nhơn Bình, phường Quy Nhơn Đông",
@@ -1335,72 +1392,6 @@
         "xay dung",
         "cai tao",
         "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600213780",
-      "name": "“Tư vấn Giám sát thi công” thuộc Công trình cải tạo, sửa chữa trụ sở làm việc số 1057 Trần Hưng Đạo, phường Quy Nhơn của Sở Công Thương”",
-      "investor": "Sở Công Thương Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cai tao",
-      "matched": [
-        "cai tao",
-        "sua chua",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600213741",
-      "name": "Tư vấn Quản lý dự án thuộc Công trình cải tạo, sửa chữa trụ sở làm việc số 1057 Trần Hưng Đạo, phường Quy Nhơn của Sở Công Thương",
-      "investor": "Sở Công Thương Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cai tao",
-      "matched": [
-        "cai tao",
-        "sua chua",
-        "tu van",
-        "quan ly du an"
-      ]
-    },
-    {
-      "notifyNo": "DC2600143715",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT An Lão (nay là Trường trung học cơ sở và trung học phổ thông An Lão). Hạng mục: Sửa chữa, cải tạo dãy nhà 02 tầng 10 phòng học (dãy C); xây dựng mới nhà vệ sinh, nhà xe giáo viên, các hạng mục phụ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "cai tao",
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600127886",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT Số 2 Tuy Phước, hạng mục: Sửa chữa, cải tạo nhà lớp học 02 tầng (dãy A, B); xây dựng mới các hạng mục phụ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "cai tao",
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600174195",
-      "name": "“Mua sắm máy photocopy siêu tốc năm 2026”",
-      "investor": "Thi hành án dân sự tỉnh Gia Lai",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
       ]
     }
   ],
