@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-17T00:49:17.362Z",
+  "rescuedAt": "2026-12-17T01:39:31.526Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 194,
+      "count": 195,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 340,
+      "count": 342,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 53,
+      "count": 55,
       "error": ""
     },
     {
@@ -270,7 +270,7 @@
     {
       "name": "Địa danh Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
@@ -281,12 +281,12 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 778,
+  "candidateCount": 782,
   "acceptedCount": 43,
-  "rejectedCount": 735,
+  "rejectedCount": 739,
   "rejectedReasons": {
-    "excluded:xay dung": 306,
-    "insufficient-medical-context": 194,
+    "excluded:xay dung": 308,
+    "insufficient-medical-context": 196,
     "excluded:tu van": 136,
     "excluded:sua chua": 29,
     "excluded:xay lap": 23,
@@ -917,6 +917,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600638781",
+      "name": "Gói thầu số 02: Mua săm 01 xe ô tô 07 chỗ, 02 cầu phục vụ công tác chung của cơ | quan Hội Cựu chiến binh tỉnh Gia Lai",
+      "investor": "Hội cựu chiến binh tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "IB2600639179",
       "name": "Mua sắm xe ô tô phục vụ công tác chung",
       "investor": "Văn phòng HĐND&UBND Xã Bình Dương",
@@ -1354,17 +1366,6 @@
       "matched": [
         "bao ve",
         "cay xanh"
-      ]
-    },
-    {
-      "notifyNo": "IB2600632648",
-      "name": "Thi công xây dựng công trình + thiết bị",
-      "investor": "TRUNG TÂM DỊCH VỤ SỰ NGHIỆP CÔNG XÃ MANG YANG",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
       ]
     }
   ],
