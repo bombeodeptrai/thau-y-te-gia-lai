@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-18T01:15:26.107Z",
+  "auditedAt": "2026-12-18T05:21:50.651Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 651,
+      "count": 641,
       "error": ""
     },
     {
@@ -20,7 +20,7 @@
     {
       "term": "Pleiku",
       "success": true,
-      "count": 44,
+      "count": 45,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 23,
+      "count": 24,
       "error": ""
     },
     {
@@ -80,7 +80,7 @@
     {
       "term": "Đak Đoa",
       "success": true,
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
@@ -104,13 +104,13 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 32,
+      "count": 31,
       "error": ""
     },
     {
       "term": "Ia Grai",
       "success": true,
-      "count": 11,
+      "count": 10,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 109,
+      "count": 111,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 108,
+      "count": 121,
       "error": ""
     },
     {
@@ -200,13 +200,13 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 77,
+      "count": 76,
       "error": ""
     },
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 53,
+      "count": 57,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 28,
+      "count": 29,
       "error": ""
     },
     {
@@ -271,25 +271,25 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1486,
+  "candidateCount": 1494,
   "acceptedCount": 48,
-  "rejectedCount": 1438,
+  "rejectedCount": 1446,
   "rejectedReasons": {
-    "excluded:xay dung": 524,
-    "excluded:tu van": 363,
+    "excluded:xay dung": 532,
+    "excluded:tu van": 361,
     "insufficient-medical-context": 344,
     "excluded:sua chua": 60,
     "excluded:xay lap": 37,
     "excluded:cai tao": 22,
     "excluded:thuc pham": 19,
-    "excluded:bao hiem": 9,
+    "excluded:bao hiem": 10,
     "excluded:may tinh": 8,
+    "excluded:bao ve": 6,
     "excluded:giam sat thi cong": 5,
     "excluded:tham dinh": 5,
-    "excluded:bao ve": 5,
+    "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
     "excluded:trang phuc": 4,
-    "excluded:van phong pham": 3,
     "excluded:may in": 3,
     "excluded:bao tri": 3,
     "excluded:bao duong": 3,
@@ -300,7 +300,6 @@
     "excluded:thiet bi tuong lua": 1,
     "excluded:kiem dinh": 1,
     "excluded:xang dau": 1,
-    "excluded:quan ly du an": 1,
     "excluded:in an": 1,
     "excluded:chat thai": 1,
     "excluded:waste-operations": 1,
@@ -551,17 +550,22 @@
       ]
     },
     {
-      "notifyNo": "IB2600613795",
-      "name": "Mua sắm Que test nhanh ma túy 6 chân phục vụ Chương trình MTQG phòng, chống ma túy năm 2026 khu vực phía Tây tỉnh Gia Lai",
+      "notifyNo": "IB2600633694",
+      "name": "Mua sắm vật tư y tế, hoá chất, thiết bị y tế phục vụ công tác khám, chữa bệnh năm 2027 của bệnh viện tâm thần kinh Pleiku",
       "investor": "BỆNH VIỆN TÂM THẦN KINH PLEIKU",
       "accepted": true,
-      "score": 135,
-      "reason": "explicit-medical-title+medical-investor",
+      "score": 220,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle",
       "matched": [
-        "test nhanh",
+        "thiet bi y te",
+        "vat tu y te",
         "benh vien",
+        "hoa chat",
+        "vat tu",
         "mua",
-        "mua sam"
+        "mua sam",
+        "kham chua benh",
+        "chua benh"
       ]
     },
     {
@@ -928,6 +932,39 @@
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600640387",
+      "name": "Tư vấn lập các tài liệu chính sách an toàn môi trường và xã hội",
+      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600215777",
+      "name": "Mua sắm văn phòng phẩm năm 2026-2027 của Bệnh viện Đa khoa Gia Lai",
+      "investor": "Bệnh viện Đa khoa Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:van phong pham",
+      "matched": [
+        "van phong pham"
+      ]
+    },
+    {
+      "notifyNo": "IB2600632897",
+      "name": "Gói thầu số 3: Mua sắm, trang bị bổ sung thiết bị mạng nội bộ; bổ sung thiết bị lưu trữ, sao lưu dữ liệu, phần mềm và các thiết bị công nghệ thông tin phục vụ hoạt động chuyên môn; Mua sắm bổ sung trang thiết bị phục vụ hệ thống họp trực tuyến",
+      "investor": "Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cong nghe thong tin",
+      "matched": [
+        "cong nghe thong tin"
+      ]
+    },
     {
       "notifyNo": "DC2600208819",
       "name": "Tư vấn thẩm tra an toàn giao thông trước khi đưa vào sử dụng",
@@ -1354,43 +1391,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "DC2600211676",
-      "name": "Tư vấn Đo đạc chỉnh lý bản đồ địa chính phục vụ công tác bồi thường, GPMB Hợp phần I",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600211921",
-      "name": "Tư vấn kiểm tra,nghiệm thu đo đạc chỉnh lý bản đồ địa chính phục vụ công tác bồi thường, GPMB Hợp phần I",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600211577",
-      "name": "Rà phá bom mìn, vật nổ Hợp phần I",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1233,
-  "afterCount": 1233,
+  "beforeCount": 1232,
+  "afterCount": 1232,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
