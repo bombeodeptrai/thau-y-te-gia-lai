@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-18T10:02:36.874Z",
+  "rescuedAt": "2026-12-18T16:32:06.817Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,25 +12,25 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 321,
+      "count": 316,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 637,
+      "count": 620,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 29,
+      "count": 28,
       "error": ""
     },
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 44,
+      "count": 43,
       "error": ""
     },
     {
@@ -90,7 +90,7 @@
     {
       "name": "Địa danh Đak Đoa",
       "success": true,
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -132,13 +132,13 @@
     {
       "name": "Địa danh Kbang",
       "success": true,
-      "count": 17,
+      "count": 15,
       "error": ""
     },
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 110,
+      "count": 109,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 98,
+      "count": 97,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 126,
+      "count": 125,
       "error": ""
     },
     {
@@ -204,13 +204,13 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 58,
+      "count": 57,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 69,
+      "count": 68,
       "error": ""
     },
     {
@@ -222,25 +222,25 @@
     {
       "name": "Địa danh Vân Canh",
       "success": true,
-      "count": 7,
+      "count": 6,
       "error": ""
     },
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 21,
+      "count": 18,
       "error": ""
     },
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 29,
+      "count": 28,
       "error": ""
     },
     {
       "name": "Địa danh Hoài Ân",
       "success": true,
-      "count": 11,
+      "count": 10,
       "error": ""
     },
     {
@@ -281,16 +281,16 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1578,
+  "candidateCount": 1555,
   "acceptedCount": 62,
-  "rejectedCount": 1516,
+  "rejectedCount": 1493,
   "rejectedReasons": {
-    "excluded:xay dung": 560,
-    "insufficient-medical-context": 378,
-    "excluded:tu van": 360,
-    "excluded:sua chua": 59,
+    "excluded:xay dung": 548,
+    "insufficient-medical-context": 379,
+    "excluded:tu van": 351,
+    "excluded:sua chua": 57,
     "excluded:xay lap": 42,
-    "excluded:cai tao": 22,
+    "excluded:cai tao": 21,
     "excluded:thuc pham": 19,
     "excluded:bao hiem": 11,
     "excluded:may tinh": 8,
@@ -956,6 +956,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600639259",
+      "name": "Mua sắm thiết bị và nâng cấp, bổ sung tính năng phần mềm, website",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "IB2600635895",
       "name": "Gói thầu thi công xây dựng công trình",
       "investor": "Ban Quản lý dự án Đầu tư xây dựng và Phát triển quỹ đất phường Quy Nhơn Tây",
@@ -1392,17 +1404,6 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "IB2600634782",
-      "name": "Thuê phần mềm CNTT (HIS, EMR, PACS)",
-      "investor": "Trung tâm Y tế Chư Pưh",
-      "accepted": false,
-      "score": 35,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "trung tam y te"
-      ]
     }
   ],
   "removedManualCount": 0,

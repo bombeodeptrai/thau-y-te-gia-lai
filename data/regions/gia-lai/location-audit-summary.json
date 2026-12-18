@@ -1,26 +1,26 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-18T10:01:49.735Z",
+  "auditedAt": "2026-12-18T16:31:28.655Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 637,
+      "count": 620,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 29,
+      "count": 28,
       "error": ""
     },
     {
       "term": "Pleiku",
       "success": true,
-      "count": 44,
+      "count": 43,
       "error": ""
     },
     {
@@ -80,7 +80,7 @@
     {
       "term": "Đak Đoa",
       "success": true,
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -122,13 +122,13 @@
     {
       "term": "Kbang",
       "success": true,
-      "count": 17,
+      "count": 15,
       "error": ""
     },
     {
       "term": "Kông Chro",
       "success": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 110,
+      "count": 109,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 98,
+      "count": 97,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 126,
+      "count": 125,
       "error": ""
     },
     {
@@ -194,13 +194,13 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 58,
+      "count": 57,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 69,
+      "count": 68,
       "error": ""
     },
     {
@@ -212,25 +212,25 @@
     {
       "term": "Vân Canh",
       "success": true,
-      "count": 7,
+      "count": 6,
       "error": ""
     },
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 21,
+      "count": 18,
       "error": ""
     },
     {
       "term": "An Lão",
       "success": true,
-      "count": 29,
+      "count": 28,
       "error": ""
     },
     {
       "term": "Hoài Ân",
       "success": true,
-      "count": 11,
+      "count": 10,
       "error": ""
     },
     {
@@ -271,16 +271,16 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1506,
+  "candidateCount": 1483,
   "acceptedCount": 48,
-  "rejectedCount": 1458,
+  "rejectedCount": 1435,
   "rejectedReasons": {
-    "excluded:xay dung": 543,
-    "excluded:tu van": 359,
-    "insufficient-medical-context": 349,
-    "excluded:sua chua": 57,
+    "excluded:xay dung": 531,
+    "insufficient-medical-context": 350,
+    "excluded:tu van": 350,
+    "excluded:sua chua": 55,
     "excluded:xay lap": 40,
-    "excluded:cai tao": 22,
+    "excluded:cai tao": 21,
     "excluded:thuc pham": 19,
     "excluded:bao hiem": 10,
     "excluded:may tinh": 8,
@@ -928,6 +928,29 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600639259",
+      "name": "Mua sắm thiết bị và nâng cấp, bổ sung tính năng phần mềm, website",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "DC2600219278",
+      "name": "Thi công sửa chữa trụ sở làm việc",
+      "investor": "Ngân hàng Hợp tác xã Việt Nam chi nhánh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:sua chua",
+      "matched": [
+        "sua chua"
+      ]
+    },
+    {
       "notifyNo": "DC2600216984",
       "name": "Tư vấn lập E-HSMT và đánh giá E-HSDT. Dự án: Trường THPT Số 2 Phan Bội Châu, hạng mục: Xây mới nhà học 04 tầng, 18 phòng học, 03 phòng học bộ môn; các hạng mục phụ và trang thiết bị.",
       "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
@@ -1359,30 +1382,6 @@
         "xay dung",
         "tu van",
         "tham dinh"
-      ]
-    },
-    {
-      "notifyNo": "DC2600190729",
-      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600200514",
-      "name": "Tư vấn lập lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
       ]
     }
   ],
