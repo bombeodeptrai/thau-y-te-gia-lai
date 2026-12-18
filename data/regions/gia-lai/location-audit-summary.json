@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-17T20:36:27.618Z",
+  "auditedAt": "2026-12-18T01:15:26.107Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
@@ -104,7 +104,7 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 31,
+      "count": 32,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 113,
+      "count": 109,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 99,
+      "count": 97,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 80,
+      "count": 77,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 32,
+      "count": 28,
       "error": ""
     },
     {
@@ -271,32 +271,32 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1498,
+  "candidateCount": 1486,
   "acceptedCount": 48,
-  "rejectedCount": 1450,
+  "rejectedCount": 1438,
   "rejectedReasons": {
-    "excluded:xay dung": 529,
-    "excluded:tu van": 368,
+    "excluded:xay dung": 524,
+    "excluded:tu van": 363,
     "insufficient-medical-context": 344,
-    "excluded:sua chua": 61,
-    "excluded:xay lap": 38,
+    "excluded:sua chua": 60,
+    "excluded:xay lap": 37,
     "excluded:cai tao": 22,
     "excluded:thuc pham": 19,
     "excluded:bao hiem": 9,
     "excluded:may tinh": 8,
-    "excluded:bao ve": 6,
     "excluded:giam sat thi cong": 5,
     "excluded:tham dinh": 5,
+    "excluded:bao ve": 5,
     "excluded:cong nghe thong tin": 4,
     "excluded:trang phuc": 4,
     "excluded:van phong pham": 3,
     "excluded:may in": 3,
     "excluded:bao tri": 3,
+    "excluded:bao duong": 3,
     "excluded:tham tra bao cao kinh te": 2,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:cay xanh": 2,
     "excluded:phan bon": 2,
-    "excluded:bao duong": 2,
     "excluded:thiet bi tuong lua": 1,
     "excluded:kiem dinh": 1,
     "excluded:xang dau": 1,
@@ -929,6 +929,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600208819",
+      "name": "Tư vấn thẩm tra an toàn giao thông trước khi đưa vào sử dụng",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
       "notifyNo": "DC2600208629",
       "name": "Thẩm tra Báo cáo kinh tế kỹ thuật nhiệm vụ: Mua sắm thiết bị thí nghiệm Lý, Hóa, Sinh cho ngành Sư phạm Khoa học tự nhiên - Phân hiệu Gia Lai",
       "investor": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
@@ -1374,17 +1385,6 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "DC2600212098",
-      "name": "Giám sát thi công rà phá bom mìn, vật nổ Hợp phần I",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:giam sat thi cong",
-      "matched": [
-        "giam sat thi cong"
-      ]
     }
   ],
   "removedManualCount": 0,
