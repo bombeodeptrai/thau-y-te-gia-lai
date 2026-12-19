@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-19T01:03:32.056Z",
+  "rescuedAt": "2026-12-19T01:36:12.679Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,7 +12,7 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 125,
+      "count": 126,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 47,
+      "count": 48,
       "error": ""
     },
     {
@@ -281,12 +281,12 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 719,
+  "candidateCount": 720,
   "acceptedCount": 39,
-  "rejectedCount": 680,
+  "rejectedCount": 681,
   "rejectedReasons": {
     "excluded:xay dung": 257,
-    "insufficient-medical-context": 196,
+    "insufficient-medical-context": 197,
     "excluded:tu van": 128,
     "excluded:sua chua": 27,
     "excluded:xay lap": 26,
@@ -893,6 +893,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600619141",
+      "name": "Thuê dịch vụ sử dụng phần mềm quản lý bệnh viện, phần mềm quản lý bệnh án điện tử, phần mềm quản lý chẩn đoán hình ảnh",
+      "investor": "Trung tâm Y tế Tây Sơn",
+      "accepted": false,
+      "score": 90,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "trung tam y te",
+        "chan doan"
+      ]
+    },
+    {
       "notifyNo": "IB2600639259",
       "name": "Mua sắm thiết bị và nâng cấp, bổ sung tính năng phần mềm, website",
       "investor": "Sở Nội vụ tỉnh Gia Lai",
@@ -1332,15 +1344,6 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600634486",
-      "name": "Thuê dịch vụ chỉnh lý tài liệu nền giấy năm 2026",
-      "investor": "Thuế tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
