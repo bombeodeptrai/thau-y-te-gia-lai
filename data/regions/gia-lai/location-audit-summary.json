@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-19T09:45:45.825Z",
+  "auditedAt": "2026-12-19T14:10:18.013Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 613,
+      "count": 607,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 87,
+      "count": 79,
       "error": ""
     },
     {
@@ -230,7 +230,7 @@
     {
       "term": "Hoài Ân",
       "success": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
@@ -271,24 +271,24 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1433,
+  "candidateCount": 1418,
   "acceptedCount": 47,
-  "rejectedCount": 1386,
+  "rejectedCount": 1371,
   "rejectedReasons": {
     "excluded:xay dung": 511,
-    "insufficient-medical-context": 349,
-    "excluded:tu van": 338,
+    "insufficient-medical-context": 345,
+    "excluded:tu van": 336,
     "excluded:sua chua": 52,
     "excluded:xay lap": 40,
     "excluded:cai tao": 20,
-    "excluded:thuc pham": 11,
     "excluded:bao hiem": 10,
     "excluded:may tinh": 8,
     "excluded:giam sat thi cong": 6,
-    "excluded:tham dinh": 5,
     "excluded:bao ve": 5,
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
+    "excluded:tham dinh": 4,
+    "excluded:thuc pham": 3,
     "excluded:trang phuc": 3,
     "excluded:tham tra bao cao kinh te": 2,
     "excluded:ve sinh cong nghiep": 2,
@@ -1386,8 +1386,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1232,
-  "afterCount": 1232,
+  "beforeCount": 1231,
+  "afterCount": 1231,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
