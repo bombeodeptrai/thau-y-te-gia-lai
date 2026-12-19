@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-19T14:10:18.013Z",
+  "auditedAt": "2026-12-19T18:45:30.925Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 607,
+      "count": 606,
       "error": ""
     },
     {
@@ -146,7 +146,7 @@
     {
       "term": "Phú Thiện",
       "success": true,
-      "count": 7,
+      "count": 6,
       "error": ""
     },
     {
@@ -271,20 +271,20 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1418,
+  "candidateCount": 1417,
   "acceptedCount": 47,
-  "rejectedCount": 1371,
+  "rejectedCount": 1370,
   "rejectedReasons": {
-    "excluded:xay dung": 511,
-    "insufficient-medical-context": 345,
+    "excluded:xay dung": 510,
+    "insufficient-medical-context": 344,
     "excluded:tu van": 336,
     "excluded:sua chua": 52,
     "excluded:xay lap": 40,
     "excluded:cai tao": 20,
     "excluded:bao hiem": 10,
     "excluded:may tinh": 8,
+    "excluded:bao ve": 6,
     "excluded:giam sat thi cong": 6,
-    "excluded:bao ve": 5,
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
     "excluded:tham dinh": 4,
@@ -934,6 +934,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600224742",
+      "name": "Thu gom, vận chuyển và xử lý bao bì thuốc bảo vệ thực vật trên địa bàn xã Hra năm 2026",
+      "investor": "Phòng Kinh tế xã Hra, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:bao ve",
+      "matched": [
+        "bao ve",
+        "bao ve thuc vat"
+      ]
+    },
+    {
       "notifyNo": "DC2600224420",
       "name": "gói thầu số 01:",
       "investor": "BAN QUẢN LÝ PHƯỜNG AN KHÊ, TỈNH GIA LAI",
@@ -1369,18 +1381,6 @@
       "reason": "excluded:xay dung",
       "matched": [
         "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600200493",
-      "name": "Tư vấn lập lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
       ]
     }
   ],
