@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-19T05:11:55.853Z",
+  "rescuedAt": "2026-12-19T09:46:26.231Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 317,
+      "count": 315,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 620,
+      "count": 613,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 24,
+      "count": 25,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 108,
+      "count": 107,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 96,
+      "count": 87,
       "error": ""
     },
     {
@@ -204,13 +204,13 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 55,
+      "count": 53,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 64,
+      "count": 66,
       "error": ""
     },
     {
@@ -228,13 +228,13 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 17,
+      "count": 16,
       "error": ""
     },
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 28,
+      "count": 21,
       "error": ""
     },
     {
@@ -270,7 +270,7 @@
     {
       "name": "Địa danh Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 15,
+      "count": 14,
       "error": ""
     },
     {
@@ -281,18 +281,18 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1528,
-  "acceptedCount": 62,
-  "rejectedCount": 1466,
+  "candidateCount": 1504,
+  "acceptedCount": 61,
+  "rejectedCount": 1443,
   "rejectedReasons": {
-    "excluded:xay dung": 529,
-    "insufficient-medical-context": 379,
-    "excluded:tu van": 349,
+    "excluded:xay dung": 528,
+    "insufficient-medical-context": 377,
+    "excluded:tu van": 339,
     "excluded:sua chua": 54,
     "excluded:xay lap": 42,
-    "excluded:cai tao": 21,
-    "excluded:thuc pham": 19,
+    "excluded:cai tao": 20,
     "excluded:bao hiem": 11,
+    "excluded:thuc pham": 11,
     "excluded:may tinh": 8,
     "excluded:bao ve": 7,
     "excluded:cong nghe thong tin": 6,
@@ -300,12 +300,12 @@
     "excluded:tham dinh": 5,
     "excluded:van phong pham": 4,
     "excluded:trang phuc": 3,
-    "excluded:bao duong": 3,
     "excluded:phan bon": 2,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:may in": 2,
     "excluded:tham tra bao cao kinh te": 2,
     "excluded:cay xanh": 2,
+    "excluded:bao duong": 2,
     "excluded:suat an": 1,
     "excluded:thiet bi tuong lua": 1,
     "excluded:cap dien": 1,
@@ -956,6 +956,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600632289",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường Trung học phổ thông chuyên Lê Quý Đôn, hạng mục: sửa chữa dãy nhà học A, B, D, E; nhà đa năng;nhà xe giáo viên.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
       "notifyNo": "IB2600635784",
       "name": "Thuê phần mềm Quản lý Bệnh viện (HIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (PACS)",
       "investor": "Trung tâm Y tế Chư Sê",
@@ -1396,17 +1408,6 @@
       "matched": [
         "mua",
         "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600610863",
-      "name": "Gói thầu số 3: Thi công xây dựng",
-      "investor": "Khu Quản lý đường bộ III",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
       ]
     }
   ],

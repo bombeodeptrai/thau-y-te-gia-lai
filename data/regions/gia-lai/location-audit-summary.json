@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-19T05:11:19.669Z",
+  "auditedAt": "2026-12-19T09:45:45.825Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 620,
+      "count": 613,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 24,
+      "count": 25,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 108,
+      "count": 107,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 96,
+      "count": 87,
       "error": ""
     },
     {
@@ -194,13 +194,13 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 55,
+      "count": 53,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 64,
+      "count": 66,
       "error": ""
     },
     {
@@ -218,13 +218,13 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 17,
+      "count": 16,
       "error": ""
     },
     {
       "term": "An Lão",
       "success": true,
-      "count": 28,
+      "count": 21,
       "error": ""
     },
     {
@@ -260,7 +260,7 @@
     {
       "term": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 15,
+      "count": 14,
       "error": ""
     },
     {
@@ -271,17 +271,17 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1457,
-  "acceptedCount": 48,
-  "rejectedCount": 1409,
+  "candidateCount": 1433,
+  "acceptedCount": 47,
+  "rejectedCount": 1386,
   "rejectedReasons": {
-    "excluded:xay dung": 512,
-    "insufficient-medical-context": 351,
-    "excluded:tu van": 348,
+    "excluded:xay dung": 511,
+    "insufficient-medical-context": 349,
+    "excluded:tu van": 338,
     "excluded:sua chua": 52,
     "excluded:xay lap": 40,
-    "excluded:cai tao": 21,
-    "excluded:thuc pham": 19,
+    "excluded:cai tao": 20,
+    "excluded:thuc pham": 11,
     "excluded:bao hiem": 10,
     "excluded:may tinh": 8,
     "excluded:giam sat thi cong": 6,
@@ -290,12 +290,12 @@
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
     "excluded:trang phuc": 3,
-    "excluded:bao duong": 3,
     "excluded:tham tra bao cao kinh te": 2,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:may in": 2,
     "excluded:cay xanh": 2,
     "excluded:phan bon": 2,
+    "excluded:bao duong": 2,
     "excluded:thiet bi tuong lua": 1,
     "excluded:kiem dinh": 1,
     "excluded:bao tri": 1,
@@ -528,20 +528,6 @@
         "chan doan",
         "mua",
         "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "DC2600144324",
-      "name": "Dịch vụ sửa chữa bao gồm thay thế linh kiện 01 máy thở Savina 300",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": true,
-      "score": 225,
-      "reason": "explicit-medical-title+medical-equipment-service+medical-investor",
-      "matched": [
-        "may tho",
-        "benh vien",
-        "da khoa",
-        "sua chua"
       ]
     },
     {
@@ -924,9 +910,61 @@
         "chan doan",
         "cung cap"
       ]
+    },
+    {
+      "notifyNo": "IB2600613074",
+      "name": "Gói thầu số 2: Mua sắm vật tư xét nghiệm, hóa chất, sinh phẩm chẩn đoán invitro",
+      "investor": "Trung tâm Y tế Vân Canh",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "vat tu xet nghiem",
+        "sinh pham chan doan",
+        "trung tam y te",
+        "hoa chat",
+        "sinh pham",
+        "xet nghiem",
+        "chan doan",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600224420",
+      "name": "gói thầu số 01:",
+      "investor": "BAN QUẢN LÝ PHƯỜNG AN KHÊ, TỈNH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600632289",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường Trung học phổ thông chuyên Lê Quý Đôn, hạng mục: sửa chữa dãy nhà học A, B, D, E; nhà đa năng;nhà xe giáo viên.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "DC2600212309",
+      "name": "Cung cấp máy Photocopy và xe đẩy khay cơm",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
     {
       "notifyNo": "IB2600639259",
       "name": "Mua sắm thiết bị và nâng cấp, bổ sung tính năng phần mềm, website",
@@ -1343,45 +1381,6 @@
       "matched": [
         "xay dung",
         "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600201461",
-      "name": "Tư vấn thẩm định hồ sơ yêu cầu và kết quả lựa chọn nhà thầu gói thầu thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "tham dinh"
-      ]
-    },
-    {
-      "notifyNo": "DC2600199135",
-      "name": "Tư vấn thẩm định hồ sơ yêu cầu và kết quả lựa chọn nhà thầu gói thầu thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "tham dinh"
-      ]
-    },
-    {
-      "notifyNo": "DC2600201477",
-      "name": "Tư vấn thẩm định hồ sơ yêu cầu và kết quả lựa chọn nhà thầu gói thầu thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "tham dinh"
       ]
     }
   ],
