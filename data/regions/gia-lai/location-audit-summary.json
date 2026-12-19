@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-19T01:15:22.234Z",
+  "auditedAt": "2026-12-19T05:11:19.669Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
@@ -20,7 +20,7 @@
     {
       "term": "Pleiku",
       "success": true,
-      "count": 43,
+      "count": 39,
       "error": ""
     },
     {
@@ -62,13 +62,13 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 23,
+      "count": 21,
       "error": ""
     },
     {
       "term": "Chư Sê",
       "success": true,
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 109,
+      "count": 108,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 97,
+      "count": 96,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 125,
+      "count": 116,
       "error": ""
     },
     {
@@ -188,25 +188,25 @@
     {
       "term": "Tuy Phước",
       "success": true,
-      "count": 76,
+      "count": 74,
       "error": ""
     },
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 57,
+      "count": 55,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 65,
+      "count": 64,
       "error": ""
     },
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 67,
+      "count": 68,
       "error": ""
     },
     {
@@ -218,7 +218,7 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 18,
+      "count": 17,
       "error": ""
     },
     {
@@ -271,14 +271,14 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1478,
+  "candidateCount": 1457,
   "acceptedCount": 48,
-  "rejectedCount": 1430,
+  "rejectedCount": 1409,
   "rejectedReasons": {
-    "excluded:xay dung": 528,
-    "excluded:tu van": 350,
-    "insufficient-medical-context": 348,
-    "excluded:sua chua": 55,
+    "excluded:xay dung": 512,
+    "insufficient-medical-context": 351,
+    "excluded:tu van": 348,
+    "excluded:sua chua": 52,
     "excluded:xay lap": 40,
     "excluded:cai tao": 21,
     "excluded:thuc pham": 19,
@@ -289,8 +289,7 @@
     "excluded:bao ve": 5,
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
-    "excluded:trang phuc": 4,
-    "excluded:bao tri": 3,
+    "excluded:trang phuc": 3,
     "excluded:bao duong": 3,
     "excluded:tham tra bao cao kinh te": 2,
     "excluded:ve sinh cong nghiep": 2,
@@ -299,6 +298,7 @@
     "excluded:phan bon": 2,
     "excluded:thiet bi tuong lua": 1,
     "excluded:kiem dinh": 1,
+    "excluded:bao tri": 1,
     "excluded:xang dau": 1,
     "excluded:in an": 1,
     "excluded:chat thai": 1,
