@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-19T01:36:12.679Z",
+  "rescuedAt": "2026-12-19T04:18:14.963Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 126,
+      "count": 127,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 271,
+      "count": 267,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -204,19 +204,19 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 27,
+      "count": 25,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 35,
+      "count": 36,
       "error": ""
     },
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 48,
+      "count": 47,
       "error": ""
     },
     {
@@ -281,15 +281,15 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 720,
+  "candidateCount": 715,
   "acceptedCount": 39,
-  "rejectedCount": 681,
+  "rejectedCount": 676,
   "rejectedReasons": {
-    "excluded:xay dung": 257,
-    "insufficient-medical-context": 197,
-    "excluded:tu van": 128,
+    "excluded:xay dung": 254,
+    "insufficient-medical-context": 198,
+    "excluded:tu van": 127,
     "excluded:sua chua": 27,
-    "excluded:xay lap": 26,
+    "excluded:xay lap": 24,
     "excluded:cai tao": 15,
     "excluded:bao hiem": 6,
     "excluded:van phong pham": 4,
@@ -893,6 +893,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600635784",
+      "name": "Thuê phần mềm Quản lý Bệnh viện (HIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (PACS)",
+      "investor": "Trung tâm Y tế Chư Sê",
+      "accepted": false,
+      "score": 90,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "trung tam y te",
+        "chan doan"
+      ]
+    },
+    {
       "notifyNo": "IB2600619141",
       "name": "Thuê dịch vụ sử dụng phần mềm quản lý bệnh viện, phần mềm quản lý bệnh án điện tử, phần mềm quản lý chẩn đoán hình ảnh",
       "investor": "Trung tâm Y tế Tây Sơn",
@@ -1327,17 +1339,6 @@
       "notifyNo": "IB2600610863",
       "name": "Gói thầu số 3: Thi công xây dựng",
       "investor": "Khu Quản lý đường bộ III",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600631925",
-      "name": "Gói thầu số 01: Xây dựng công trình",
-      "investor": "Ban quản lý xã Phú Túc",
       "accepted": false,
       "score": -100,
       "reason": "excluded:xay dung",
