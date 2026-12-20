@@ -1,9 +1,89 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 2,
+  "bidders": [
+    {
+      "id": "45753a0f-a320-4c1a-822d-0e22259f2e2e",
+      "contractorCode": "vn4400425371",
+      "taxCode": "4400425371",
+      "contractorName": "CÔNG TY CP KHÍ CÔNG NGHIỆP TUY HÒA",
+      "status": "won",
+      "lotNo": "PP2600534904",
+      "lotName": "Khí oxy y tế dạng nén (chai 6m3)",
+      "bidPrice": 72000000,
+      "finalPrice": 72000000,
+      "winningPrice": 72000000,
+      "reason": "",
+      "submittedAt": "2026-12-15T13:54:05.558",
+      "models": [
+        "O2"
+      ]
+    },
+    {
+      "id": "90b28c1a-9a89-4881-b3f6-3055e32f38af",
+      "contractorCode": "vn4400425371",
+      "taxCode": "4400425371",
+      "contractorName": "CÔNG TY CP KHÍ CÔNG NGHIỆP TUY HÒA",
+      "status": "won",
+      "lotNo": "PP2600534905",
+      "lotName": "Vỏ bình khí Oxy 40 lít",
+      "bidPrice": 50000000,
+      "finalPrice": 50000000,
+      "winningPrice": 50000000,
+      "reason": "",
+      "submittedAt": "2026-12-15T13:54:05.558",
+      "models": [
+        "O2"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "7096f92f-fcf3-44d3-99e8-7f23368053b5",
+      "name": "Vỏ chai khí oxy 40l",
+      "model": "O2",
+      "brand": " Vỏ Chai oxy V40L",
+      "manufacturer": "Hainan Yongan trade Co., ltd",
+      "origin": "Trung Quốc",
+      "manufactureYear": "2026",
+      "specification": "Thể tích vỏ bình: V=40 lít.",
+      "unit": "Chai",
+      "quantity": 20,
+      "unitPrice": 2500000,
+      "amount": 50000000,
+      "contractorCode": "vn4400425371",
+      "winnerNames": [
+        "CÔNG TY CP KHÍ CÔNG NGHIỆP TUY HÒA"
+      ],
+      "lotNo": "",
+      "decisionNo": "518/QĐ-TTYT",
+      "decisionDate": "2026-12-15T13:54:04",
+      "resultPublishedDate": "2026-12-15T13:54:05"
+    },
+    {
+      "id": "204129ec-9f9c-47dd-b046-feb262e52f9c",
+      "name": "Khí oxygen",
+      "model": "O2",
+      "brand": "Chai oxygen V 40L",
+      "manufacturer": "Công ty CP khí Công Nghiệp Tuy Hòa",
+      "origin": "Việt Nam",
+      "manufactureYear": "2026",
+      "specification": "Thể tích  bình: V=40 lít, nén 6000 lít ( 6 m3)",
+      "unit": "chai",
+      "quantity": 800,
+      "unitPrice": 90000,
+      "amount": 72000000,
+      "contractorCode": "vn4400425371",
+      "winnerNames": [
+        "CÔNG TY CP KHÍ CÔNG NGHIỆP TUY HÒA"
+      ],
+      "lotNo": "",
+      "decisionNo": "518/QĐ-TTYT",
+      "decisionDate": "2026-12-15T13:54:04",
+      "resultPublishedDate": "2026-12-15T13:54:05"
+    }
+  ],
   "requirements": {
     "total": 2,
     "items": [
@@ -91,5 +171,5 @@
     "disclosure": "public-structured-hsmt"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-14T07:23:32.514Z"
+  "fetchedAt": "2026-12-20T20:52:30.668Z"
 }

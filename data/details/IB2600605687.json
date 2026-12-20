@@ -1,40 +1,89 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 2,
   "bidders": [
     {
-      "id": "8f2e86e3-62be-439e-9053-dabafa6995f9",
+      "id": "935f88ae-4e85-4c4d-a570-041c1af59a5e",
       "contractorCode": "vn0400102091",
-      "taxCode": "",
+      "taxCode": "0400102091",
       "contractorName": "CÔNG TY CỔ PHẦN DƯỢC DANAPHA",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600472902",
       "lotName": "Haloperidol",
       "bidPrice": 10000000,
       "finalPrice": 10000000,
-      "winningPrice": 0,
+      "winningPrice": 10000000,
       "reason": "",
-      "submittedAt": "2026-11-19T09:02:08.242",
-      "models": []
+      "submittedAt": "2026-12-16T21:14:14.88",
+      "models": [
+        "Haloperidol 1,5 mg"
+      ]
     },
     {
-      "id": "cad846bc-4c74-484f-9f35-b6c120274062",
+      "id": "cc6407e7-e52c-44d2-8ea0-0216d017433d",
       "contractorCode": "vn0300483319",
-      "taxCode": "",
+      "taxCode": "0300483319",
       "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM TRUNG ƯƠNG CODUPHA",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600472903",
       "lotName": "Phenobarbital",
       "bidPrice": 189000000,
       "finalPrice": 189000000,
-      "winningPrice": 0,
+      "winningPrice": 189000000,
       "reason": "",
-      "submittedAt": "2026-11-19T09:02:07.996",
-      "models": []
+      "submittedAt": "2026-12-16T21:14:14.88",
+      "models": [
+        "Phenobarbital 0,1 g"
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "2600472903",
+      "name": "Phenobarbital 0,1 g",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "Việt Nam",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Viên",
+      "quantity": 600000,
+      "unitPrice": 315,
+      "amount": 189000000,
+      "contractorCode": "vn0300483319",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM TRUNG ƯƠNG CODUPHA"
+      ],
+      "lotNo": "PP2600472903",
+      "decisionNo": "461/QĐ-BVTTH",
+      "decisionDate": "2026-12-16T21:14:12",
+      "resultPublishedDate": "2026-12-16T21:14:14"
+    },
+    {
+      "id": "2600472902",
+      "name": "Haloperidol 1,5 mg",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "Việt Nam",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Viên",
+      "quantity": 100000,
+      "unitPrice": 100,
+      "amount": 10000000,
+      "contractorCode": "vn0400102091",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC DANAPHA "
+      ],
+      "lotNo": "PP2600472902",
+      "decisionNo": "461/QĐ-BVTTH",
+      "decisionDate": "2026-12-16T21:14:12",
+      "resultPublishedDate": "2026-12-16T21:14:14"
+    }
+  ],
   "requirements": {
     "total": 2,
     "items": [
@@ -70,5 +119,5 @@
     "disclosure": "official-captcha-required"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-14T07:14:17.805Z"
+  "fetchedAt": "2026-12-20T20:44:50.871Z"
 }

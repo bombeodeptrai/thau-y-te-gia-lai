@@ -1,9 +1,65 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 1,
+  "bidders": [
+    {
+      "id": "63b9a29f-5f51-4342-9b45-2bc548184a09",
+      "contractorCode": "vn0104927102",
+      "taxCode": "0104927102",
+      "contractorName": "Công Ty Cổ Phần COMBITECH",
+      "status": "won",
+      "lotNo": "BP2601109482",
+      "lotName": "Gói thầu số 1: Đầu dò siêu âm Linear",
+      "bidPrice": 80190000,
+      "finalPrice": 80190000,
+      "winningPrice": 80190000,
+      "reason": "",
+      "submittedAt": "2026-12-18T09:35:57.936",
+      "models": [
+        "L6-12RS"
+      ]
+    },
+    {
+      "id": "57d3efe3-6a78-47d8-9226-18e2a73124fd",
+      "contractorCode": "vn0317644606",
+      "taxCode": "0317644606",
+      "contractorName": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ TPMED",
+      "status": "lost",
+      "lotNo": "BP2601109482",
+      "lotName": "Gói thầu số 1: Đầu dò siêu âm Linear",
+      "bidPrice": 81000000,
+      "finalPrice": 81000000,
+      "winningPrice": 0,
+      "reason": "Xếp hạng thứ hai",
+      "submittedAt": "2026-12-18T09:35:57.936",
+      "models": []
+    }
+  ],
+  "items": [
+    {
+      "id": "4e76017b-e75e-4846-867a-a6cfb1ead8bc",
+      "name": "Đầu dò siêu âm Linear",
+      "model": "L6-12RS",
+      "brand": "ProbeSound",
+      "manufacturer": "ProbeSou nd Co.,\nLtd",
+      "origin": "Trung Quốc",
+      "manufactureYear": "2026",
+      "specification": "- Ứng dụng: Mạch máu, phần nhỏ, Nhi, cơ\nxƣơng khớp, lồng ngực, hƣớng dẫn can thiệp.\n- Số chấn tử: 128\n- Tần số hình ảnh B-Mode: 6.0, 8.0, 10.0, 11.0\nMHz, ≥ 4 tần số.\n- Tần số hình ảnh Harmonic: 8.0, 10.0, 12.0,\n13.0 MHz, ≥ 4 tần số\n- Tần số CFM/PDI: 4.0, 5.0, 6.0 MHz, ≥ 3 tần\nsố\n- Tần số PWD: 4.0, 4.5, 5.0 MHZ, ≥ 3 tần số\n- Góc lái tia: ≥ ± 20°\n- Hƣớng dẫn sinh thiết\n- Tƣơng thích với máy Versana Premier, hãng\nGE\n- Thời gian bảo hành ≥ 12 tháng\n- Hàng mới 100%",
+      "unit": "Cái",
+      "quantity": 1,
+      "unitPrice": 80190000,
+      "amount": 80190000,
+      "contractorCode": "vn0104927102",
+      "winnerNames": [
+        "Công Ty Cổ Phần COMBITECH"
+      ],
+      "lotNo": "",
+      "decisionNo": "548",
+      "decisionDate": "2026-12-18T09:35:57",
+      "resultPublishedDate": "2026-12-18T09:35:57"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -58,6 +114,6 @@
     "files": [],
     "disclosure": "public-structured-hsmt"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-14T07:14:20.863Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-20T20:44:49.971Z"
 }

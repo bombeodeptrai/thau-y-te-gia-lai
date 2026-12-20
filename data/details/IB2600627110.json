@@ -1,9 +1,89 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 2,
+  "bidders": [
+    {
+      "id": "9bd7bea2-12c3-4dc8-9997-62a260ae56fc",
+      "contractorCode": "vn0302375710",
+      "taxCode": "0302375710",
+      "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM VIỆT HÀ",
+      "status": "won",
+      "lotNo": "PP2600530244",
+      "lotName": "Lidocain",
+      "bidPrice": 5250000,
+      "finalPrice": 5250000,
+      "winningPrice": 5250000,
+      "reason": "",
+      "submittedAt": "2026-12-14T15:56:39.844",
+      "models": [
+        "599110011924 (VN-20499-17)"
+      ]
+    },
+    {
+      "id": "35dbb2ab-576d-48b2-bcf3-d8fb6ec8fadf",
+      "contractorCode": "vn3100137028",
+      "taxCode": "3100137028",
+      "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM QUẢNG BÌNH",
+      "status": "won",
+      "lotNo": "PP2600530245",
+      "lotName": "Natri clorid",
+      "bidPrice": 50000000,
+      "finalPrice": 50000000,
+      "winningPrice": 50000000,
+      "reason": "",
+      "submittedAt": "2026-12-14T15:56:39.844",
+      "models": [
+        "893110039623"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "8bcb9212-c35a-487b-8012-7fc48e952651",
+      "name": "Lidocain",
+      "model": "599110011924 (VN-20499-17)",
+      "brand": "Lidocain",
+      "manufacturer": "Egis Pharmaceuticals Private Limited Company",
+      "origin": "Hungary",
+      "manufactureYear": "Hạn sử dụng còn lại của thuốc trúng thầu tính đến thời điểm thuốc cung ứng cho cơ sở y tế phải bảo đảm tối thiểu 03 tháng đối với thuốc có hạn dùng từ 01 năm trở lên 1/4 hạn dùng đối với thuốc có hạn dùng dưới 01 năm",
+      "specification": "Tên hoạt chất: Lidocain: 3,8g/38g; đường dùng: Dùng ngoài; dạng bào chế: Thuốc phun mù. Nhóm 1; có GĐKLH/GPNK còn hiệu lực; hạn dùng còn lại khi giao hàng ≥ 12 tháng.",
+      "unit": "Lọ",
+      "quantity": 30,
+      "unitPrice": 175000,
+      "amount": 5250000,
+      "contractorCode": "vn0302375710",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM VIỆT HÀ"
+      ],
+      "lotNo": "",
+      "decisionNo": "287/QĐ-BVĐK",
+      "decisionDate": "2026-12-14T15:56:39",
+      "resultPublishedDate": "2026-12-14T15:56:39"
+    },
+    {
+      "id": "e92166c0-e0ae-44c3-be56-ed8ab43146fd",
+      "name": "Natri clorid",
+      "model": "893110039623",
+      "brand": "Natri clorid 0,9%",
+      "manufacturer": "Công ty cổ phần Fresenius Kabi Việt Nam  ",
+      "origin": "Việt Nam",
+      "manufactureYear": "Hạn sử dụng còn lại của thuốc trúng thầu tính đến thời điểm thuốc cung ứng cho cơ sở y tế phải bảo đảm tối thiểu 03 tháng đối với thuốc có hạn dùng từ 01 năm trở lên 1/4 hạn dùng đối với thuốc có hạn dùng dưới 01 năm",
+      "specification": "Tên hoạt chất: Natri clorid: 0,9%; 500ml; đường dùng: Tiêm truyền; dạng bào chế: Thuốc tiêm truyền. Nhóm 4; có GĐKLH/GPNK còn hiệu lực; hạn dùng còn lại khi giao hàng ≥ 12 tháng.",
+      "unit": "chai",
+      "quantity": 4000,
+      "unitPrice": 12500,
+      "amount": 50000000,
+      "contractorCode": "vn3100137028",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM QUẢNG BÌNH"
+      ],
+      "lotNo": "",
+      "decisionNo": "287/QĐ-BVĐK",
+      "decisionDate": "2026-12-14T15:56:39",
+      "resultPublishedDate": "2026-12-14T15:56:39"
+    }
+  ],
   "requirements": {
     "total": 2,
     "items": [
@@ -91,5 +171,5 @@
     "disclosure": "public-structured-hsmt"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-14T07:09:42.247Z"
+  "fetchedAt": "2026-12-20T20:42:47.338Z"
 }

@@ -1,40 +1,117 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 4,
   "bidders": [
     {
-      "id": "88de362b-14a0-49fc-a0cc-a70ee299eb55",
+      "id": "740af40c-9b68-458e-b96e-736d3bf2f0eb",
       "contractorCode": "vn3600254682",
-      "taxCode": "",
+      "taxCode": "3600254682",
       "contractorName": "CÔNG TY TNHH OXY ĐỒNG NAI",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2600715049",
       "lotName": "Gói thầu mua sắm khí y tế của Bệnh viện II Lâm Đồng năm 2026-2028",
       "bidPrice": 1638468000,
       "finalPrice": 1638468000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-10-12T09:33:05.958",
+      "reason": "Không đáp ứng tiêu chuẩn kỹ thuật",
+      "submittedAt": "2026-12-17T08:29:09.845",
       "models": []
     },
     {
-      "id": "15c1234d-e2aa-4f58-a671-e1d2fd69ab2c",
+      "id": "824f7a18-e7c2-4490-90ff-330d7a02d04d",
       "contractorCode": "vn0300422482",
-      "taxCode": "",
+      "taxCode": "0300422482",
       "contractorName": "CÔNG TY CỔ PHẦN HƠI KỸ NGHỆ QUE HÀN",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2600715049",
       "lotName": "Gói thầu mua sắm khí y tế của Bệnh viện II Lâm Đồng năm 2026-2028",
       "bidPrice": 1680580000,
       "finalPrice": 1680580000,
-      "winningPrice": 0,
+      "winningPrice": 1680580000,
       "reason": "",
-      "submittedAt": "2026-10-12T09:33:06.178",
+      "submittedAt": "2026-12-17T08:29:09.845",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "84a097b2-2a24-4c82-870a-564b773ad271",
+      "name": "Oxy khí ≥ 99,5% (Oxy loại 6m3)",
+      "model": "Oxy y tế",
+      "brand": "Sovigaz",
+      "manufacturer": "Công ty Cổ phần Hơi kỹ nghệ Que hàn",
+      "origin": "Việt Nam",
+      "manufactureYear": "từ năm 2026 trở về sau",
+      "specification": "Độ tinh khiết (hàm lượng) Oxy đạt ≥ 99,5%, chứa trong bình chuyên dụng, đạt tiêu chuẩn Oxy y tế",
+      "unit": "Bình",
+      "quantity": 1900,
+      "unitPrice": 66000,
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN HƠI KỸ NGHỆ QUE HÀN"
+      ],
+      "decisionNo": "1083/QĐ-BVIILĐ",
+      "decisionDate": "2026-12-17T08:29:08",
+      "resultPublishedDate": "2026-12-17T08:29:09"
+    },
+    {
+      "id": "10336f1c-40bf-4b4a-b9c0-0ef3ebbdea5a",
+      "name": "Khí CO2 ≥ 99,5% (chai 8kg)",
+      "model": "CO2 y tế",
+      "brand": "Sovigaz",
+      "manufacturer": "Công ty Cổ phần Hơi kỹ nghệ Que hàn",
+      "origin": "Việt Nam",
+      "manufactureYear": "từ năm 2026 trở về sau",
+      "specification": "Độ tinh khiết (hàm lượng) CO2 đạt ≥ 99,5%, chứa trong bình chuyên dụng, đạt tiêu chuẩn CO2 y tế",
+      "unit": "Kg",
+      "quantity": 1000,
+      "unitPrice": 10550,
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN HƠI KỸ NGHỆ QUE HÀN"
+      ],
+      "decisionNo": "1083/QĐ-BVIILĐ",
+      "decisionDate": "2026-12-17T08:29:08",
+      "resultPublishedDate": "2026-12-17T08:29:09"
+    },
+    {
+      "id": "7fa9da70-8fd8-4750-8c2a-355ce0d8248a",
+      "name": "Oxy khí ≥ 99,5% (Oxy loại 1,5m3)",
+      "model": "Oxy y tế",
+      "brand": "Sovigaz",
+      "manufacturer": "Công ty Cổ phần Hơi kỹ nghệ Que hàn",
+      "origin": "Việt Nam",
+      "manufactureYear": "từ năm 2026 trở về sau",
+      "specification": "Độ tinh khiết (hàm lượng) Oxy đạt ≥ 99,5%, chứa trong bình chuyên dụng, đạt tiêu chuẩn Oxy y tế.",
+      "unit": "Bình",
+      "quantity": 2100,
+      "unitPrice": 33000,
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN HƠI KỸ NGHỆ QUE HÀN"
+      ],
+      "decisionNo": "1083/QĐ-BVIILĐ",
+      "decisionDate": "2026-12-17T08:29:08",
+      "resultPublishedDate": "2026-12-17T08:29:09"
+    },
+    {
+      "id": "abe414c8-682e-43c9-8f37-07724e88dc72",
+      "name": "Oxy lỏng ≥ 99,5%",
+      "model": "Oxy y tế (dạng lỏng)",
+      "brand": "Sovigaz",
+      "manufacturer": "Công ty Cổ phần Hơi kỹ nghệ Que hàn",
+      "origin": "Việt Nam",
+      "manufactureYear": "từ năm 2026 trở về sau",
+      "specification": "Độ tinh khiết (hàm lượng) Oxy đạt ≥ 99,5%, chứa trong bồn chuyên dụng, đạt tiêu chuẩn Oxy y tế",
+      "unit": "Kg",
+      "quantity": 430000,
+      "unitPrice": 3431,
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN HƠI KỸ NGHỆ QUE HÀN"
+      ],
+      "decisionNo": "1083/QĐ-BVIILĐ",
+      "decisionDate": "2026-12-17T08:29:08",
+      "resultPublishedDate": "2026-12-17T08:29:09"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -59,6 +136,6 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-14T07:28:50.588Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-20T20:57:55.580Z"
 }

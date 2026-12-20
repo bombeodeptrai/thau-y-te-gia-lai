@@ -1,9 +1,65 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 1,
+  "bidders": [
+    {
+      "id": "4ef0dcd2-b35b-42ca-ac2e-44ff5e06a801",
+      "contractorCode": "vn0110727944",
+      "taxCode": "0110727944",
+      "contractorName": "CÔNG TY TNHH CUNG CẤP VẬT TƯ THIẾT BỊ CÔNG NGHỆ SỐ",
+      "status": "lost",
+      "lotNo": "BP2601054639",
+      "lotName": "Gói thầu số 45/2026/PTV: Dịch vụ sửa chữa máy siêu âm",
+      "bidPrice": 349500000,
+      "finalPrice": 349500000,
+      "winningPrice": 0,
+      "reason": "xếp hạng 2",
+      "submittedAt": "2026-12-15T15:53:34.568",
+      "models": []
+    },
+    {
+      "id": "c9603e91-c7df-4efa-a213-374ffca7f194",
+      "contractorCode": "vn0312836512",
+      "taxCode": "0312836512",
+      "contractorName": "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ KỸ THUẬT TÂM VIỆT",
+      "status": "won",
+      "lotNo": "BP2601054639",
+      "lotName": "Gói thầu số 45/2026/PTV: Dịch vụ sửa chữa máy siêu âm",
+      "bidPrice": 348000000,
+      "finalPrice": 348000000,
+      "winningPrice": 348000000,
+      "reason": "",
+      "submittedAt": "2026-12-15T15:53:34.568",
+      "models": [
+        "Dịch vụ sửa chữa máy siêu âm hãng Philips. - Model: Affinity 70; - Số máy: USN16F1112"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "2026102382610761",
+      "name": "Dịch vụ sửa chữa máy siêu âm hãng Philips. - Model: Affinity 70; - Số máy: USN16F1112",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 348000000,
+      "amount": 348000000,
+      "contractorCode": "vn0312836512",
+      "winnerNames": [
+        "CÔNG TY TNHH ĐẦU TƯ THƯƠNG MẠI DỊCH VỤ KỸ THUẬT TÂM VIỆT"
+      ],
+      "lotNo": "",
+      "decisionNo": "2343/QĐ-BVĐKPY",
+      "decisionDate": "2026-12-15T15:53:33",
+      "resultPublishedDate": "2026-12-15T15:53:34"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -64,6 +120,6 @@
     "files": [],
     "disclosure": "public-structured-hsmt"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-14T07:23:39.524Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-20T20:52:33.622Z"
 }
