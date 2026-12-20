@@ -1,40 +1,79 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 2,
   "bidders": [
     {
-      "id": "0ede21d1-013c-4e6c-a103-2eb9f23b6002",
+      "id": "f17d098f-b8e5-41e4-a71b-d4d0e98cf5b3",
       "contractorCode": "vn0401310979",
-      "taxCode": "",
+      "taxCode": "0401310979",
       "contractorName": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ NGUYÊN ĐÔ",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2400144629",
       "lotName": "Mua sắm trang thiết bị y tế năm 2024",
       "bidPrice": 2777300000,
       "finalPrice": 2777300000,
-      "winningPrice": 0,
+      "winningPrice": 2777300000,
       "reason": "",
-      "submittedAt": "",
+      "submittedAt": "2024-06-14T15:19:40.364",
       "models": []
     },
     {
-      "id": "710aa3fd-245e-4bfc-9f0e-88c54f139b2b",
+      "id": "500c82e9-15a8-43e0-97a1-f5a902a920d2",
       "contractorCode": "vn0105118288",
-      "taxCode": "",
+      "taxCode": "0105118288",
       "contractorName": "CÔNG TY CỔ PHẦN THIẾT BỊ Y TẾ XANH",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2400144629",
       "lotName": "Mua sắm trang thiết bị y tế năm 2024",
       "bidPrice": 2787000000,
       "finalPrice": 2787000000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "",
+      "reason": "Đánh giá theo quy trình 02",
+      "submittedAt": "2024-06-14T15:19:40.364",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "24fce23d-8e9c-4e1c-b592-1465f38c9efa",
+      "name": "Máy xét nghiệm sinh hóa máu tự động",
+      "model": "KENZA 450TX",
+      "brand": "Biolabo S.A.S.",
+      "manufacturer": "Biolabo S.A.S.",
+      "origin": "Pháp",
+      "manufactureYear": "2023 trở về sau",
+      "specification": "Máy chính: 01 cái\nBộ phụ kiện đi kèm máy chính: 01 bộ\nBộ thiết bị phụ trợ (Mua tại Việt Nam): 01 bộ (máy tính, máy in, bộ lưu điện)\nBộ hóa chất chạy thử máy: 01 bộ\n(Cấu hình và thông số chi tiết tham chiếu Bảng đáp ứng kỹ thuật đính kèm E-HSDT)",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 1180000000,
+      "winnerNames": [
+        "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ NGUYÊN ĐÔ"
+      ],
+      "decisionNo": "166/QĐ-TTYT",
+      "decisionDate": "2024-06-14T23:59:59",
+      "resultPublishedDate": "2024-06-14T15:20:09"
+    },
+    {
+      "id": "fc5fccc0-12da-4128-8ae0-005b96449101",
+      "name": "Máy siêu âm màu tổng quát - 3 đầu dò",
+      "model": "ARIETTA 65",
+      "brand": "FUJIFILM Healthcare Corporation",
+      "manufacturer": "FUJIFILM Healthcare Manufacturing Corporation Analytical System Kashiwa Factory",
+      "origin": "Nhật Bản",
+      "manufactureYear": "2023 trở về sau",
+      "specification": "- Máy chính: 01 máy\n- Các phụ kiện đi kèm máy chính: màn hình chính, màn hình phụ, phần mềm DICOM, bộ xuất tín hiệu video, bộ Doppler liên tục\n- Bộ phần mềm kèm máy: 01 bộ\n- Đầu dò Convex: C253\n- Đầu dò Linear: L442\n- Đầu dò 4D: VC35\n- Bộ thiết bị phụ trợ (Mua tại Việt Nam): 01 bộ (máy tính, máy in, UPS, bàn đặt máy tính, máy hút ẩm)\n(Cấu hình và thông số chi tiết tham chiếu Bảng đáp ứng kỹ thuật đính kèm E-HSDT)",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 1597300000,
+      "winnerNames": [
+        "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ NGUYÊN ĐÔ"
+      ],
+      "decisionNo": "166/QĐ-TTYT",
+      "decisionDate": "2024-06-14T23:59:59",
+      "resultPublishedDate": "2024-06-14T15:20:09"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -59,7 +98,7 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
+  "modelDisclosure": "winning-bidders-only",
   "sourceIdentity": {
     "notifyNo": "IB2400098153",
     "notifyId": "bcda24e2-7135-40f5-8840-3128f7636fff",
@@ -67,5 +106,5 @@
     "bidForm": "DTRR",
     "sourceStage": "official-public-search"
   },
-  "fetchedAt": "2026-08-06T08:08:02.107Z"
+  "fetchedAt": "2026-12-20T05:18:34.947Z"
 }
