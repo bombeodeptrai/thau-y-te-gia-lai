@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-20T09:45:30.583Z",
+  "auditedAt": "2026-12-20T14:33:34.696Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 583,
+      "count": 586,
       "error": ""
     },
     {
@@ -68,7 +68,7 @@
     {
       "term": "Chư Sê",
       "success": true,
-      "count": 19,
+      "count": 16,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 108,
+      "count": 109,
       "error": ""
     },
     {
@@ -275,9 +275,9 @@
   "acceptedCount": 44,
   "rejectedCount": 1335,
   "rejectedReasons": {
-    "excluded:xay dung": 496,
-    "insufficient-medical-context": 337,
-    "excluded:tu van": 329,
+    "excluded:xay dung": 494,
+    "insufficient-medical-context": 338,
+    "excluded:tu van": 330,
     "excluded:sua chua": 50,
     "excluded:xay lap": 39,
     "excluded:cai tao": 20,
@@ -925,6 +925,40 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600641926",
+      "name": "Gói thầu số 01: Tổ chức Chương trình nghệ thuật Countdown chào đón năm mới 2027 tại Quảng trường Nguyễn Tất Thành, phường Quy Nhơn",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600225224",
+      "name": "Gói TV2: Tư vấn thẩm định kết quả lựa chọn nhà thầu",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "tham dinh"
+      ]
+    },
+    {
+      "notifyNo": "DC2600225221",
+      "name": "Gói TV1: Tư vấn lập E-HSMT và đánh giá E-HSDT",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "lap e hsmt",
+        "danh gia e hsdt"
+      ]
+    },
+    {
       "notifyNo": "DC2600222896",
       "name": "Tư vấn thẩm định E-HSMT và kết quả lựa chọn nhà thầu.Dự án: Trường THPT Số 2 Phan Bội Châu, hạng mục: Xây mới nhà học 04 tầng, 18 phòng học, 03 phòng học bộ môn; các hạng mục phụ và trang thiết bị.",
       "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
@@ -1336,42 +1370,6 @@
       "score": -100,
       "reason": "excluded:tu van",
       "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600201308",
-      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600198715",
-      "name": "Tư vấn lập lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600199195",
-      "name": "Tư vấn lập lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
         "tu van"
       ]
     }

@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-20T09:46:10.926Z",
+  "rescuedAt": "2026-12-20T14:34:11.434Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 583,
+      "count": 586,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 19,
+      "count": 16,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 108,
+      "count": 109,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1448,
+  "candidateCount": 1447,
   "acceptedCount": 58,
-  "rejectedCount": 1390,
+  "rejectedCount": 1389,
   "rejectedReasons": {
-    "excluded:xay dung": 513,
+    "excluded:xay dung": 511,
     "insufficient-medical-context": 363,
-    "excluded:tu van": 330,
+    "excluded:tu van": 331,
     "excluded:sua chua": 52,
     "excluded:xay lap": 41,
     "excluded:cai tao": 20,
@@ -955,6 +955,15 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600641926",
+      "name": "Gói thầu số 01: Tổ chức Chương trình nghệ thuật Countdown chào đón năm mới 2027 tại Quảng trường Nguyễn Tất Thành, phường Quy Nhơn",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "IB2600632289",
       "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường Trung học phổ thông chuyên Lê Quý Đôn, hạng mục: sửa chữa dãy nhà học A, B, D, E; nhà đa năng;nhà xe giáo viên.",
       "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
@@ -1395,18 +1404,6 @@
       "reason": "insufficient-medical-context",
       "matched": [
         "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600633557",
-      "name": "Gói thầu số 01/MSPT/2027: Mua sắm Xe ô tô tải cabin kép 6 chỗ ngồi 2 cầu có bàn nâng hạ sức nâng 300kg",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
       ]
     }
   ],
