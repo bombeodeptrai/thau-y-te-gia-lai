@@ -1,9 +1,113 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 3,
+  "bidders": [
+    {
+      "id": "aa17bd18-3aa5-43f4-a383-44bf283d631e",
+      "contractorCode": "vn4100730085",
+      "taxCode": "4100730085",
+      "contractorName": "CÔNG TY CỔ PHẦN CÔNG NGHỆ VÀ THIẾT BỊ THẮNG LỢI",
+      "status": "won",
+      "lotNo": "PP2400008702",
+      "lotName": "Gạc Mét",
+      "bidPrice": 0,
+      "finalPrice": 0,
+      "winningPrice": 10290000,
+      "reason": "",
+      "submittedAt": "2024-01-31T16:08:50.027",
+      "models": []
+    },
+    {
+      "id": "c4eb8a32-81b3-4ba0-98f4-5c2281a50e95",
+      "contractorCode": "vn6000371421",
+      "taxCode": "6000371421",
+      "contractorName": "CÔNG TY TNHH DƯỢC PHẨM HOÀNG VŨ",
+      "status": "won",
+      "lotNo": "PP2400008703",
+      "lotName": "Ống Đặt NKQ Có Bóng Chèn các số",
+      "bidPrice": 0,
+      "finalPrice": 0,
+      "winningPrice": 11180000,
+      "reason": "",
+      "submittedAt": "2024-01-31T16:08:50.027",
+      "models": []
+    },
+    {
+      "id": "efc1928c-1624-4577-a9da-694bdd28dbf5",
+      "contractorCode": "99af3f3a-0546-4aa7-a60d-777f0043735b",
+      "taxCode": "",
+      "contractorName": "Chi nhánh Công ty Cổ phần Dược phẩm Trung ương Codupha Tây Nguyên",
+      "status": "won",
+      "lotNo": "PP2400008704",
+      "lotName": "Catheter tĩnh mạch trung tâm 720",
+      "bidPrice": 0,
+      "finalPrice": 0,
+      "winningPrice": 18732000,
+      "reason": "",
+      "submittedAt": "2024-01-31T16:08:50.027",
+      "models": []
+    }
+  ],
+  "items": [
+    {
+      "id": "47c2c16e-685d-4651-8371-b6a2bd9341e9",
+      "name": "Gạc Mét",
+      "model": "Gạc Mét",
+      "brand": "Gạc Mét",
+      "manufacturer": "Memco",
+      "origin": "Việt Nam",
+      "manufactureYear": "2023",
+      "specification": "Khổ 1,2m; không vô trùng",
+      "unit": "Mét",
+      "quantity": 2000,
+      "unitPrice": 5145,
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN CÔNG NGHỆ VÀ THIẾT BỊ THẮNG LỢI"
+      ],
+      "decisionNo": "71/QĐ-BV",
+      "decisionDate": "2024-01-29T23:59:59",
+      "resultPublishedDate": "2024-01-31T16:09:53"
+    },
+    {
+      "id": "d628fab6-c6a8-4340-be88-c375ac7ab288",
+      "name": "Catheter tĩnh mạch trung tâm 720",
+      "model": "Catheter tĩnh mạch trung tâm 720",
+      "brand": "Catheter tĩnh mạch trung tâm 720",
+      "manufacturer": "B.Braun",
+      "origin": "Malaysia",
+      "manufactureYear": "2023",
+      "specification": "2 nòng, cỡ 720",
+      "unit": "Cái",
+      "quantity": 30,
+      "unitPrice": 624400,
+      "winnerNames": [
+        "Chi nhánh Công ty Cổ phần Dược phẩm Trung ương Codupha Tây Nguyên"
+      ],
+      "decisionNo": "71/QĐ-BV",
+      "decisionDate": "2024-01-29T23:59:59",
+      "resultPublishedDate": "2024-01-31T16:09:53"
+    },
+    {
+      "id": "c0068a9a-629e-40c1-b2ab-054f42db750f",
+      "name": "Ống Đặt NKQ  Có Bóng Chèn các số",
+      "model": "Ống đặt NKQ Có bóng chèn các số",
+      "brand": "Ống đặt NKQ Có bóng chèn các số",
+      "manufacturer": "Greetmed",
+      "origin": "Trung Quốc",
+      "manufactureYear": "2023",
+      "specification": "Các số",
+      "unit": "Cái",
+      "quantity": 860,
+      "unitPrice": 13000,
+      "winnerNames": [
+        "CÔNG TY TNHH  DƯỢC PHẨM HOÀNG VŨ"
+      ],
+      "decisionNo": "71/QĐ-BV",
+      "decisionDate": "2024-01-29T23:59:59",
+      "resultPublishedDate": "2024-01-31T16:09:53"
+    }
+  ],
   "requirements": {
     "total": 4,
     "items": [
@@ -66,5 +170,5 @@
     "bidForm": "CDTRG",
     "sourceStage": "official-public-search"
   },
-  "fetchedAt": "2026-08-06T08:08:09.798Z"
+  "fetchedAt": "2026-12-20T18:37:47.817Z"
 }
