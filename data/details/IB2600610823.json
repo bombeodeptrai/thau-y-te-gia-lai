@@ -1,25 +1,64 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 5,
   "bidders": [
     {
-      "id": "b6c98f89-6006-4d64-8bab-841575849e76",
+      "id": "5547f7da-a734-4b9a-b6b0-96b1133ae043",
       "contractorCode": "vn5900980625",
-      "taxCode": "",
+      "taxCode": "5900980625",
       "contractorName": "CÔNG TY TNHH OXYGEN TUẤN ANH - GIA LAI",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2601022592",
       "lotName": "Mua sắm khí dùng trong y tế",
       "bidPrice": 7464373600,
       "finalPrice": 7464373600,
-      "winningPrice": 0,
+      "winningPrice": 7464373600,
       "reason": "",
-      "submittedAt": "2026-12-07T09:01:13.387",
+      "submittedAt": "2026-12-18T17:12:21.472",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "2007f8f7-10d8-4027-b63a-e99e0d9b10a7",
+      "name": "Khí Oxy y tế",
+      "model": "O2",
+      "brand": "Oxygen",
+      "manufacturer": "Messer",
+      "origin": "Việt Nam",
+      "manufactureYear": "2026",
+      "specification": "Dạng khí. Độ tinh khiết >= 99,6%. Chai 2m3",
+      "unit": "Chai",
+      "quantity": 1871,
+      "unitPrice": 60000,
+      "winnerNames": [
+        "CÔNG TY TNHH OXYGEN TUẤN ANH - GIA LAI"
+      ],
+      "decisionNo": "Quyết định số 1882/QĐ-BVĐKGL",
+      "decisionDate": "2026-12-18T17:12:20",
+      "resultPublishedDate": "2026-12-18T17:12:21"
+    },
+    {
+      "id": "64694c4c-f253-4c19-8d70-9f48f4f53b6a",
+      "name": "Khí Carbonic y tế",
+      "model": "CO2",
+      "brand": "Carbondioxide",
+      "manufacturer": "Khoáng Sản Đăk Lăk",
+      "origin": "Việt Nam",
+      "manufactureYear": "2026",
+      "specification": "Dạng lỏng .Độ tinh khiết >= 99,9%. Chai từ 3kg đến 25kg",
+      "unit": "Kg",
+      "quantity": 7152,
+      "unitPrice": 22300,
+      "winnerNames": [
+        "CÔNG TY TNHH OXYGEN TUẤN ANH - GIA LAI"
+      ],
+      "decisionNo": "Quyết định số 1882/QĐ-BVĐKGL",
+      "decisionDate": "2026-12-18T17:12:20",
+      "resultPublishedDate": "2026-12-18T17:12:21"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -52,5 +91,5 @@
     "bidForm": "DTRR",
     "sourceStage": "official-public-search"
   },
-  "fetchedAt": "2026-12-20T18:01:03.739Z"
+  "fetchedAt": "2026-12-21T18:31:54.717Z"
 }
