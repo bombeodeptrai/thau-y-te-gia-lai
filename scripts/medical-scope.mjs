@@ -84,6 +84,9 @@ const MEDICAL_EQUIPMENT_SERVICE_TERMS = [
 // Dịch vụ chỉ được nhận khi tiêu đề nêu đúng đối tượng là thiết bị y tế.
 // Điều kiện này ngăn tên bệnh viện kéo nhầm sửa chữa xây dựng, điện hoặc CNTT.
 const MEDICAL_EQUIPMENT_OBJECT_TERMS = [
+  "tu phan lap cach ly pha che thuoc", "tu cach ly pha che thuoc",
+  "tu pha che thuoc vo trung", "pharmacy compounding isolator",
+  "compounding aseptic isolator", "compounding aseptic containment isolator",
   ...ANESTHESIA_DEVICE_TERMS,
   "thiet bi y te", "trang thiet bi y te", "dung cu y te", "y cu",
   "may xet nghiem", "may sieu am", "may tho", "may dien tim",
@@ -222,6 +225,8 @@ export function classifyMedicalTender(item) {
   const medicalInvestor = matchedTerms(investor, MEDICAL_INVESTOR_TERMS);
   const equipmentService = matchedTerms(title, MEDICAL_EQUIPMENT_SERVICE_TERMS);
   const equipmentObject = matchedTerms(title, MEDICAL_EQUIPMENT_OBJECT_TERMS);
+  if (equipmentObject.length) equipmentService.push(...matchedTerms(title,
+    ["repair", "maintenance", "inspection", "calibration"]));
   const measurementServiceObject = matchedTerms(title, MEDICAL_MEASUREMENT_SERVICE_OBJECT_TERMS);
   // Central gas utilities alone are ambiguous. Require a healthcare buyer
   // and keep industrial, refrigeration and fire suppression systems out.
