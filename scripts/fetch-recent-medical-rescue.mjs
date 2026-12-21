@@ -417,6 +417,22 @@ if (runGasHistory) {
   }
 }
 const acceptedDiagnostics = [];
+// One positive-only migration. Search both historical provinces and allow
+// official buyer geography when the source omits its location code.
+const scanIsolators = slug === "gia-lai" && summaryFileName === "rapid-medical-rescue-summary.json"
+  && previous.collection?.pharmacyIsolatorHistoryVersion !== 1;
+if (scanIsolators) {
+  const dates = muasamcongDateRange(now, 1095 * 86400000);
+  for (const term of ["pha chế thuốc", "pharmacy compounding isolator", "compounding aseptic isolator", "compounding aseptic containment isolator"]) {
+    const rows = await fetchAllPages(page => locationPayload(page, dates.from, dates.to, term), term);
+    for (const row of rows) {
+      const key = canonicalNotifyNo(row.notifyNo);
+      const local = (row.locations || []).some(loc => provinceCodes.includes(String(loc.provCode)))
+        || /Gia Lai|Bình Định/iu.test(row.investorName || "");
+      if (local && key && !sourceUnique.has(key) && classifyMedicalTender(row).accepted) sourceUnique.set(key, row);
+    }
+  }
+}
 const rejectedDiagnostics = [];
 const rejectedReasons = new Map();
 for (const [key, item] of sourceUnique) {
@@ -477,6 +493,7 @@ const tenders = [...merged.values()].map(tender =>
 const fetchedAt = new Date().toISOString();
 
 const collection = { ...(previous.collection || {}) };
+if (scanIsolators) collection.pharmacyIsolatorHistoryVersion = 1;
 if (runGasHistory) collection.gasHistoryVersion = gasHistoryVersion;
 if (runClinicalHistory) collection.clinicalGoodsHistoryVersion = historyVersion;
 delete collection.manualTenderOverrideCount;
