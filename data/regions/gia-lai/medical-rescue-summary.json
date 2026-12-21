@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-20T23:35:30.213Z",
+  "rescuedAt": "2026-12-21T04:17:10.587Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 301,
+      "count": 300,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 586,
+      "count": 591,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 24,
+      "count": 25,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 21,
+      "count": 20,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 109,
+      "count": 110,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 116,
+      "count": 118,
       "error": ""
     },
     {
@@ -198,19 +198,19 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 74,
+      "count": 72,
       "error": ""
     },
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 48,
+      "count": 50,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 66,
+      "count": 67,
       "error": ""
     },
     {
@@ -281,36 +281,35 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1447,
+  "candidateCount": 1456,
   "acceptedCount": 58,
-  "rejectedCount": 1389,
+  "rejectedCount": 1398,
   "rejectedReasons": {
-    "excluded:xay dung": 511,
-    "insufficient-medical-context": 363,
-    "excluded:tu van": 331,
+    "excluded:xay dung": 513,
+    "insufficient-medical-context": 365,
+    "excluded:tu van": 335,
     "excluded:sua chua": 52,
     "excluded:xay lap": 41,
-    "excluded:cai tao": 20,
+    "excluded:cai tao": 22,
     "excluded:bao hiem": 11,
     "excluded:may tinh": 8,
     "excluded:bao ve": 7,
     "excluded:cong nghe thong tin": 6,
     "excluded:giam sat thi cong": 6,
     "excluded:van phong pham": 4,
+    "excluded:trang phuc": 3,
     "excluded:phan bon": 3,
     "excluded:thuc pham": 3,
     "excluded:tham dinh": 3,
     "excluded:ve sinh cong nghiep": 2,
-    "excluded:tham tra bao cao kinh te": 2,
     "excluded:cay xanh": 2,
-    "excluded:trang phuc": 2,
     "excluded:bao duong": 2,
     "excluded:suat an": 1,
     "excluded:may in": 1,
     "excluded:thiet bi tuong lua": 1,
     "excluded:cap dien": 1,
     "excluded:waste-operations": 1,
-    "excluded:tu dien": 1,
+    "excluded:tham tra bao cao kinh te": 1,
     "excluded:kiem dinh": 1,
     "excluded:bao tri": 1,
     "excluded:in an": 1,
@@ -955,6 +954,50 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600642218",
+      "name": "May đo trang phục y tế cho Bệnh viện Quân y 13 năm 2026-2027",
+      "investor": "Bệnh viện Quân y 13",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:trang phuc",
+      "matched": [
+        "trang phuc"
+      ]
+    },
+    {
+      "notifyNo": "IB2600637028",
+      "name": "Tư vấn khảo sát, lập Báo cáo nghiên cứu khả thi và cắm cọc giải phóng mặt bằng",
+      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "IB2600641856",
+      "name": "Toàn bộ khối lượng xây dựng công trình.Dự án: Trường THPT Lê Lợi, hạng mục: Khối nhà học, hành chính quản trị 4 tầng; các hạng mục phụ và trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600641761",
+      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT Số 2 Phan Bội Châu, hạng mục: Xây mới nhà học 04 tầng, 18 phòng học, 03 phòng học bộ môn; các hạng mục phụ và trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
       "notifyNo": "IB2600641926",
       "name": "Gói thầu số 01: Tổ chức Chương trình nghệ thuật Countdown chào đón năm mới 2027 tại Quảng trường Nguyễn Tất Thành, phường Quy Nhơn",
       "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
@@ -1251,17 +1294,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600637028",
-      "name": "Tư vấn khảo sát, lập Báo cáo nghiên cứu khả thi và cắm cọc giải phóng mặt bằng",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
       "notifyNo": "IB2600637178",
       "name": "Toàn bộ khối lượng xây dựng công trình",
       "investor": "Phòng Kinh tế xã An Toàn",
@@ -1370,40 +1402,6 @@
       "matched": [
         "xay dung",
         "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600616214",
-      "name": "Gói thầu số 3: Thi công xây dựng Dự án: Sửa chữa mặt đường các đoạn Km1568+800 - Km1569+300; Km1569+900 - Km1571+00, Km1574+00 - Km1574+800, Km1587 - Km1588; Sửa chữa các cầu: cầu Dốc Đoạn Km1596+450, Cầu Ia Tô Ven 2 Km1569+584 đường Hồ Chí Minh; cầu Ia Thông Km13+709 (Tuyến tránh Pleiku), tỉnh Gia Lai",
-      "investor": "Khu Quản lý đường bộ III",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600614719",
-      "name": "Gói thầu số 3: Thi công xây dựng",
-      "investor": "Khu Quản lý đường bộ III",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600633823",
-      "name": "27.13.HH Cung cấp cấu kiện gia công khu vực Tây Gia Lai",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
       ]
     }
   ],
