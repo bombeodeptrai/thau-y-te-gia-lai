@@ -1,6 +1,48 @@
 {
   "tenders": [
     {
+      "id": "a063ed43-afde-4375-bf37-e56e5fcebdcd",
+      "notifyId": "a063ed43-afde-4375-bf37-e56e5fcebdcd",
+      "bidId": "edad50a7-9523-48cc-a3b4-507862ab87be",
+      "bidOpenId": "",
+      "inputResultId": "",
+      "bidForm": "CGTTRG",
+      "processApply": "LDT",
+      "stepCode": "reoffer-price-step-1",
+      "notifyNo": "IB2600642404",
+      "name": "Sửa chữa tủ phân lập cách ly pha chế thuốc của Bệnh viện Đa khoa Gia Lai",
+      "regionSlug": "gia-lai",
+      "region": "Gia Lai",
+      "provinceCodes": [
+        "52",
+        "64"
+      ],
+      "investor": "Bệnh viện Đa khoa Gia Lai",
+      "location": "Phường Pleiku",
+      "closeDate": "2026-12-28T09:00:00",
+      "publicDate": "2026-12-21T16:32:48.832",
+      "price": 30250000,
+      "category": "Vật tư & hóa chất",
+      "status": "open",
+      "sourceStatus": "01",
+      "statusForNotify": "",
+      "bidderCount": null,
+      "sourceBidderCount": null,
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=reoffer-price-step-1&id=a063ed43-afde-4375-bf37-e56e5fcebdcd&notifyId=a063ed43-afde-4375-bf37-e56e5fcebdcd&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600642404&planNo=PL2600465843&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
+      "winnerNames": [],
+      "winningPrice": 0,
+      "decisionDate": "",
+      "resultPublishedDate": "",
+      "hasResult": false,
+      "participantNames": [],
+      "loserNames": [],
+      "loserDetails": [],
+      "winningModels": [],
+      "losingModels": [],
+      "losingModelDisclosure": "",
+      "sourceStage": "official-public-search"
+    },
+    {
       "id": "ba463341-7b62-4b28-a891-2c8be5af3f73",
       "notifyId": "ba463341-7b62-4b28-a891-2c8be5af3f73",
       "bidId": "eef94c43-7a16-474a-a4e7-722cb8e51e10",
@@ -661947,9 +661989,9 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-21T11:33:59.170Z",
+  "fetchedAt": "2026-12-21T11:40:20.795Z",
   "source": "muasamcong-public-api-central-region",
-  "detailTenderCount": 6194,
+  "detailTenderCount": 6195,
   "regions": [
     {
       "slug": "thanh-hoa",
@@ -662066,12 +662108,12 @@
         "52",
         "64"
       ],
-      "tenderCount": 1229,
+      "tenderCount": 1230,
       "bidderCount": 30794,
       "equipmentCount": 27313,
-      "detailTenderCount": 1176,
+      "detailTenderCount": 1177,
       "coverageDays": 1095,
-      "fetchedAt": "2026-12-21T11:33:59.170Z",
+      "fetchedAt": "2026-12-21T11:40:20.795Z",
       "initialized": true,
       "source": "regional-scan"
     },
@@ -662130,6 +662172,6 @@
     "strategy": "merged-current-central-region-provinces",
     "configuredRegionCount": 11,
     "initializedRegionCount": 11,
-    "scannedTenderCount": 6294
+    "scannedTenderCount": 6295
   }
 }
