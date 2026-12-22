@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-22T11:38:12.171Z",
+  "rescuedAt": "2026-12-22T16:17:05.082Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 596,
+      "count": 600,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 25,
+      "count": 28,
       "error": ""
     },
     {
@@ -150,7 +150,7 @@
     {
       "name": "Địa danh Mang Yang",
       "success": true,
-      "count": 14,
+      "count": 13,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 78,
+      "count": 80,
       "error": ""
     },
     {
@@ -281,16 +281,16 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1516,
+  "candidateCount": 1524,
   "acceptedCount": 60,
-  "rejectedCount": 1456,
+  "rejectedCount": 1464,
   "rejectedReasons": {
-    "excluded:xay dung": 529,
+    "excluded:xay dung": 530,
     "insufficient-medical-context": 388,
-    "excluded:tu van": 340,
+    "excluded:tu van": 342,
     "excluded:sua chua": 55,
-    "excluded:xay lap": 47,
-    "excluded:cai tao": 23,
+    "excluded:xay lap": 49,
+    "excluded:cai tao": 25,
     "excluded:bao hiem": 13,
     "excluded:may tinh": 9,
     "excluded:bao ve": 7,
@@ -300,10 +300,10 @@
     "excluded:trang phuc": 3,
     "excluded:phan bon": 3,
     "excluded:thuc pham": 3,
+    "excluded:cay xanh": 3,
     "excluded:tham dinh": 3,
     "excluded:bao tri": 2,
     "excluded:ve sinh cong nghiep": 2,
-    "excluded:cay xanh": 2,
     "excluded:rac thai": 2,
     "excluded:bao duong": 2,
     "excluded:suat an": 1,
@@ -1409,9 +1409,9 @@
     }
   ],
   "removedManualCount": 0,
-  "removedRejectedStoredCount": 1,
-  "beforeCount": 1232,
-  "afterCount": 1231,
+  "removedRejectedStoredCount": 0,
+  "beforeCount": 1229,
+  "afterCount": 1229,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

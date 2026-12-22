@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-22T11:37:37.449Z",
+  "auditedAt": "2026-12-22T16:16:26.535Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 596,
+      "count": 600,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 25,
+      "count": 28,
       "error": ""
     },
     {
@@ -140,7 +140,7 @@
     {
       "term": "Mang Yang",
       "success": true,
-      "count": 14,
+      "count": 13,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 78,
+      "count": 80,
       "error": ""
     },
     {
@@ -271,16 +271,16 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1444,
+  "candidateCount": 1452,
   "acceptedCount": 45,
-  "rejectedCount": 1399,
+  "rejectedCount": 1407,
   "rejectedReasons": {
-    "excluded:xay dung": 511,
+    "excluded:xay dung": 512,
     "insufficient-medical-context": 361,
-    "excluded:tu van": 339,
+    "excluded:tu van": 341,
     "excluded:sua chua": 53,
-    "excluded:xay lap": 45,
-    "excluded:cai tao": 23,
+    "excluded:xay lap": 47,
+    "excluded:cai tao": 25,
     "excluded:bao hiem": 12,
     "excluded:may tinh": 9,
     "excluded:bao ve": 5,
@@ -288,11 +288,11 @@
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
     "excluded:thuc pham": 3,
+    "excluded:cay xanh": 3,
     "excluded:tham dinh": 3,
     "excluded:trang phuc": 3,
     "excluded:phan bon": 3,
     "excluded:ve sinh cong nghiep": 2,
-    "excluded:cay xanh": 2,
     "excluded:rac thai": 2,
     "excluded:bao duong": 2,
     "excluded:tham tra bao cao kinh te": 1,
@@ -930,6 +930,58 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600231996",
+      "name": "Gói TV2: Tư vấn thẩm định E-HSMT và thẩm định kết quả lựa chọn nhà thầu",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "tham dinh"
+      ]
+    },
+    {
+      "notifyNo": "DC2600231989",
+      "name": "Gói TV1: Tư vấn lập E-HSMT và đánh giá E-HSDT",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "lap e hsmt",
+        "danh gia e hsdt"
+      ]
+    },
+    {
+      "notifyNo": "DC2600205325",
+      "name": "Bảo hiểm xây dựng công trình gói thầu xây lắp",
+      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay lap",
+      "matched": [
+        "xay lap",
+        "xay dung",
+        "bao hiem"
+      ]
+    },
+    {
+      "notifyNo": "DC2600205320",
+      "name": "Tư vấn giám sát thi công xây dựng gói thầu xây lắp",
+      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay lap",
+      "matched": [
+        "xay lap",
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
       "notifyNo": "DC2600231626",
       "name": "Gói thầu: Cung cấp Hội trường, nước uống giữa buổi và cơm trưa của đại biểu dự Hội nghị Tổng kết ngành tổ chức xây dựng Đảng năm 2026",
       "investor": "Ban Tổ chức Tỉnh uỷ Gia Lai",
@@ -1340,56 +1392,12 @@
         "bao ve",
         "bao ve thuc vat"
       ]
-    },
-    {
-      "notifyNo": "DC2600224420",
-      "name": "gói thầu số 01:",
-      "investor": "BAN QUẢN LÝ PHƯỜNG AN KHÊ, TỈNH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600632289",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường Trung học phổ thông chuyên Lê Quý Đôn, hạng mục: sửa chữa dãy nhà học A, B, D, E; nhà đa năng;nhà xe giáo viên.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600212309",
-      "name": "Cung cấp máy Photocopy và xe đẩy khay cơm",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600639259",
-      "name": "Mua sắm thiết bị và nâng cấp, bổ sung tính năng phần mềm, website",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "removedManualCount": 0,
-  "removedRejectedStoredCount": 2,
-  "beforeCount": 1234,
-  "afterCount": 1232,
+  "removedRejectedStoredCount": 0,
+  "beforeCount": 1229,
+  "afterCount": 1229,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
