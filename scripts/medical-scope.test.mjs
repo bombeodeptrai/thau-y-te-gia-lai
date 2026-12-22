@@ -9,6 +9,17 @@ import {
 
 const hospital = "Bệnh viện Đa khoa tỉnh";
 
+test("thiết bị lâm sàng không phụ thuộc vào chữ thuộc", () => {
+  for (const [notifyNo,name] of [
+    ["IB2500307892","Mua sắm máy phá rung tim cho Trung tâm Y tế An Nhơn"],
+    ["IB2500518443","Mua sắm dụng cụ đánh giá tình trạng dinh dưỡng của trẻ em"],
+    ["DC2600090627","Cung cấp giường inox phục vụ bệnh nhân khoa Nhi"],
+    ["DC2600016442","Lắp đặt hệ thống điện cấp nguồn cho Máy Cộng hưởng từ (MRI)"],
+    ["IB2500254454","Mua sắm máy móc, thiết bị chuyên dùng thuộc Đề án nâng cao năng lực hoạt động hệ thống y tế cơ sở"],
+  ]) assert.ok(isMedicalTender({notifyNo,name,investor:hospital}),notifyNo);
+  assert.equal(isMedicalTender({name:"Thiết bị chuyên dùng phục vụ nhà ăn thuộc bệnh viện",investor:hospital}),false);
+});
+
 test("DC2600211084: thuộc bệnh viện không có nghĩa là thuốc", () => {
   assert.equal(isMedicalTender({notifyNo:"DC2600211084",name:"Nạo vét hệ thống thu gom nước thải thuộc Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",investor:hospital}),false);
   assert.ok(isMedicalTender({name:"Mua thuốc thuộc danh mục bảo hiểm",investor:hospital}));

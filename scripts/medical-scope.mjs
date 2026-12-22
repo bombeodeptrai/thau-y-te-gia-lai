@@ -228,6 +228,15 @@ export function classifyMedicalTender(item) {
   const clinicalGoods = goods.flatMap(name => matchedTerms(name, [...clinicalLinen, ...clinicalModels, "vật tư y tế", "thiết bị y tế", "hóa chất xét nghiệm"]));
   explicit.push(...matchedTerms(title, [...clinicalLinen, ...clinicalModels, "đào tạo ngành điều dưỡng", "đồ vải phục vụ khám chữa bệnh"]), ...clinicalGoods);
   const medicalInvestor = matchedTerms(investor, MEDICAL_INVESTOR_TERMS);
+  // Identify the clinical object directly, never via the preposition "thuộc".
+  explicit.push(...matchedTerms(title, ["máy phá rung tim", "cardiac defibrillator",
+    "dụng cụ đánh giá tình trạng dinh dưỡng", "trang thiết bị đánh giá tình trạng dinh dưỡng"]));
+  if (medicalInvestor.length && (
+    (matchedTerms(title, ["giường inox"]).length && matchedTerms(title, ["phục vụ bệnh nhân"]).length) ||
+    (matchedTerms(title, ["thiết bị chuyên dùng"]).length && matchedTerms(title,
+      ["lĩnh vực y tế", "nâng cao năng lực hoạt động hệ thống y tế cơ sở"]).length) ||
+    matchedTerms(title, ["hệ thống điện cấp nguồn cho máy cộng hưởng từ"]).length
+  )) explicit.push("clinical-equipment-context");
   const equipmentService = matchedTerms(title, MEDICAL_EQUIPMENT_SERVICE_TERMS);
   const equipmentObject = matchedTerms(title, MEDICAL_EQUIPMENT_OBJECT_TERMS);
   if (equipmentObject.length) equipmentService.push(...matchedTerms(title,
