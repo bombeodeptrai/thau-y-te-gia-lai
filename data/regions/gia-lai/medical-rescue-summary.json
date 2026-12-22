@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-21T22:31:52.786Z",
+  "rescuedAt": "2026-12-22T02:11:23.906Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 595,
+      "count": 598,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 110,
+      "count": 113,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 122,
+      "count": 123,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 67,
+      "count": 69,
       "error": ""
     },
     {
@@ -270,7 +270,7 @@
     {
       "name": "Địa danh Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 15,
+      "count": 17,
       "error": ""
     },
     {
@@ -281,23 +281,23 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1477,
-  "acceptedCount": 59,
-  "rejectedCount": 1418,
+  "candidateCount": 1486,
+  "acceptedCount": 61,
+  "rejectedCount": 1425,
   "rejectedReasons": {
-    "excluded:xay dung": 523,
-    "insufficient-medical-context": 370,
-    "excluded:tu van": 336,
-    "excluded:sua chua": 53,
-    "excluded:xay lap": 41,
+    "excluded:xay dung": 526,
+    "insufficient-medical-context": 372,
+    "excluded:tu van": 337,
+    "excluded:sua chua": 54,
+    "excluded:xay lap": 42,
     "excluded:cai tao": 21,
     "excluded:bao hiem": 11,
     "excluded:may tinh": 9,
     "excluded:bao ve": 7,
     "excluded:cong nghe thong tin": 6,
     "excluded:giam sat thi cong": 6,
-    "excluded:trang phuc": 4,
     "excluded:van phong pham": 4,
+    "excluded:trang phuc": 3,
     "excluded:phan bon": 3,
     "excluded:thuc pham": 3,
     "excluded:tham dinh": 3,
@@ -330,6 +330,18 @@
         "sua chua",
         "tu phan lap cach ly pha che thuoc",
         "thuoc"
+      ]
+    },
+    {
+      "notifyNo": "IB2600642218",
+      "name": "May đo trang phục y tế cho Bệnh viện Quân y 13 năm 2026-2027",
+      "investor": "Bệnh viện Quân y 13",
+      "accepted": true,
+      "score": 205,
+      "reason": "explicit-medical-title+medical-investor+medical-context-supply",
+      "matched": [
+        "áo mổ",
+        "benh vien"
       ]
     },
     {
@@ -933,19 +945,6 @@
         "vat tu",
         "mua"
       ]
-    },
-    {
-      "notifyNo": "IB2600620191",
-      "name": "Gói thầu số 1: Sửa chữa Thiết bị y tế năm 2026",
-      "investor": "TRUNG TÂM Y TẾ PLEIKU",
-      "accepted": true,
-      "score": 225,
-      "reason": "explicit-medical-title+medical-equipment-service+medical-investor",
-      "matched": [
-        "thiet bi y te",
-        "trung tam y te",
-        "sua chua"
-      ]
     }
   ],
   "rejectedDiagnostics": [
@@ -1018,17 +1017,6 @@
       "reason": "excluded:xay dung",
       "matched": [
         "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600642218",
-      "name": "May đo trang phục y tế cho Bệnh viện Quân y 13 năm 2026-2027",
-      "investor": "Bệnh viện Quân y 13",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:trang phuc",
-      "matched": [
-        "trang phuc"
       ]
     },
     {
@@ -1400,12 +1388,24 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
+    },
+    {
+      "notifyNo": "IB2600633407",
+      "name": "Thuê phần mềm quản lý bệnh viện (HIS/LIS), phần mềm quản lý bệnh án điện tử (EMR), phần mềm quản lý chẩn đoán hình ảnh (RIS/PACS) tại Bệnh viện Lao và Bệnh phổi Pleiku năm 2027 - 2030",
+      "investor": "Bệnh viện Lao và Bệnh phổi Pleiku",
+      "accepted": false,
+      "score": 90,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "benh vien",
+        "chan doan"
+      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1230,
-  "afterCount": 1230,
+  "beforeCount": 1232,
+  "afterCount": 1232,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

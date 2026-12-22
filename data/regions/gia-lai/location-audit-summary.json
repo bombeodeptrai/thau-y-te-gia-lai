@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-21T22:31:07.567Z",
+  "auditedAt": "2026-12-22T02:10:21.270Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 595,
+      "count": 598,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 110,
+      "count": 113,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 122,
+      "count": 123,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 67,
+      "count": 69,
       "error": ""
     },
     {
@@ -260,7 +260,7 @@
     {
       "term": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 15,
+      "count": 17,
       "error": ""
     },
     {
@@ -271,15 +271,15 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1407,
-  "acceptedCount": 45,
-  "rejectedCount": 1362,
+  "candidateCount": 1416,
+  "acceptedCount": 46,
+  "rejectedCount": 1370,
   "rejectedReasons": {
-    "excluded:xay dung": 505,
-    "insufficient-medical-context": 344,
-    "excluded:tu van": 335,
-    "excluded:sua chua": 51,
-    "excluded:xay lap": 39,
+    "excluded:xay dung": 508,
+    "insufficient-medical-context": 346,
+    "excluded:tu van": 336,
+    "excluded:sua chua": 52,
+    "excluded:xay lap": 40,
     "excluded:cai tao": 21,
     "excluded:bao hiem": 10,
     "excluded:may tinh": 9,
@@ -306,6 +306,19 @@
     "excluded:suat an": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "DC2600211084",
+      "name": "Nạo vét hệ thống thu gom nước thải về hệ thống xử lý nước thải 400m3/ngày đêm và 600m3/ngày đêm thuộc Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "accepted": true,
+      "score": 125,
+      "reason": "medical-investor+medical-drug-supply",
+      "matched": [
+        "benh vien",
+        "da khoa",
+        "thuoc"
+      ]
+    },
     {
       "notifyNo": "IB2600642404",
       "name": "Sửa chữa tủ phân lập cách ly pha chế thuốc của Bệnh viện Đa khoa Gia Lai",
@@ -796,8 +809,8 @@
       "name": "Mua sắm chiếu, nệm, đồ vải tại Trung tâm Y tế An Nhơn",
       "investor": "TRUNG TÂM Y TẾ AN NHƠN",
       "accepted": true,
-      "score": 135,
-      "reason": "explicit-medical-title+medical-investor",
+      "score": 195,
+      "reason": "explicit-medical-title+medical-investor+medical-context-supply",
       "matched": [
         "khăn trải bàn mổ",
         "khăn gói đồ hấp",
@@ -907,27 +920,33 @@
         "trung tam y te",
         "vat tu"
       ]
-    },
-    {
-      "notifyNo": "IB2600636373",
-      "name": "Mua sắm hóa chất y tế, sinh phẩm để phục vụ công tác khám bệnh, chữa bệnh của Trung tâm Y tế Vĩnh Thạnh năm 2027 - 2028",
-      "investor": "TRUNG TÂM Y TẾ VĨNH THẠNH",
-      "accepted": true,
-      "score": 245,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "hoa chat y te",
-        "trung tam y te",
-        "hoa chat",
-        "sinh pham",
-        "mua",
-        "mua sam",
-        "kham benh",
-        "chua benh"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600211096",
+      "name": "Xây dựng hệ thống đèn chiếu sáng đường nội bộ bằng năng lượng mặt trời thuộc Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "DC2600209389",
+      "name": "Tư vấn giám sát Thi công xây dựng và thiết bị công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
     {
       "notifyNo": "IB2600636918",
       "name": "Mua sắm máy tính để bàn, máy vi tính xách tay, máy in và phần mềm văn phòng cho Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
@@ -1359,32 +1378,12 @@
         "tu van",
         "giam sat thi cong"
       ]
-    },
-    {
-      "notifyNo": "DC2600217644",
-      "name": "Giám sát thi công Rà phá bom mìn vật nổ",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:giam sat thi cong",
-      "matched": [
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600217828",
-      "name": "Thi công Rà phá bom mìn vật nổ",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1230,
-  "afterCount": 1230,
+  "beforeCount": 1232,
+  "afterCount": 1232,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
