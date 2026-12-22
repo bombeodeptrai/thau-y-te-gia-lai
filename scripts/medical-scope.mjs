@@ -3,6 +3,8 @@ export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v28";
 // The public search index omits the goods table. Keep only substantiated item
 // names keyed by the official notice; never generate a tender from this table.
 const publishedGoods = new Map([
+  // Public reoffer HSMT b4848c20-dc4e-47d2-9367-1b7bbce6338f, item 8 (40 gowns).
+  ["IB2600642218", ["Áo mổ Phẫu thuật viên số 5"]],
   // https://medtender.vn/tenders/IB2600631103/mua-sam-bo-sung-mot-so-hang-hoa-rot-thau-khong-co-nha-thau-tham-du-va-mot-so (lô 5)
   ["IB2600631103", ["Vật tư y tế"]],
   // https://dauthau.asia/en/notice/tender/purchase-medical-supplies-mattresses-and-bedding-at-the-an-nhon-hospital-center-1829029.html (items 13, 15)
@@ -10,7 +12,7 @@ const publishedGoods = new Map([
   // https://dauthau.asia/thongbao/moithau/mua-sam-lap-dat-trang-thiet-bi-1828945.html (items 13, 17)
   ["IB2600616804", ["Hệ thống mô phỏng nghe tim phổi", "Hệ thống mô phỏng đỡ đẻ"]],
 ]);
-const clinicalLinen = ["khăn trải bàn mổ", "khăn gói đồ hấp", "surgical drape", "sterilization wrap", "quần áo bệnh nhân", "patient gowns", "patient linen"];
+const clinicalLinen = ["khăn trải bàn mổ", "khăn gói đồ hấp", "surgical drape", "sterilization wrap", "quần áo bệnh nhân", "patient gowns", "patient linen", "áo mổ", "áo phẫu thuật", "surgical gown", "surgical gowns"];
 const clinicalModels = ["mô phỏng nghe tim phổi", "mô phỏng đỡ đẻ", "mô hình giải phẫu", "patient simulator", "birth simulator"];
 
 export function normalizeMedicalText(value) {
@@ -252,6 +254,8 @@ export function classifyMedicalTender(item) {
   const medicalWaste = medicalWasteTitle.length > 0
     && (explicitMedicalWaste.length > 0 || medicalInvestor.length > 0);
   const clinicalTextileBundle = medicalInvestor.length > 0 && (
+    goods.some(name => matchedTerms(name, clinicalLinen).length > 0) ||
+    matchedTerms(title, clinicalLinen).length > 0 ||
     // A plain linen purchase named after the care facility itself. Strip
     // only the exact buyer name: laundry services and staff uniforms differ.
     /^(?:mua(?: sam)?|cung cap) do vai(?: nam 20\d{2})?$/.test(
