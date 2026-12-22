@@ -9,6 +9,11 @@ import {
 
 const hospital = "Bệnh viện Đa khoa tỉnh";
 
+test("DC2600211084: thuộc bệnh viện không có nghĩa là thuốc", () => {
+  assert.equal(isMedicalTender({notifyNo:"DC2600211084",name:"Nạo vét hệ thống thu gom nước thải thuộc Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",investor:hospital}),false);
+  assert.ok(isMedicalTender({name:"Mua thuốc thuộc danh mục bảo hiểm",investor:hospital}));
+});
+
 test("IB2600642218: may đo có áo mổ trong bảng hàng hóa công khai", () => {
   const row = {name: "May đo trang phục y tế", investor: hospital};
   assert.ok(isMedicalTender({...row, notifyNo: "IB2600642218"}));
