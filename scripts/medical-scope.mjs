@@ -209,7 +209,10 @@ function matchedTerms(text, terms) {
 }
 
 export function classifyMedicalTender(item) {
-  const title = normalizeMedicalText(item?.bidName?.join?.(" ") || item?.name || item?.title || "");
+  const rawTitle = item?.bidName?.join?.(" ") || item?.bidName || item?.name || item?.title || "";
+  // Preserve the distinction between the preposition "thuộc" and the drug
+  // noun "thuốc" before the accent-insensitive matching stage.
+  const title = normalizeMedicalText(String(rawTitle).normalize("NFC").replace(/(?<!\p{L})thuộc(?!\p{L})/giu, "của"));
   const investor = normalizeMedicalText(
     item?.investorName || item?.procuringEntityName || item?.investor || "",
   );
@@ -277,7 +280,8 @@ export function classifyMedicalTender(item) {
   const medicalWasteAllowedExcluded = medicalWaste
     && excluded.every((term) => term === "rac thai" || term === "chat thai");
   const medicalDrugAllowedExcluded = medicalDrugSupply
-    && excluded.every((term) => term === "thuoc generic" || term === "duoc pham");
+    && excluded.every((term) => term === "thuoc generic" || term === "duoc pham"
+      || (term === "bao hiem" && /\bmua(?: sam)? thuoc\b/.test(title) && /\bdanh muc bao hiem\b/.test(title)));
 
   if (excluded.length
     && !medicalEquipmentService
