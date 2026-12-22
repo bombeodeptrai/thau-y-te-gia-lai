@@ -160,10 +160,17 @@ const equipmentSearch = [
   ...invitedEquipmentSearch,
   ...technicalEquipmentSearch,
 ];
+const parts = [];
+for (let start = 0; start < equipmentSearch.length; start += 5000) {
+  const json = JSON.stringify(equipmentSearch.slice(start, start + 5000));
+  const file = "equipment-part-" + createHash("sha256").update(json).digest("hex").slice(0, 24) + ".json";
+  await writeFile(resolve(output, "data", file), json);
+  parts.push(file);
+}
 await writeFile(
   resolve(output, "data/equipment-search.json"),
   `${JSON.stringify({
-    equipment: equipmentSearch,
+    parts, count: equipmentSearch.length,
     fetchedAt: equipmentData.fetchedAt || requirementsData.fetchedAt
       || technicalRequirementsData.fetchedAt || "",
   })}\n`,
