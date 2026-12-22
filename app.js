@@ -802,6 +802,19 @@ async function loadData(cacheBust = true) {
       try {
         const equipmentData = await equipmentResponse.json();
         if (Array.isArray(equipmentData.equipment)) equipment = equipmentData.equipment;
+        else if (Array.isArray(equipmentData.parts)) {
+          // Keep order and memory bounded while fetching immutable index parts.
+          for (let i = 0; i < equipmentData.parts.length; i += 6) {
+            const chunks = await Promise.all(equipmentData.parts.slice(i, i + 6).map(async file => {
+              if (!/^equipment-part-[0-9a-f]{24}\.json$/.test(file)) throw new Error("Invalid index path");
+              const response = await fetch("./data/" + file);
+              if (!response.ok) throw new Error("Incomplete equipment index");
+              return response.json();
+            }));
+            for (const chunk of chunks) equipment.push(...chunk);
+          }
+          if (equipment.length !== equipmentData.count) throw new Error("Incomplete equipment index");
+        }
       } catch {
         equipment = [];
       }
