@@ -1,22 +1,31 @@
 {
   "schemaVersion": 1,
   "regionSlug": "gia-lai",
-  "refreshedAt": "2026-12-21T11:40:24.666Z",
+  "refreshedAt": "2026-12-22T00:43:18.959Z",
   "limit": 80,
-  "refreshedCount": 1,
+  "refreshedCount": 2,
   "results": [
     {
-      "notifyNo": "IB2600642404",
+      "notifyNo": "IB2600642218",
       "requirementCount": 1,
-      "technicalCount": 1,
+      "technicalCount": 10,
       "requirementDisclosure": "public-plan-lots",
       "technicalDisclosure": "public-structured-hsmt",
       "success": true,
       "error": ""
+    },
+    {
+      "notifyNo": "DC2600211084",
+      "requirementCount": 1,
+      "technicalCount": 0,
+      "requirementDisclosure": "public-plan-lots",
+      "technicalDisclosure": "official-captcha-required",
+      "success": true,
+      "error": ""
     }
   ],
-  "detailTenderCount": 1177,
-  "requirementCount": 22928,
-  "technicalCount": 4020,
+  "detailTenderCount": 1179,
+  "requirementCount": 22930,
+  "technicalCount": 4030,
   "strategy": "official-identity-plan-and-public-technical-details"
 }

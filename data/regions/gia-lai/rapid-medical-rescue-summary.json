@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-21T23:18:58.225Z",
+  "rescuedAt": "2026-12-22T00:43:15.363Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 263,
+      "count": 266,
       "error": ""
     },
     {
@@ -270,7 +270,7 @@
     {
       "name": "Địa danh Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 10,
+      "count": 12,
       "error": ""
     },
     {
@@ -281,11 +281,11 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 671,
-  "acceptedCount": 36,
-  "rejectedCount": 635,
+  "candidateCount": 673,
+  "acceptedCount": 37,
+  "rejectedCount": 636,
   "rejectedReasons": {
-    "excluded:xay dung": 241,
+    "excluded:xay dung": 243,
     "insufficient-medical-context": 188,
     "excluded:tu van": 110,
     "excluded:sua chua": 26,
@@ -293,11 +293,11 @@
     "excluded:cai tao": 17,
     "excluded:may tinh": 5,
     "excluded:bao hiem": 5,
-    "excluded:trang phuc": 3,
     "excluded:phan bon": 3,
     "excluded:bao ve": 3,
     "excluded:giam sat thi cong": 3,
     "excluded:van phong pham": 3,
+    "excluded:trang phuc": 2,
     "excluded:cong nghe thong tin": 2,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:rac thai": 2,
@@ -320,6 +320,18 @@
         "sua chua",
         "tu phan lap cach ly pha che thuoc",
         "thuoc"
+      ]
+    },
+    {
+      "notifyNo": "IB2600642218",
+      "name": "May đo trang phục y tế cho Bệnh viện Quân y 13 năm 2026-2027",
+      "investor": "Bệnh viện Quân y 13",
+      "accepted": true,
+      "score": 205,
+      "reason": "explicit-medical-title+medical-investor+medical-context-supply",
+      "matched": [
+        "áo mổ",
+        "benh vien"
       ]
     },
     {
@@ -626,6 +638,19 @@
       ]
     },
     {
+      "notifyNo": "DC2600211084",
+      "name": "Nạo vét hệ thống thu gom nước thải về hệ thống xử lý nước thải 400m3/ngày đêm và 600m3/ngày đêm thuộc Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "accepted": true,
+      "score": 125,
+      "reason": "medical-investor+medical-drug-supply",
+      "matched": [
+        "benh vien",
+        "da khoa",
+        "thuoc"
+      ]
+    },
+    {
       "notifyNo": "DC2600221340",
       "name": "Khám sức khỏe cho sinh viên năm học 2026-2027",
       "investor": "Trường Cao đẳng Y tế Gia Lai",
@@ -698,8 +723,8 @@
       "name": "Mua sắm chiếu, nệm, đồ vải tại Trung tâm Y tế An Nhơn",
       "investor": "TRUNG TÂM Y TẾ AN NHƠN",
       "accepted": true,
-      "score": 135,
-      "reason": "explicit-medical-title+medical-investor",
+      "score": 195,
+      "reason": "explicit-medical-title+medical-investor+medical-context-supply",
       "matched": [
         "khăn trải bàn mổ",
         "khăn gói đồ hấp",
@@ -833,23 +858,6 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "DC2600111801",
-      "name": "Lắp đặt, kết nối hệ thống khí oxy trung tâm phục vụ công tác khám, chữa bệnh Đơn vị điều trị dịch vụ-Bệnh viện Đa khoa Gia Lai",
-      "investor": "Bệnh viện Đa khoa Gia Lai",
-      "accepted": true,
-      "score": 135,
-      "reason": "medical-equipment-service+medical-investor",
-      "matched": [
-        "benh vien",
-        "da khoa",
-        "lap dat",
-        "khi oxy trung tam",
-        "kham chua benh",
-        "chua benh",
-        "dieu tri"
-      ]
     }
   ],
   "rejectedDiagnostics": [
@@ -922,17 +930,6 @@
       "reason": "excluded:xay dung",
       "matched": [
         "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600642218",
-      "name": "May đo trang phục y tế cho Bệnh viện Quân y 13 năm 2026-2027",
-      "investor": "Bệnh viện Quân y 13",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:trang phuc",
-      "matched": [
-        "trang phuc"
       ]
     },
     {
@@ -1304,12 +1301,24 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
+    },
+    {
+      "notifyNo": "IB2600633407",
+      "name": "Thuê phần mềm quản lý bệnh viện (HIS/LIS), phần mềm quản lý bệnh án điện tử (EMR), phần mềm quản lý chẩn đoán hình ảnh (RIS/PACS) tại Bệnh viện Lao và Bệnh phổi Pleiku năm 2027 - 2030",
+      "investor": "Bệnh viện Lao và Bệnh phổi Pleiku",
+      "accepted": false,
+      "score": 90,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "benh vien",
+        "chan doan"
+      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
   "beforeCount": 1230,
-  "afterCount": 1230,
-  "newCount": 0,
+  "afterCount": 1232,
+  "newCount": 2,
   "filterStrategy": "unified-medical-scope-v28"
 }
