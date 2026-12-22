@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-22T02:10:21.270Z",
+  "auditedAt": "2026-12-22T06:46:00.466Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 598,
+      "count": 593,
       "error": ""
     },
     {
@@ -74,7 +74,7 @@
     {
       "term": "Chư Pưh",
       "success": true,
-      "count": 18,
+      "count": 19,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
     {
       "term": "Đak Pơ",
       "success": true,
-      "count": 10,
+      "count": 12,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 113,
+      "count": 115,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 123,
+      "count": 126,
       "error": ""
     },
     {
@@ -200,13 +200,13 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 69,
+      "count": 70,
       "error": ""
     },
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 69,
+      "count": 77,
       "error": ""
     },
     {
@@ -271,20 +271,20 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1416,
+  "candidateCount": 1427,
   "acceptedCount": 46,
-  "rejectedCount": 1370,
+  "rejectedCount": 1381,
   "rejectedReasons": {
-    "excluded:xay dung": 508,
-    "insufficient-medical-context": 346,
-    "excluded:tu van": 336,
+    "excluded:xay dung": 510,
+    "insufficient-medical-context": 347,
+    "excluded:tu van": 341,
     "excluded:sua chua": 52,
-    "excluded:xay lap": 40,
+    "excluded:xay lap": 43,
     "excluded:cai tao": 21,
-    "excluded:bao hiem": 10,
+    "excluded:bao hiem": 11,
     "excluded:may tinh": 9,
-    "excluded:giam sat thi cong": 6,
     "excluded:bao ve": 5,
+    "excluded:giam sat thi cong": 5,
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
     "excluded:thuc pham": 3,
@@ -924,6 +924,57 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600643425",
+      "name": "G11-VN-CSCC_GL_1212.4: Tư vấn khảo sát, đánh giá hiện trạng và xây dựng kế hoạch vận hành các điểm thu gom rác thải nhựa do các hợp tác xã/nhóm thu gom rác thải do phụ nữ lãnh đạo triển khai",
+      "investor": "Ban quản lý Dự án VN-CSCC Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "rac thai"
+      ]
+    },
+    {
+      "notifyNo": "DC2600229672",
+      "name": "Gói thầu số 01: Tư vấn lập E-HSMT, đánh giá E-HSDT gói thầu thi công xây dựng và cung cấp, lắp đặt thiết bị hạng mục: Di dời hạ tầng kỹ thuật (hệ thống điện) phục vụ giải phóng mặt bằng thuộc Dự án: Khu đô thị Trà Quang Nam",
+      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "lap e hsmt",
+        "danh gia e hsdt"
+      ]
+    },
+    {
+      "notifyNo": "DC2600226139",
+      "name": "Tư vấn lập thiết kế kỹ thuật và dự toán đo đạc, trích lục bản đồ địa chính phục vụ công tác đền bù, giải phóng mặt bằng",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600229016",
+      "name": "Tư vấn lập E-HSMT và đánh giá E-HSDT",
+      "investor": "HỘI LIÊN HIỆP PHỤ NỮ TỈNH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "lap e hsmt",
+        "danh gia e hsdt"
+      ]
+    },
+    {
       "notifyNo": "DC2600211096",
       "name": "Xây dựng hệ thống đèn chiếu sáng đường nội bộ bằng năng lượng mặt trời thuộc Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
@@ -1334,56 +1385,12 @@
         "lap e hsmt",
         "danh gia e hsdt"
       ]
-    },
-    {
-      "notifyNo": "DC2600213017",
-      "name": "Nâng cấp giao diện và hệ thống bảo mật website gialaitv.vn",
-      "investor": "BÁO VÀ PHÁT THANH, TRUYỀN HÌNH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600220507",
-      "name": "Gói thầu TV-02: Tư vấn điều chỉnh Dự án đầu tư phát triển cao su xã Ia O, huyện Ia Grai, tỉnh Gia Lai",
-      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN 715",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600220488",
-      "name": "Gói thầu TV-01: Tư vấn điều chỉnh Dự án đầu tư phát triển cao su tại xã Ia Chía, huyện Ia Grai, tỉnh Gia Lai",
-      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN 715",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600219426",
-      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị",
-      "investor": "Sở Y tế tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1232,
-  "afterCount": 1232,
+  "beforeCount": 1233,
+  "afterCount": 1233,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

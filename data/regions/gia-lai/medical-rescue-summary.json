@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-22T02:11:23.906Z",
+  "rescuedAt": "2026-12-22T06:46:43.833Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 598,
+      "count": 593,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 18,
+      "count": 19,
       "error": ""
     },
     {
@@ -102,7 +102,7 @@
     {
       "name": "Địa danh Đak Pơ",
       "success": true,
-      "count": 10,
+      "count": 12,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 113,
+      "count": 115,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 123,
+      "count": 126,
       "error": ""
     },
     {
@@ -210,13 +210,13 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 69,
+      "count": 70,
       "error": ""
     },
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 69,
+      "count": 77,
       "error": ""
     },
     {
@@ -281,26 +281,27 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1486,
-  "acceptedCount": 61,
-  "rejectedCount": 1425,
+  "candidateCount": 1499,
+  "acceptedCount": 62,
+  "rejectedCount": 1437,
   "rejectedReasons": {
-    "excluded:xay dung": 526,
-    "insufficient-medical-context": 372,
-    "excluded:tu van": 337,
+    "excluded:xay dung": 528,
+    "insufficient-medical-context": 373,
+    "excluded:tu van": 342,
     "excluded:sua chua": 54,
-    "excluded:xay lap": 42,
+    "excluded:xay lap": 45,
     "excluded:cai tao": 21,
-    "excluded:bao hiem": 11,
+    "excluded:bao hiem": 12,
     "excluded:may tinh": 9,
     "excluded:bao ve": 7,
     "excluded:cong nghe thong tin": 6,
-    "excluded:giam sat thi cong": 6,
+    "excluded:giam sat thi cong": 5,
     "excluded:van phong pham": 4,
     "excluded:trang phuc": 3,
     "excluded:phan bon": 3,
     "excluded:thuc pham": 3,
     "excluded:tham dinh": 3,
+    "excluded:bao tri": 2,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:cay xanh": 2,
     "excluded:rac thai": 2,
@@ -312,11 +313,24 @@
     "excluded:waste-operations": 1,
     "excluded:tham tra bao cao kinh te": 1,
     "excluded:kiem dinh": 1,
-    "excluded:bao tri": 1,
     "excluded:in an": 1,
     "excluded:chat thai": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600638223",
+      "name": "Gói thầu cung ứng máy thổi khí cạn, máy bơm chìm nước thải của hệ thống xử lý nước thải thuộc Bệnh viện ĐKKV Bồng Sơn",
+      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
+      "accepted": true,
+      "score": 135,
+      "reason": "medical-investor+medical-drug-supply",
+      "matched": [
+        "benh vien",
+        "da khoa",
+        "thuoc",
+        "cung ung"
+      ]
+    },
     {
       "notifyNo": "IB2600642404",
       "name": "Sửa chữa tủ phân lập cách ly pha chế thuốc của Bệnh viện Đa khoa Gia Lai",
@@ -929,25 +943,34 @@
         "vat tu",
         "mua"
       ]
-    },
-    {
-      "notifyNo": "IB2600613631",
-      "name": "Gói thầu số 2: Mua vật tư y tế dùng cho chấn thương chỉnh hình và nha khoa",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "nha khoa",
-        "benh vien",
-        "da khoa",
-        "vat tu",
-        "mua"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600635384",
+      "name": "Mua vật tư khai thác vườn cây cao su năm 2027",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "vat tu",
+        "mua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600638247",
+      "name": "Bảo trì, bảo dưỡng 04 thang máy hiệu Mitsubishi có tải trọng 1.600kg tại khu khám kỹ thuật nghiệp vụ 5 tầng thuộc Bệnh viện ĐKKV Bồng Sơn",
+      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:bao tri",
+      "matched": [
+        "bao tri",
+        "bao duong",
+        "thang may"
+      ]
+    },
     {
       "notifyNo": "IB2600642955",
       "name": "Gói thầu số 01: Mua sắm, lắp đặt màn hình LED phục vụ biểu diễn tại sân khấu lớn thuộc Rạp biểu diễn Nhà hát Nghệ thuật truyền thống tỉnh",
@@ -1360,18 +1383,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600635384",
-      "name": "Mua vật tư khai thác vườn cây cao su năm 2027",
-      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "vat tu",
-        "mua"
-      ]
-    },
-    {
       "notifyNo": "IB2600636980",
       "name": "Gói thầu 01: Đầu tư 02 máy kéo + 03 dàn cày 7 chảo",
       "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ PRÔNG",
@@ -1388,24 +1399,12 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "IB2600633407",
-      "name": "Thuê phần mềm quản lý bệnh viện (HIS/LIS), phần mềm quản lý bệnh án điện tử (EMR), phần mềm quản lý chẩn đoán hình ảnh (RIS/PACS) tại Bệnh viện Lao và Bệnh phổi Pleiku năm 2027 - 2030",
-      "investor": "Bệnh viện Lao và Bệnh phổi Pleiku",
-      "accepted": false,
-      "score": 90,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "benh vien",
-        "chan doan"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1232,
-  "afterCount": 1232,
+  "beforeCount": 1233,
+  "afterCount": 1233,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
