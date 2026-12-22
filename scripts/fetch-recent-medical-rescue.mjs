@@ -6,7 +6,9 @@ import {
   classifyMedicalTender,
   MEDICAL_SCOPE_VERSION,
   medicalCategory,
+  normalizeMedicalText,
 } from "./medical-scope.mjs";
+import { extractOnlineReofferTechnicalRequirements } from "./technical-requirements.mjs";
 import { buildOfficialSourceUrl } from "./official-source.mjs";
 import { preserveTenderBidderCount, normalizeTenderDisclosedNames, uniqueDisclosedNames } from "./official-detail-preservation.mjs";
 import { createRescueRuntime } from "./rescue-runtime.mjs";
@@ -73,7 +75,7 @@ async function mapLimited(values, concurrency, mapper) {
   return output;
 }
 
-async function postJson(body, timeoutMs = rescueRuntime.nextRequestTimeoutMs()) {
+async function postJson(body, timeoutMs = rescueRuntime.nextRequestTimeoutMs(), url = SEARCH_URL) {
   let lastError;
   for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt += 1) {
     try {
@@ -81,7 +83,7 @@ async function postJson(body, timeoutMs = rescueRuntime.nextRequestTimeoutMs()) 
         timeoutMs,
         rescueRuntime.nextRequestTimeoutMs(`gọi nguồn công khai lần ${attempt}/${MAX_ATTEMPTS}`),
       );
-      const response = await fetch(SEARCH_URL, {
+      const response = await fetch(url, {
         method: "POST",
         headers: {
           Accept: "application/json",
@@ -244,6 +246,7 @@ function normalizeItem(item, region) {
     processApply: compact(item.processApply || "LDT", 80),
     stepCode: compact(item.stepCode, 120),
     notifyNo,
+    ...(item.goodsNames?.length ? {goodsNames: item.goodsNames} : {}),
     name,
     regionSlug: region.slug,
     region: region.name,
@@ -376,7 +379,7 @@ if (!sourceUnique.size) {
 // One bounded, paginated migration for both historical province codes. Only
 // verified positive rows may supplement the normal scan; a historical search
 // never removes stored rows or replaces the 30-day audit.
-const historyVersion = "clinical-goods-2";
+const historyVersion = "clinical-goods-3";
 const runClinicalHistory = slug === "gia-lai" && summaryFileName === "rapid-medical-rescue-summary.json"
   && previous.collection?.clinicalGoodsHistoryVersion !== historyVersion;
 if (runClinicalHistory) {
@@ -384,7 +387,7 @@ if (runClinicalHistory) {
   for (const term of ["đồ vải", "khăn mổ", "khăn trải bàn mổ", "gói đồ hấp", "thiết bị đào tạo",
     "mô hình giải phẫu", "mô phỏng đỡ đẻ", "mô phỏng nghe tim phổi", "surgical drape", "patient simulator",
     "Trường Cao đẳng Y tế Gia Lai", "Trường Cao đẳng Y tế Bình Định",
-    "quần áo bệnh nhân", "patient gowns", "patient linen"]) {
+    "quần áo bệnh nhân", "patient gowns", "patient linen", "trang phục y tế", "áo mổ", "áo phẫu thuật", "surgical gown", "surgical gowns"]) {
     const rows = await fetchAllPages(page => {
       const payload = provincePayload(page, dates.from, dates.to, provinceCodes);
       Object.assign(payload[0].query[0], {keyWord: term, matchFields: ["bidName", "investorName"]});
@@ -392,7 +395,10 @@ if (runClinicalHistory) {
     }, `Đối chiếu lịch sử lâm sàng: ${term}`);
     for (const row of rows) {
       const key = canonicalNotifyNo(row.notifyNo);
-      if (key && !sourceUnique.has(key) && classifyMedicalTender(row).accepted) sourceUnique.set(key, row);
+      if (key && !sourceUnique.has(key)) {
+        await enrichClinicalUniform(row);
+        if (classifyMedicalTender(row).accepted) sourceUnique.set(key, row);
+      }
     }
   }
 }
@@ -435,7 +441,19 @@ if (scanIsolators) {
 }
 const rejectedDiagnostics = [];
 const rejectedReasons = new Map();
+// Never infer clinical use from ordinary uniforms. Inspect only the public
+// online reoffer goods table; propagate fetch failures rather than dropping rows.
+async function enrichClinicalUniform(row) {
+  if (row.bidForm !== "CGTTRG" || !row.id || classifyMedicalTender(row).accepted
+    || !/trang phuc|do vai|uniform|linen/.test(normalizeMedicalText(row.bidName || row.name))) return;
+  const payload = await postJson({id:row.notifyId || row.id, processApply:row.processApply || "LDT"}, undefined,
+    "https://muasamcong.mof.gov.vn/o/egp-portal-contractor-selection-v2/services/lcnt_tbmcgtt_hsmt");
+  const evidence = extractOnlineReofferTechnicalRequirements(payload).items.map(x => x.name)
+    .filter(name => classifyMedicalTender({...row,goodsNames:[name]}).accepted);
+  if (evidence.length) row.goodsNames = [...new Set(evidence)];
+}
 for (const [key, item] of sourceUnique) {
+  await enrichClinicalUniform(item);
   const result = classifyMedicalTender(item);
   const diagnostic = {
     notifyNo: key,
