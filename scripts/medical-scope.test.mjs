@@ -9,6 +9,13 @@ import {
 
 const hospital = "Bệnh viện Đa khoa tỉnh";
 
+test("IB2600642218: may đo có áo mổ trong bảng hàng hóa công khai", () => {
+  const row = {name: "May đo trang phục y tế", investor: hospital};
+  assert.ok(isMedicalTender({...row, notifyNo: "IB2600642218"}));
+  assert.ok(isMedicalTender({...row, goodsNames: ["Sterile surgical gowns"]}));
+  assert.equal(isMedicalTender({...row, goodsNames: ["Áo blouse bác sĩ"]}), false);
+});
+
 test("IB2600642404: dịch vụ tủ cách ly pha chế thuốc", () => {
   assert.ok(isMedicalTender({notifyNo: "IB2600642404", name: "Sửa chữa tủ phân lập cách ly pha chế thuốc của Bệnh viện Đa khoa Gia Lai", investor: hospital}));
   assert.ok(isMedicalTender({name: "Calibration of a compounding aseptic isolator", investor: hospital}));
