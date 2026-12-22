@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-22T16:16:26.535Z",
+  "auditedAt": "2026-12-22T19:20:49.995Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 600,
+      "count": 601,
       "error": ""
     },
     {
@@ -271,12 +271,12 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1452,
+  "candidateCount": 1453,
   "acceptedCount": 45,
-  "rejectedCount": 1407,
+  "rejectedCount": 1408,
   "rejectedReasons": {
     "excluded:xay dung": 512,
-    "insufficient-medical-context": 361,
+    "insufficient-medical-context": 362,
     "excluded:tu van": 341,
     "excluded:sua chua": 53,
     "excluded:xay lap": 47,
@@ -930,6 +930,15 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600644013",
+      "name": "Gói thầu số 01: Thay mới thiết bị tại Cụm thông tin cơ sở Cửa khẩu quốc tế Lệ Thanh",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "DC2600231996",
       "name": "Gói TV2: Tư vấn thẩm định E-HSMT và thẩm định kết quả lựa chọn nhà thầu",
       "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
@@ -1379,18 +1388,6 @@
         "tu van",
         "lap e hsmt",
         "danh gia e hsdt"
-      ]
-    },
-    {
-      "notifyNo": "DC2600224742",
-      "name": "Thu gom, vận chuyển và xử lý bao bì thuốc bảo vệ thực vật trên địa bàn xã Hra năm 2026",
-      "investor": "Phòng Kinh tế xã Hra, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:bao ve",
-      "matched": [
-        "bao ve",
-        "bao ve thuc vat"
       ]
     }
   ],

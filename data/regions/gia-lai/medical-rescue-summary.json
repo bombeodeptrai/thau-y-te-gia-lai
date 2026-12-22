@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-22T16:17:05.082Z",
+  "rescuedAt": "2026-12-22T19:21:26.666Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 310,
+      "count": 311,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 600,
+      "count": 601,
       "error": ""
     },
     {
@@ -281,12 +281,12 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1524,
+  "candidateCount": 1525,
   "acceptedCount": 60,
-  "rejectedCount": 1464,
+  "rejectedCount": 1465,
   "rejectedReasons": {
     "excluded:xay dung": 530,
-    "insufficient-medical-context": 388,
+    "insufficient-medical-context": 389,
     "excluded:tu van": 342,
     "excluded:sua chua": 55,
     "excluded:xay lap": 49,
@@ -948,6 +948,15 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600644013",
+      "name": "Gói thầu số 01: Thay mới thiết bị tại Cụm thông tin cơ sở Cửa khẩu quốc tế Lệ Thanh",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "IB2600643001",
       "name": "Mua hóa chất phục vụ chế biến Quý IV năm 2026 và Quý I, II năm 2027",
       "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
@@ -1394,17 +1403,6 @@
       "matched": [
         "mua",
         "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600626233",
-      "name": "Xây dựng và lắp đặt thiết bị",
-      "investor": "NGÂN HÀNG NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN VIỆT NAM CHI NHÁNH BÌNH ĐỊNH",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
       ]
     }
   ],
