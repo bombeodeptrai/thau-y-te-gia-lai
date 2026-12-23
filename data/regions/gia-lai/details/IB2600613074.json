@@ -1,40 +1,649 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 35,
   "bidders": [
     {
-      "id": "7539df9e-a82f-412d-b085-b6884ca43630",
+      "id": "6d0d6035-5be9-40ce-bef2-6a6b58adfc1c",
       "contractorCode": "vn4101134695",
-      "taxCode": "",
+      "taxCode": "4101134695",
       "contractorName": "CÔNG TY TNHH KIẾN TẠO",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2601022495",
       "lotName": "Gói thầu số 2: Mua sắm vật tư xét nghiệm, hóa chất, sinh phẩm chẩn đoán invitro",
       "bidPrice": 576410000,
       "finalPrice": 576410000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-12-04T11:19:11.58",
+      "reason": "không đáp ứng yêu cầu kỹ thuật",
+      "submittedAt": "2026-12-23T10:00:42.388",
       "models": []
     },
     {
-      "id": "a27fb030-b7be-4784-b0d9-39fb26cb0c74",
+      "id": "96cb6ffc-8026-47e7-b760-3d1aa4ff0e38",
       "contractorCode": "vn6001781808",
-      "taxCode": "",
+      "taxCode": "6001781808",
       "contractorName": "CÔNG TY TNHH MEDITECH AUTOMATION",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2601022495",
       "lotName": "Gói thầu số 2: Mua sắm vật tư xét nghiệm, hóa chất, sinh phẩm chẩn đoán invitro",
       "bidPrice": 621620260,
       "finalPrice": 621620260,
-      "winningPrice": 0,
+      "winningPrice": 621620260,
       "reason": "",
-      "submittedAt": "2026-12-04T11:19:11.92",
+      "submittedAt": "2026-12-23T10:00:42.388",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "e49db6f5-68f1-4d51-82e9-e12793728363",
+      "name": "Hóa chất dùng cho xét nghiệm CHOLESTEROL",
+      "model": "XSYS0009",
+      "brand": "CHOL 440",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Mục đích sử dụng: - Thuốc thử chẩn đoán in vitro dùng để định lượng Cholesterol trong huyết thanh hoặc huyết tương người. Thành phần: R1: - Good‘s Buffer 50 mmol/l; - Phenol 5 mmol/l; - 4-aminoantipyrine 0.3 mmol/l; - Cholesterol esterase ≥ 200 U/l; - Cholesterol oxidase ≥ 50 U/l; - Peroxidase ≥ 3 kU/l Độ ổn định và bảo quản: 2-8 độ C Quy cách: R1: 10 × 44 mL ( Lọ 44 ml)",
+      "unit": "Lọ",
+      "quantity": 40,
+      "unitPrice": 161243,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "b406f73e-31d1-4228-b7ae-d3aabd77c1a8",
+      "name": "Hóa chất dùng cho xét nghiệm CREATININE",
+      "model": "XSYS0024",
+      "brand": "CREA 275",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Mục đích sử dụng: - Thuốc thử chẩn đoán in vitro dùng để định lượng Creatinin trong huyết thanh, huyết tương và nước tiểu người. Thành phần: R1: - Sodium Hydroxide ≥ 240 mmol/l R2: - Picric Acid ≥ 26 mmol/l Độ ổn định và bảo quản: 2-8 độ C Quy cách: R1: 5 × 44 mL; R2: 5 × 11 mL",
+      "unit": "Bộ",
+      "quantity": 30,
+      "unitPrice": 125821,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "bf33f6f4-22ba-4bd7-8307-7556f59c76e0",
+      "name": "Dung dịch pha loãng",
+      "model": "TES-DiL-1005",
+      "brand": "Disotonic 5-MEK",
+      "manufacturer": "Công Ty TNHH điện tử và công nghệ sinh học Tesla Chi nhánh Hà Nội",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Dùng để pha loãng máu cho máy xét nghiệm huyết học Nihon Kohden. Thông số kỹ thuật: Trạng thái vật lý : chất lỏng, Màu : Không; Mùi : không; Tính tan : Tan trong nước; pH: 7.35-7.55; Thành phần chính: 2 -Hydroxymethyl-2-nitro-1, 3-propanediol, 0,01%, Sodium chloride (Nacl) 0.44%, Sodium sulphate anhydrous (Na2SO4) 0.97%, Tris 0,2%, muối EDTA Nhiệt độ bảo quản: 1 - 35°C Độ ổn định sau khi mở nắp: 60 ngày. Đóng gói: Thùng/ 18 L",
+      "unit": "Can",
+      "quantity": 18,
+      "unitPrice": 2196000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "96659539-a9fe-4870-9a97-603f98c204ac",
+      "name": "Dung dịch rửa loại thường",
+      "model": "TES-CL720-1012",
+      "brand": "Cleanac 720-MEK",
+      "manufacturer": "Công Ty TNHH điện tử và công nghệ sinh học Tesla Chi nhánh Hà Nội",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Sử dụng làm chất rửa cho máy phân tích huyết học - Trạng thái vật lí: chất lỏng - Màu: xanh ( xanh lá, xanh dương,xanh nhạt) vàng(vàng,vàng nhạt)hoặc không màu - Mùi: nhẹ hoặc không mùi. - Tính tan: Tan trong nước - Thông số kỹ thuật: Độ kiềm Ph: 8.0-8.6 Thành phần nguyên liệu chính: + Axit boric: 0,1 - 0,2% + Ethylene glycol monophenyl ether + Sodium alkyl ether sulphate: 0.069% Nhiệt độ bảo quản: 1°C - 35°C Độ ổn định sau mở nắp trong vòng 180 ngày Đóng gói: 2L",
+      "unit": "Can",
+      "quantity": 14,
+      "unitPrice": 2500000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "1ba3322a-7ec9-4013-8077-ae5fc634aea1",
+      "name": "Hóa chất định lượng Glucose",
+      "model": "XSYS0012",
+      "brand": "GLU 440",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Mục đích sử dụng: - Thuốc thử chẩn đoán định lượng trong ống nghiệm xác định glucose trong huyết thanh người hoặc huyết tương người Thành phần: R1: - Phosphate buffer > 250 mmol/l; - Glucose oxidase > 25 U/ml; - Peroxidase > 2 U/ml; - Phenol 5 mmol/l; - 4-aminoantipyrine ≥ 0.5 mmol/ Độ ổn định và bảo quản: 2-8 độ C. Quy cách: R1: 10 × 44 mL ( Lọ 44 ml)",
+      "unit": "Lọ",
+      "quantity": 40,
+      "unitPrice": 100610,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "e9315301-26db-45b6-ae22-b39d4012bc5f",
+      "name": "Dung dịch để nội kiểm mức bình thường",
+      "model": "DDC-18T2,5N",
+      "brand": "D - check D 2,5 N",
+      "manufacturer": "Diagon Ltd.",
+      "origin": "Hungary",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "D-Check D là một bộ control huyết học được thiết kế để theo dõi độ chính xác của các máy phân tích huyết học tự động và bán tự động sử dụng phương pháp đo trở kháng, mức bình thường Hoá chất dùng trong chẩn đoán in vitro bao gồm hồng cầu người và động vật có vú, bạch cầu mô phỏng và tiểu cầu mô phỏng, chất lỏng giống huyết tương, chất bảo quản. Độ pH: 7,3 Đóng gói: Lọ 2,5ml",
+      "unit": "Lọ",
+      "quantity": 12,
+      "unitPrice": 1980000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "48b32cc2-5021-42f8-ad6d-689db6aedd3d",
+      "name": "Sinh phẩm dùng xác định nhóm máu AB (Anti AB)",
+      "model": "816001",
+      "brand": "Anti AB",
+      "manufacturer": "Spectrum",
+      "origin": "Ai Cập",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Sử dụng phương pháp ngưng kết hệ ABO để định nhóm máu. Phát hiện kháng nguyên A và B trên bề mặt hồng cầu. Lọ 10ml",
+      "unit": "Lọ",
+      "quantity": 2,
+      "unitPrice": 115000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "820dff49-73bd-4601-bada-db56e8493a11",
+      "name": "Sinh phẩm dùng xác định nhóm máu B (Anti B)",
+      "model": "814001",
+      "brand": "Anti B",
+      "manufacturer": "Spectrum",
+      "origin": "Ai Cập",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Sử dụng phương pháp ngưng kết hệ ABO để định nhóm máu. Phát hiện kháng nguyên B trên bề mặt hồng cầu. Lọ 10ml",
+      "unit": "Lọ",
+      "quantity": 2,
+      "unitPrice": 115000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "41c40378-5874-4831-996d-9987e0d09968",
+      "name": "Test xét nghiệm nhanh chẩn đoán viêm gan C",
+      "model": "HCAB010",
+      "brand": "GenBody HCV",
+      "manufacturer": "GenBody Inc.",
+      "origin": "Hàn quốc",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Là xét nghiệm chẩn đoán in vitro dựa trên nguyên lý sắc ký miễn dịch được dùng để định tính phát hiện kháng thể kháng vi rút Viên gan C (HCV) trong huyết thanh, huyết tương hoặc máu toàn phần của người. - Độ nhạy tương đối 99,1%, Độ đặc hiệu tương đối 100% so với phương pháp xét nghiệm Điện hóa phát quang (ECLIA). - Giới hạn phát hiện (LoD): 0.23s/co. - Thể tích mẫu sử dụng: 10µL huyết thanh/huyết tương hoặc 20µL máu toàn phần. - Dạng khay (Cassette). - Đọc kết quả từ 10~15 phút. - Bảo quản ở nhiệt độ từ 2-30°C. - Có chứng nhận phân tích chất lượng COA",
+      "unit": "Test",
+      "quantity": 300,
+      "unitPrice": 25000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "4a3d6380-8a1d-428c-961c-40cfc7353b63",
+      "name": "Test thử nước tiểu 10 thông số",
+      "model": "10334754",
+      "brand": "Multistix 10 SG",
+      "manufacturer": "Siemens Healthcare Diagnostics Inc",
+      "origin": "Mỹ",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "* Bao gồm 11 vạch trong đó có 10 vạch thể hiện 10 thông số : Gluscose, Bilirubin, Ketone, pH, Blood, Protein, Nitrite, Urobilinogen, LeukoCyte, SG cuối cùng là 01 vạch chứng. Phù hợp với máy thử nước tiểu Siemens.",
+      "unit": "Test",
+      "quantity": 2200,
+      "unitPrice": 9500,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "62f92fae-3be9-47d9-9ee8-3a5be6263d4c",
+      "name": "Hóa chất dùng cho xét nghiệm Alanine Aminotransfer ase (ALT)",
+      "model": "XSYS0017",
+      "brand": "ALT/GPT 330",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Mục đích sử dụng: - Thuốc thử chẩn đoán in vitro dùng để định lượng ALT/GPT trong huyết thanh hoặc huyết tương người. Thành phần: - R1: Tris buffer (pH 7.5) ≥ 137.5 mmol/l; - L-Alanine ≥ 709 mmol/l; - LDH (microbial) ≥ 2000 U/l; R2: - CAPSO ≥ 20 mmol/l; - 2-oxoglutarate ≥ 85 mmol/l; - NADH ≥ 1.05 mmol/l Độ ổn định và bảo quản: 2-8 độ C Quy cách: R1: 6 × 44 mL; R2: 6 × 11 mL",
+      "unit": "Bộ",
+      "quantity": 36,
+      "unitPrice": 164803,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "5e76f7f8-c278-47d9-bb74-27f06a50a5bb",
+      "name": "Hóa chất dùng cho xét nghiệm UREA",
+      "model": "XSYS0020",
+      "brand": "UREA 275",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Mục đích sử dụng: - Thuốc thử chẩn đoán in vitro dùng để định lượng Ure trong huyết thanh hoặc huyết tương Thành phần: R1 - Tris Buffer 100 mmol/l - α-Ketoglutarate 5.49 mmol/l - Urease (Jack Bean) ≥ 10 KU/l - GLDH (Microorganism) ≥ 3.8 KU/l R2 - NADH 1.66 mmol/l Độ ổn định và bảo quản: 2-8 độ C Quy cách: R1: 5 x 44 ml, R2: 5 x 11 ml",
+      "unit": "Bộ",
+      "quantity": 30,
+      "unitPrice": 210173,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "d7311576-36a5-4a6c-b2c8-d23c659ba36c",
+      "name": "Hóa chất chuẩn máy sinh hóa mức bình thường",
+      "model": "BLT00080",
+      "brand": "Erba Norm",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Được dùng để theo dõi chính xác và độ lặp lại của các xét nghiệm sinh hóa ở mức bình thường. Thành phần: - Được điều chế từ huyết thanh của con người với các chất phụ gia hóa học và các chất chiết xuất mô có nguồn gốc con người và động vật. Được thêm vào một số loại kháng vi khuẩn, được cung cấp ở dạng đông khô để tăng tính ổn định. Quy cách: 4x5 ml/ Hộp (Lọ/ 5 ml)",
+      "unit": "Lọ",
+      "quantity": 24,
+      "unitPrice": 112460,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "9f2b9acd-90f7-4df3-ac4f-96c5e6df2ada",
+      "name": "Dung dịch ly giải hồng cầu",
+      "model": "TES-LYSE-1023",
+      "brand": "Hemolyse-3N",
+      "manufacturer": "Công Ty TNHH điện tử và công nghệ sinh học Tesla Chi nhánh Hà Nội",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Nguyên lí : thuốc thử xét nghiệm huyết học : là dạng lỏng ưu trương , tác dụng dùng để phá vỡ tế bào hồng cầu giải phóng HGB và đếm tế bào bạch cầu . • Thông số kỹ thuật: Độ kiềm Ph : 7.0-8.0 Áp lực thẩm thấu < 1000 Osm. • Thành phần nguyên liệu chính: 1. Organic quaternary ammonium salt < 5% 2. Sodium chloride < 3.8g/l 3. KCN<0.05% 4. Detergent<5.3% Nhiệt độ bảo quản: 1 - 35°C Độ ổn định sau khi mở nắp: 60 ngày. Đóng gói: 500ml",
+      "unit": "Chai",
+      "quantity": 12,
+      "unitPrice": 2500000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "5a068ff6-f30e-47cf-86e9-f9634f0dc15d",
+      "name": "Test chẩn đoán Sốt xuất huyết kháng nguyên",
+      "model": "DVAG010",
+      "brand": "GenBody Dengue NS1 Ag",
+      "manufacturer": "GenBody Inc.",
+      "origin": "Hàn quốc",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Là xét nghiệm chẩn đoán in vitro dựa trên nguyên lý miễn dịch sắc ký được dùng để phát hiện kháng nguyên Dengue NS1 trong huyết thanh, huyết tương hoặc máu toàn phần của người. - Độ nhạy tương đối 95,2%, Độ đặc hiệu tương đối 98,5% so với RT-PCR. - Thể tích mẫu sử dụng: 100µL huyết thanh, huyết tương hoặc máu toàn phần - Đọc kết quả từ 15~20 phút. - Bảo quản ở nhiệt độ 2-30°C. - Không cần sử dụng dung dịch đệm. - Dạng khay. - Có chứng nhận phân tích chất lượng COA.",
+      "unit": "Test",
+      "quantity": 900,
+      "unitPrice": 65000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "3fed9a74-db14-4c6e-a2e4-2028fae9e6a2",
+      "name": "Test chẩn đoán viêm gan B (HBsAg)",
+      "model": "HBAG010",
+      "brand": "GenBody HBsAg",
+      "manufacturer": "GenBody Inc.",
+      "origin": "Hàn quốc",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Là thiết bị chẩn đoán in vitro dựa trên nguyên lý sắc ký miễn dịch được dùng để định tính phát hiện kháng nguyên bề mặt vi rút viêm gan B (HBsAg) trong huyết thanh, huyết tương hoặc máu toàn phần của người. - Độ nhạy tương đối 100%, Độ đặc hiệu tương đối: 100% so với phương pháp xét nghiệm Miễn dịch hóa phát quang (CMIA). - Giới hạn phát hiện (LoD): 0,24 IU/ml với tỷ lệ dương tính từ 95% trở lên. - Thể tích mẫu sử dụng: 100µL huyết thanh/huyết tương/máu toàn phần. - Không cần dung dịch đệm. - Dạng khay (Cassette). - Đọc kết quả từ 15~20 phút. - Bảo quản ở nhiệt độ 2-30°C. - Dạng khay. - Có chứng nhận phân tích chất lượng COA.",
+      "unit": "Test",
+      "quantity": 600,
+      "unitPrice": 17000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "d6771570-a156-43ba-89fa-e3eee2115784",
+      "name": "Thuốc nhuộm Ziel Neison",
+      "model": "MI 003 ST",
+      "brand": "Bộ nhuộm BK đàm (Ziehl-neelsen)",
+      "manufacturer": "Công ty cổ phần dịch vụ và Thương mại Nam Khoa Biotek",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Thực hiện xét nghiệm soi nhuộm Ziehl Neelsen tìm trực khuẩn kháng acid. Bao gồm 03 chai chứa 100ml dung dịch thuốc nhuộm thành phần là Carbon Fuchsin, Alcohol acid và Methylen Blue.",
+      "unit": "Bộ",
+      "quantity": 2,
+      "unitPrice": 520000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "e138f11e-2231-4c20-857d-ffb783169faf",
+      "name": "Hóa chất dùng cho xét nghiệm Aspartate Aminotransfer ase (AST)",
+      "model": "XSYS0016",
+      "brand": "AST/GOT 330",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Mục đích sử dụng: - Bộ thuốc thử được sử dụng để định lượng (AST/GOT) bằng phương pháp đo quang in vitro trong huyết thanh hoặc huyết tương. Thành phần: R1: - Tris buffer (pH 7.8) 110 mmol/L - L-aspartic acid 340 mmol/L - LDH ≥2250 U/L - MDH ≥810 U/L - Sodium chloride 200 mmol/L - Sodium azide 0.95 g/L R2: - CAPSO 20 mmol/L - 2-oxoglutarate 85 mmol/L - NADH 1.05 mmol/L - Sodium azide 0.95 g/L Độ ổn định và bảo quản: 2-8 độ C Quy cách: R1: 6 × 44 mL, R2: 6 × 11 mL",
+      "unit": "Bộ",
+      "quantity": 36,
+      "unitPrice": 164803,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "3576d124-d377-4fff-ac75-1d4ad13dcd48",
+      "name": "Hóa chất dùng cho xét nghiệm TRIGLYCERIDES",
+      "model": "XSYS0041",
+      "brand": "TG 440",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Mục đích sử dụng: Thuốc thử chẩn đoán in vitro dùng để định lượng Triglycerid trong huyết thanh và huyết tương người. Thành phần: - Good’s buffer (pH 7.2) 50 mmol/L - 4-Chlorophenol 4 mmol/L - Mg²⁺ 15 mmol/L - ATP 2 mmol/L - Glycerokinase ≥ 0.4 KU/L - Peroxidase ≥ 2.0 KU/L - Lipoproteinlipase ≥ 2.0 KU/L - Glycerol-3-phosphate-Oxidase ≥ 0.5 KU/L - 4-Aminoantipyrine 0.5 mmol/L Độ ổn định và bảo quản: 2-8 độ C Quy cách: R1: 10 x 44ml ( Lọ 44 ml)",
+      "unit": "Lọ",
+      "quantity": 40,
+      "unitPrice": 287692,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "50e7eee6-d0b4-46e2-9f8d-a0dd7c6302bc",
+      "name": "Hóa chất chuẩn máy sinh hóa mức bệnh lý",
+      "model": "BLT00081",
+      "brand": "Erba Path",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Được dùng để theo dõi chính xác và độ lặp lại của các xét nghiệm sinh hóa ở mức bệnh lý. Thành phần: - Được điều chế từ huyết thanh của con người với các chất phụ gia hóa học và các chất chiết xuất mô có nguồn gốc con người và động vật. Được thêm vào một số loại kháng vi khuẩn, được cung cấp ở dạng đông khô để tăng tính ổn định. Quy cách: 4x5 ml/Hộp (Lọ/ 5 ml)",
+      "unit": "Lọ",
+      "quantity": 24,
+      "unitPrice": 112460,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "49355bcb-b059-42a4-9bfe-fab6978d4b26",
+      "name": "Dung dịch rửa loại đậm đặc",
+      "model": "TES-CL3-1011",
+      "brand": "Cleanac 3-MEK",
+      "manufacturer": "Công Ty TNHH điện tử và công nghệ sinh học Tesla Chi nhánh Hà Nội",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Dùng làm chất rửa cho máy phân tích huyết học hãng Nihon Kohden Trạng thái vật lí: chất lỏng Tính tan: Tan trong nước Màu: vàng hoặc vàng-xanh lá Mùi: khó chịu (clo) • Thông số kỹ thuật: Độ kiềm Ph : 10 - 13.0 Thành phần nguyên liệu chính: Sodium hypoclorit 1.3% Sodium hydrate <2.0% Buffer<1.0% Nhiệt độ bảo quản 1-30°C Độ ổn định sau mở nắp ≥ 90 ngày Đóng gói: Thùng /5 L",
+      "unit": "Can",
+      "quantity": 8,
+      "unitPrice": 1800000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "db99c6af-d58a-4538-8877-097600587719",
+      "name": "Dung dịch để nội kiểm mức cao",
+      "model": "DDC-18T2,5H",
+      "brand": "D - check D 2,5 H",
+      "manufacturer": "Diagon Ltd.",
+      "origin": "Hungary",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "D-Check D là một bộ control huyết học được thiết kế để theo dõi độ chính xác của các máy phân tích huyết học tự động và bán tự động sử dụng phương pháp đo trở kháng, mức cao Hoá chất dùng trong chẩn đoán in vitro bao gồm hồng cầu người và động vật có vú, bạch cầu mô phỏng và tiểu cầu mô phỏng, chất lỏng giống huyết tương, chất bảo quản. Độ pH: 7,3 Đóng gói: Lọ 2,5ml",
+      "unit": "Lọ",
+      "quantity": 12,
+      "unitPrice": 1980000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "97e0c81b-ffd6-4908-b41b-678597d53dc6",
+      "name": "Hóa chất khử trùng",
+      "model": "Cloramin B",
+      "brand": "Cloramin B",
+      "manufacturer": "Shouguang Nuomeng Chemical Co.,LTD",
+      "origin": "Trung Quốc",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Hàm lượng Clor hoạt tính 25%.",
+      "unit": "Kg",
+      "quantity": 200,
+      "unitPrice": 175000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "7fb89537-1fae-449e-8096-0a4ced315de1",
+      "name": "Test thử đường huyết",
+      "model": "VGS01-011, VGS01-012, VGS01-013, VGS01-014, VGS01-015, VGS01-016, VGS01-017, VGS01-018, VGS01-019, VGS01-01A",
+      "brand": "Bộ que thử tiểu đường",
+      "manufacturer": "VivaChek Biotech (Hangzhou) Co., Ltd",
+      "origin": "Trung Quốc",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Công nghệ: Cảm biến sinh học/Điện hóa Mỗi que thử chứa các thành phần phản ứng hóa học sau: Glucose oxidase < 25 IU, Chất trung gian (Mediator) < 300 µg. Thời gian đo: 5 giây Lượng mẫu tối thiểu: 0.5 µL Loại mẫu xét nghiệm: Máu tươi toàn phần từ mao mạch Tỷ lệ hồng cầu (HCT): 20 - 70% Dải đo đường huyết: 10-600mg/dL (0.6-33.3 mmol/L ) Hiệu chỉnh kết quả: Plasma tương đương Có tặng kèm máy.",
+      "unit": "Test",
+      "quantity": 400,
+      "unitPrice": 8000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "210fe38a-b219-40c8-a859-a6eb5dfabd28",
+      "name": "Viên khử khuẩn",
+      "model": "SPR25",
+      "brand": "Presept 2.5",
+      "manufacturer": "Medentech Limited",
+      "origin": "Ireland",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Viên sủi khử khuẩn, thành phần 2,5g Troclosene Sodium - Dạng viên sủi tan nhanh trong nước, dùng khử khuẩn bề mặt, đồ vải, diệt vi khuẩn gram âm & gram dương Hoạt động hiệu quả kể cả khi có sự hiện diện chất hữu cơ. - Sản phẩm đạt tiêu chuẩn nồng độ pH acid nằm trong khoảng 5,0 - 6,5, nồng độ pH 6.2 là nồng độ đem đến độ kháng khuẩn tối ưu nhất mà sản phẩm đạt được trong quá trình sử dụng. - 1 viên nặng 5g có thành phần: hoạt chất Troclosene Sodium 50% tương đương 2.5g/viên, Apidic acid 1,2g/viên tương đương 24%. trọng lượng 1 viên",
+      "unit": "Viên",
+      "quantity": 400,
+      "unitPrice": 8300,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "8ee8cbaa-0525-46f0-953f-ac33d6f41c19",
+      "name": "Hóa chất dùng cho xét nghiệm URIC ACID",
+      "model": "XSYS0021",
+      "brand": "UA 275",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Mục đích sử dụng: - Bộ thuốc thử được sử dụng để định lượng Acid Uric bằng phương pháp đo quang in vitro trong huyết thanh hoặc huyết tương người Thành phần: - R1: Pipes Buffer (pH 7.0) 50 mmol/L - 4-AAP 0.375 mmol/L - Uricase ≥ 0.2 kU/L - Sodium azide 0.5 g/L R2: - Pipes Buffer (pH 7.0) 50 mmol/L - TOOS 1.92 mmol/L - Peroxidase ≥ 5 kU/L - Sodium azide 0.5 g/L Độ ổn định và bảo quản: 2-8 độ C Quy cách: R1: 5 × 44 mL, R2: 5 × 11 mL",
+      "unit": "Bộ",
+      "quantity": 30,
+      "unitPrice": 263580,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "58af0460-8fb4-42cd-8037-65d1331d24fa",
+      "name": "Hóa chất hiệu chuẩn dùng cho các thông số xét nghiệm sinh hoá",
+      "model": "XSYS0034",
+      "brand": "XL MULTICAL",
+      "manufacturer": "Erba",
+      "origin": "Sec",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Là một calibrator đông khô dựa trên huyết thanh người. Nồng độ và đặc tính phù hợp với chuẩn của các thử nghiệm hóa học lâm sàng trên máy phân tích hóa học lâm sàng tự động. Quy cách: Hộp 4 x 3ml",
+      "unit": "Lọ",
+      "quantity": 24,
+      "unitPrice": 150306,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "dda15b35-40a8-4941-9ac3-b0666d021828",
+      "name": "Dung dịch Cidezyme",
+      "model": "2258",
+      "brand": "CIDEZYME",
+      "manufacturer": "Weimann Products, LLC",
+      "origin": "Mỹ",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Dung dịch tẩy rửa dụng cụ y tế hoạt tính enzyme: -Thành phần: hoạt chất enzyme Protease subtilisin 0.5 %, Dinatri tetraborate, Natri dietylentriamin pentametylen phosphonate, chất hoạt động bề mặt (amphoteric & non-ionic surfactant). -pH: 7.8-8.8 Chai: 1000 ml",
+      "unit": "Chai",
+      "quantity": 2,
+      "unitPrice": 750000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "fedff15d-0d71-4824-8c48-74f6720a76a7",
+      "name": "Dung dịch khử khuẩn dụng cụ",
+      "model": "20391",
+      "brand": "CIDEX OPA Solution",
+      "manufacturer": "Systagenix Wound Management Manufacturing Limited",
+      "origin": "Anh",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Dung dịch khử khuẩn mức độ cao dụng cụ y tế chứa thành phần: Ortho -Phthalaldehyde 0,55%. Can ≥3.78 lít",
+      "unit": "Can",
+      "quantity": 2,
+      "unitPrice": 1100000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "2fc613d2-b784-45a5-90ac-5d7abc65b8ef",
+      "name": "Hóa chất chẩn đoán HbA1c",
+      "model": "0130",
+      "brand": "PocketChem A1c Test Kit",
+      "manufacturer": "EKF Diagnostics GmbH",
+      "origin": "Đức",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Kit là hóa chất chuẩn đoán trong xét nghiệm tiểu đường, thành phần bao gồm: Cartridge Vial: PMMA Buffer + Lysing reagent: Water, Ammonium Chloride, Sodium deoxycholate Monohydrate, Sodium azide. Cartridge top: Polypropylene Ball bearing: Steel A1c reagent (boronate conjugate): Eosin-5-thioreidyl-phenylboronic acid, triethylammonium salt Sampling Stick: PMMA, EDTA, Triton X-100 1 bộ test bao gồm: 01 que lấy mẫu và 01 lọ hóa chất Phù hợp với máy xét nghiệm HbA1c PocketChem A1c",
+      "unit": "Test",
+      "quantity": 400,
+      "unitPrice": 90000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "2704595f-9356-436c-be0b-9d48dd4df1d1",
+      "name": "Sinh phẩm dùng xác định nhóm máu A (Anti A)",
+      "model": "810001",
+      "brand": "Anti A",
+      "manufacturer": "Spectrum",
+      "origin": "Ai Cập",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Sử dụng phương pháp ngưng kết hệ ABO để định nhóm máu. Phát hiện kháng nguyên A trên bề mặt hồng cầu. Lọ 10ml",
+      "unit": "Lọ",
+      "quantity": 2,
+      "unitPrice": 115000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    },
+    {
+      "id": "96a6ed89-ca0e-4c8d-a1ee-389b234be73a",
+      "name": "Dung dịch rửa thường xuyên",
+      "model": "TES-CL-1010",
+      "brand": "Cleanac-MEK",
+      "manufacturer": "Công Ty TNHH điện tử và công nghệ sinh học Tesla Chi nhánh Hà Nội",
+      "origin": "Việt Nam",
+      "manufactureYear": "Năm 2026 trở về sau",
+      "specification": "Dùng làm chất rửa cho máy phân tích huyết học Nihon Kohden Thông số kỹ thuật: Trạng thái vật lí: chất lỏng; Màu: xanh lá; Mùi: nhẹ; pH : 7,7 -8.3; Tính tan: Tính tan trong nước Thành phần chính: Polyoxyethylene tridecylether: 0.049%; Polyoxyethylene nonylphenyl ether 0,05%, Ethylene glycol monophenyl ether 0,33% Nhiệt độ bảo quản: 1 - 35°C Độ ổn định sau khi mở nắp: 180 ngày Đóng gói: Thùng /5 L",
+      "unit": "Can",
+      "quantity": 6,
+      "unitPrice": 2400000,
+      "winnerNames": [
+        "CÔNG TY TNHH MEDITECH AUTOMATION"
+      ],
+      "decisionNo": "337/QĐ-TTYTVC",
+      "decisionDate": "2026-12-23T10:00:40",
+      "resultPublishedDate": "2026-12-23T10:00:42"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -59,7 +668,7 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
+  "modelDisclosure": "winning-bidders-only",
   "sourceIdentity": {
     "notifyNo": "IB2600613074",
     "notifyId": "bd31a99c-e3dd-4e4f-bbe0-b00f79e68c19",
@@ -67,5 +676,5 @@
     "bidForm": "CHCT",
     "sourceStage": "official-public-search"
   },
-  "fetchedAt": "2026-12-23T05:16:07.037Z"
+  "fetchedAt": "2026-12-23T08:01:27.541Z"
 }
