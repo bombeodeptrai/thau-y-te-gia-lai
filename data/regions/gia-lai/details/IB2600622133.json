@@ -1,55 +1,90 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 1,
   "bidders": [
     {
-      "id": "39f36604-4208-4e14-a762-b149486b4ddf",
+      "id": "531c1e8e-bdea-4004-aa90-8981a4254786",
       "contractorCode": "vn0107725168",
-      "taxCode": "",
+      "taxCode": "0107725168",
       "contractorName": "CÔNG TY TNHH CÔNG NGHỆ THƯƠNG MẠI ĐÔNG THÀNH",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2601043612",
       "lotName": "Gói thầu MS-04: Mua sắm, lắp đặt trang thiết bị y tế",
       "bidPrice": 809299000,
       "finalPrice": 809299000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-12-10T10:02:15.025",
+      "reason": "Nhà thầu không đáp ứng yêu cầu về kỹ thuật",
+      "submittedAt": "2026-12-23T15:27:05.549",
       "models": []
     },
     {
-      "id": "529908eb-d3b7-45ad-99ab-7441f81af809",
+      "id": "390a9c9e-a7a7-4b67-a2bb-a88d39584691",
       "contractorCode": "vn0109686683",
-      "taxCode": "",
+      "taxCode": "0109686683",
       "contractorName": "CÔNG TY TNHH THƯƠNG MẠI CÔNG NGHỆ CAO THÁI SƠN",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2601043612",
       "lotName": "Gói thầu MS-04: Mua sắm, lắp đặt trang thiết bị y tế",
       "bidPrice": 879000000,
       "finalPrice": 879000000,
-      "winningPrice": 0,
+      "winningPrice": 879000000,
       "reason": "",
-      "submittedAt": "2026-12-10T10:02:15.325",
+      "submittedAt": "2026-12-23T15:27:05.549",
       "models": []
     },
     {
-      "id": "9d907318-e97d-4d0f-b800-c253f9a0ec1e",
+      "id": "cdd963ec-25bb-4f00-9325-605a41d0419c",
       "contractorCode": "vn0108599011",
-      "taxCode": "",
+      "taxCode": "0108599011",
       "contractorName": "CÔNG TY CỔ PHẦN CÔNG NGHỆ DUY TIÊN - HÀ NAM",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2601043612",
       "lotName": "Gói thầu MS-04: Mua sắm, lắp đặt trang thiết bị y tế",
       "bidPrice": 880000000,
       "finalPrice": 880000000,
       "winningPrice": 0,
+      "reason": "Nhà thầu xếp hạng thứ hai",
+      "submittedAt": "2026-12-23T15:27:05.549",
+      "models": []
+    },
+    {
+      "id": "03a276c3-9596-4b25-ba4a-d65db71caf21",
+      "contractorCode": "vn0106283950",
+      "taxCode": "0106283950",
+      "contractorName": "CÔNG TY TNHH PHÁT TRIỂN KỸ THUẬT Y TẾ ĐÔNG ĐÔ",
+      "status": "won",
+      "lotNo": "BP2601043612",
+      "lotName": "Gói thầu MS-04: Mua sắm, lắp đặt trang thiết bị y tế",
+      "bidPrice": 879000000,
+      "finalPrice": 879000000,
+      "winningPrice": 879000000,
       "reason": "",
-      "submittedAt": "2026-12-10T10:02:15.519",
+      "submittedAt": "2026-12-23T15:27:05.549",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "fa0fa8e6-c529-40ec-8501-1b0c9b10efe3",
+      "name": "Máy siêu âm xách tay màu với 2 đầu dò",
+      "model": "Versana Active",
+      "brand": "GE Healthcare",
+      "manufacturer": "GE Medical Systems (China) Co., Ltd.",
+      "origin": "Trung Quốc",
+      "manufactureYear": "2026 trở về sau",
+      "specification": "Cấu hình, tính năng kỹ thuật cơ bản được liệt kê rõ trong bảng chào đáp ứng thông số kỹ thuật",
+      "unit": "Cái",
+      "quantity": 1,
+      "unitPrice": 879000000,
+      "winnerNames": [
+        "Liên danh nhà thầu Thái Sơn"
+      ],
+      "decisionNo": "2774/QĐ-SĐ",
+      "decisionDate": "2026-12-23T15:27:04",
+      "resultPublishedDate": "2026-12-23T15:27:05"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -74,7 +109,7 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
+  "modelDisclosure": "winning-bidders-only",
   "sourceIdentity": {
     "notifyNo": "IB2600622133",
     "notifyId": "1051bd2e-6ac1-4ed1-8e6e-8a15ba51b0ad",
@@ -82,5 +117,5 @@
     "bidForm": "DTRR",
     "sourceStage": "official-public-search"
   },
-  "fetchedAt": "2026-12-23T08:01:05.562Z"
+  "fetchedAt": "2026-12-23T10:45:19.664Z"
 }
