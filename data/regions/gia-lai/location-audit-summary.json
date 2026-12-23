@@ -1,26 +1,26 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-23T05:16:04.490Z",
+  "auditedAt": "2026-12-23T10:00:54.419Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 591,
+      "count": 584,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 24,
+      "count": 26,
       "error": ""
     },
     {
       "term": "Pleiku",
       "success": true,
-      "count": 35,
+      "count": 34,
       "error": ""
     },
     {
@@ -68,13 +68,13 @@
     {
       "term": "Chư Sê",
       "success": true,
-      "count": 18,
+      "count": 17,
       "error": ""
     },
     {
       "term": "Chư Pưh",
       "success": true,
-      "count": 19,
+      "count": 20,
       "error": ""
     },
     {
@@ -104,7 +104,7 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 30,
+      "count": 33,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 117,
+      "count": 114,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 87,
+      "count": 88,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 126,
+      "count": 125,
       "error": ""
     },
     {
@@ -188,19 +188,19 @@
     {
       "term": "Tuy Phước",
       "success": true,
-      "count": 70,
+      "count": 69,
       "error": ""
     },
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 55,
+      "count": 54,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 72,
+      "count": 70,
       "error": ""
     },
     {
@@ -271,22 +271,22 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1443,
-  "acceptedCount": 43,
-  "rejectedCount": 1400,
+  "candidateCount": 1436,
+  "acceptedCount": 42,
+  "rejectedCount": 1394,
   "rejectedReasons": {
-    "excluded:xay dung": 510,
-    "insufficient-medical-context": 363,
-    "excluded:tu van": 329,
-    "excluded:sua chua": 56,
-    "excluded:xay lap": 49,
+    "excluded:xay dung": 506,
+    "insufficient-medical-context": 365,
+    "excluded:tu van": 322,
+    "excluded:sua chua": 58,
+    "excluded:xay lap": 51,
     "excluded:cai tao": 25,
     "excluded:bao hiem": 12,
     "excluded:may tinh": 9,
-    "excluded:bao ve": 4,
     "excluded:giam sat thi cong": 4,
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
+    "excluded:bao ve": 3,
     "excluded:thuc pham": 3,
     "excluded:cay xanh": 3,
     "excluded:tham dinh": 3,
@@ -763,21 +763,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600615954",
-      "name": "Mua sắm chiếu, nệm, đồ vải tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 195,
-      "reason": "explicit-medical-title+medical-investor+medical-context-supply",
-      "matched": [
-        "khăn trải bàn mổ",
-        "khăn gói đồ hấp",
-        "trung tam y te",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
       "notifyNo": "IB2600614097",
       "name": "Mua vật tư y tế, hóa chất, vật tư xét nghiệm và thiết bị y tế phục vụ công tác khám chữa bệnh của Trung tâm Y tế Hoài Nhơn năm 2027 - 2028",
       "investor": "Trung tâm Y tế Hoài Nhơn",
@@ -926,9 +911,91 @@
         "kham benh",
         "chua benh"
       ]
+    },
+    {
+      "notifyNo": "IB2600633929",
+      "name": "Mua sắm vật tư y tế, công cụ, dụng cụ để phục vụ công tác khám bệnh, chữa bệnh của Trung tâm Y tế Vĩnh Thạnh năm 2027 - 2028",
+      "investor": "TRUNG TÂM Y TẾ VĨNH THẠNH",
+      "accepted": true,
+      "score": 165,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "trung tam y te",
+        "vat tu",
+        "mua",
+        "mua sam",
+        "kham benh",
+        "chua benh"
+      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600644143",
+      "name": "Thi công xây dựng công trình và hệ thống điện chiếu sáng (GĐ 02)",
+      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "DC2600225859",
+      "name": "Đầu tư lắp đặt hệ thống camera an ninh tại xã Ia Mơ, tỉnh Gia Lai (Giai đoạn 2)",
+      "investor": "CÔNG AN XÃ IA MƠ",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600211546",
+      "name": "Mua sắm mới 02 máy photocopy phục vụ công tác",
+      "investor": "Văn phòng Tỉnh ủy Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "DC2600232175",
+      "name": "Mời cơm đại biểu dự Hội nghị tổng kết công tác kiểm tra, giám sát năm 2026",
+      "investor": "Ủy ban Kiểm tra Tỉnh ủy Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600232149",
+      "name": "Thi công sửa chữa các Nhà máy nước sạch",
+      "investor": "Trung tâm Nước sạch nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:sua chua",
+      "matched": [
+        "sua chua"
+      ]
+    },
+    {
+      "notifyNo": "DC2600232143",
+      "name": "Tư vấn giám sát thi công sửa chữa các Nhà máy nước sạch",
+      "investor": "Trung tâm Nước sạch nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:sua chua",
+      "matched": [
+        "sua chua",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
     {
       "notifyNo": "DC2600212243",
       "name": "Mua sắm hàng tiếp thị cho Agribank chi nhánh Đông Gia Lai",
@@ -1330,73 +1397,6 @@
       "reason": "insufficient-medical-context",
       "matched": [
         "mua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600637028",
-      "name": "Tư vấn khảo sát, lập Báo cáo nghiên cứu khả thi và cắm cọc giải phóng mặt bằng",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641856",
-      "name": "Toàn bộ khối lượng xây dựng công trình.Dự án: Trường THPT Lê Lợi, hạng mục: Khối nhà học, hành chính quản trị 4 tầng; các hạng mục phụ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641761",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT Số 2 Phan Bội Châu, hạng mục: Xây mới nhà học 04 tầng, 18 phòng học, 03 phòng học bộ môn; các hạng mục phụ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600221971",
-      "name": "Tư vấn thẩm định giá",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van",
-        "tham dinh"
-      ]
-    },
-    {
-      "notifyNo": "DC2600222598",
-      "name": "Tư vấn thẩm tra thiết kế bản vẽ thi công, dự toán và thẩm tra ATGT giai đoạn thiết kế bản vẽ thi công",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600222495",
-      "name": "Tư vấn giám sát khảo sát bước lập thiết kế bản vẽ thi công",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
       ]
     }
   ],
