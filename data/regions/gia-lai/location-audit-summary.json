@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-23T11:29:52.018Z",
+  "auditedAt": "2026-12-23T16:17:03.097Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
@@ -14,7 +14,7 @@
     {
       "term": "Bình Định",
       "success": true,
-      "count": 25,
+      "count": 24,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 116,
+      "count": 115,
       "error": ""
     },
     {
@@ -212,7 +212,7 @@
     {
       "term": "Vân Canh",
       "success": true,
-      "count": 6,
+      "count": 4,
       "error": ""
     },
     {
@@ -271,12 +271,12 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1432,
-  "acceptedCount": 42,
-  "rejectedCount": 1390,
+  "candidateCount": 1428,
+  "acceptedCount": 40,
+  "rejectedCount": 1388,
   "rejectedReasons": {
-    "excluded:xay dung": 508,
-    "insufficient-medical-context": 365,
+    "excluded:xay dung": 507,
+    "insufficient-medical-context": 364,
     "excluded:tu van": 319,
     "excluded:sua chua": 58,
     "excluded:xay lap": 50,
@@ -830,40 +830,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600613074",
-      "name": "Gói thầu số 2: Mua sắm vật tư xét nghiệm, hóa chất, sinh phẩm chẩn đoán invitro",
-      "investor": "Trung tâm Y tế Vân Canh",
-      "accepted": true,
-      "score": 280,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "vat tu xet nghiem",
-        "sinh pham chan doan",
-        "trung tam y te",
-        "hoa chat",
-        "sinh pham",
-        "xet nghiem",
-        "chan doan",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600613281",
-      "name": "Gói thầu số 1: vật tư y tế, công cụ, dụng cụ y tế",
-      "investor": "Trung tâm Y tế Vân Canh",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "dung cu y te",
-        "trung tam y te",
-        "vat tu"
-      ]
-    },
-    {
       "notifyNo": "IB2600636373",
       "name": "Mua sắm hóa chất y tế, sinh phẩm để phục vụ công tác khám bệnh, chữa bệnh của Trung tâm Y tế Vĩnh Thạnh năm 2027 - 2028",
       "investor": "TRUNG TÂM Y TẾ VĨNH THẠNH",
@@ -926,6 +892,36 @@
         "mua sam",
         "kham benh",
         "chua benh"
+      ]
+    },
+    {
+      "notifyNo": "DC2600157304",
+      "name": "May trang phục y tế và đồ vải tại Trung tâm Y tế An Lão năm 2026",
+      "investor": "Trung tâm Y tế An Lão",
+      "accepted": true,
+      "score": 105,
+      "reason": "medical-investor+medical-context-supply",
+      "matched": [
+        "trung tam y te"
+      ]
+    },
+    {
+      "notifyNo": "IB2600627369",
+      "name": "Mua sắm vật tư y tế, hóa chất, sinh phẩm xét nghiệm của Trung tâm Y tế Hoài Ân năm 2027 - 2028",
+      "investor": "TRUNG TÂM Y TẾ HOÀI ÂN",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "vat tu y te",
+        "sinh pham xet nghiem",
+        "trung tam y te",
+        "hoa chat",
+        "sinh pham",
+        "xet nghiem",
+        "vat tu",
+        "mua",
+        "mua sam"
       ]
     }
   ],
