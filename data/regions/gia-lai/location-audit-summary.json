@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-24T09:45:49.028Z",
+  "auditedAt": "2026-12-24T11:29:54.641Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 582,
+      "count": 584,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 115,
+      "count": 116,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1432,
+  "candidateCount": 1435,
   "acceptedCount": 41,
-  "rejectedCount": 1391,
+  "rejectedCount": 1394,
   "rejectedReasons": {
-    "excluded:xay dung": 508,
+    "excluded:xay dung": 509,
     "insufficient-medical-context": 367,
-    "excluded:tu van": 313,
+    "excluded:tu van": 315,
     "excluded:sua chua": 59,
     "excluded:xay lap": 50,
     "excluded:cai tao": 27,
@@ -924,6 +924,29 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600219889",
+      "name": "Tư vấn thẩm định HSYC, thẩm định KQLCNT",
+      "investor": "Công an tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "tham dinh"
+      ]
+    },
+    {
+      "notifyNo": "DC2600219883",
+      "name": "Tư vấn lập HSYC, đánh giá HSĐX",
+      "investor": "Công an tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
       "notifyNo": "DC2600213688",
       "name": "Tài trợ thiết bị dạy học cho Trường THCS Nguyễn Viết Xuân, phường Hội Phú, tỉnh Gia Lai",
       "investor": "ĐẠI HỌC CÔNG NGHIỆP THÀNH PHỐ HỒ CHÍ MINH",
@@ -1362,37 +1385,12 @@
         "tu van",
         "giam sat thi cong"
       ]
-    },
-    {
-      "notifyNo": "IB2600636918",
-      "name": "Mua sắm máy tính để bàn, máy vi tính xách tay, máy in và phần mềm văn phòng cho Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:may tinh",
-      "matched": [
-        "may tinh",
-        "may in"
-      ]
-    },
-    {
-      "notifyNo": "IB2600636916",
-      "name": "Mua bản quyền hệ điều hành, phần mềm văn phòng",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": false,
-      "score": 35,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "benh vien",
-        "da khoa",
-        "mua"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1222,
+  "beforeCount": 1223,
   "afterCount": 1223,
-  "newCount": 1,
+  "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
