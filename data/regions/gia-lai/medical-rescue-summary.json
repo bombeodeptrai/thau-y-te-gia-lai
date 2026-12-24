@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-24T05:02:09.223Z",
+  "rescuedAt": "2026-12-24T09:46:34.244Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 294,
+      "count": 297,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 580,
+      "count": 582,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 34,
+      "count": 35,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 129,
+      "count": 130,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 54,
+      "count": 55,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 81,
+      "count": 82,
       "error": ""
     },
     {
@@ -270,7 +270,7 @@
     {
       "name": "Địa danh Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 17,
+      "count": 18,
       "error": ""
     },
     {
@@ -281,16 +281,16 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1499,
-  "acceptedCount": 55,
-  "rejectedCount": 1444,
+  "candidateCount": 1505,
+  "acceptedCount": 56,
+  "rejectedCount": 1449,
   "rejectedReasons": {
-    "excluded:xay dung": 527,
-    "insufficient-medical-context": 392,
-    "excluded:tu van": 313,
-    "excluded:sua chua": 60,
+    "excluded:xay dung": 526,
+    "insufficient-medical-context": 395,
+    "excluded:tu van": 314,
+    "excluded:sua chua": 61,
     "excluded:xay lap": 52,
-    "excluded:cai tao": 26,
+    "excluded:cai tao": 27,
     "excluded:bao hiem": 13,
     "excluded:may tinh": 9,
     "excluded:cong nghe thong tin": 6,
@@ -316,6 +316,37 @@
     "excluded:chat thai": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600645349",
+      "name": "Mua sắm bổ sung vật tư y tế (lần 10)",
+      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "benh vien",
+        "da khoa",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600607296",
+      "name": "Mua sắm thiết bị xét nghiệm huyết học và nước tiểu",
+      "investor": "Ban quản lý chương trình đầu tư phát triển mạng lưới y tế cơ sở vùng khó khăn",
+      "accepted": true,
+      "score": 165,
+      "reason": "explicit-medical-title+laboratory-analyzer-context",
+      "matched": [
+        "thiết bị xét nghiệm huyết học",
+        "xet nghiem",
+        "huyet hoc",
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600642526",
       "name": "Mua sắm thuốc Generic bổ sung lần 2",
@@ -615,21 +646,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600607296",
-      "name": "Mua sắm thiết bị xét nghiệm huyết học và nước tiểu",
-      "investor": "Ban quản lý chương trình đầu tư phát triển mạng lưới y tế cơ sở vùng khó khăn",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+laboratory-analyzer-context",
-      "matched": [
-        "thiết bị xét nghiệm huyết học",
-        "xet nghiem",
-        "huyet hoc",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
       "notifyNo": "IB2600631103",
       "name": "Mua sắm bổ sung một số hàng hóa rớt thầu, không có nhà thầu tham dự và một số hàng hóa phát sinh do nhu cầu sử dụng tăng cao của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
       "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
@@ -920,32 +936,21 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600613768",
-      "name": "Gói thầu số 3: Mua hóa chất y tế, vật tư xét nghiệm và sinh phẩm chẩn đoán in vitro",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
-      "accepted": true,
-      "score": 280,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "vat tu xet nghiem",
-        "hoa chat y te",
-        "sinh pham chan doan",
-        "chan doan in vitro",
-        "benh vien",
-        "da khoa",
-        "hoa chat",
-        "sinh pham",
-        "xet nghiem",
-        "chan doan",
-        "in vitro",
-        "vat tu",
-        "mua"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600644370",
+      "name": "Gói thầu số 03: Mua sắm thiết bị giáo dục các trường mầm non, tiểu học, trung học năm 2026",
+      "investor": "Ban Quản lý dự án và dịch vụ công ích phường An Bình",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600644143",
       "name": "Thi công xây dựng công trình và hệ thống điện chiếu sáng (GĐ 02)",
@@ -1161,6 +1166,17 @@
       "matched": [
         "trung tam y te",
         "chan doan"
+      ]
+    },
+    {
+      "notifyNo": "IB2600641350",
+      "name": "Toàn bộ khối lượng thi công xây dựng công trình",
+      "investor": "Ban quản lý dịch vụ đô thị và phát triển quỹ đất phường Hoài Nhơn",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
       ]
     },
     {
@@ -1380,34 +1396,12 @@
       "matched": [
         "phan bon"
       ]
-    },
-    {
-      "notifyNo": "IB2600637181",
-      "name": "Thi công xây dựng công trình",
-      "investor": "VĂN PHÒNG HĐND VÀ UBND XÃ AYUN",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600623750",
-      "name": "Bảo hiểm tài sản giai đoạn 2027 - 2029",
-      "investor": "TỔNG CÔNG TY CẢNG HÀNG KHÔNG VIỆT NAM - CTCP",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:bao hiem",
-      "matched": [
-        "bao hiem"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1226,
-  "afterCount": 1226,
+  "beforeCount": 1223,
+  "afterCount": 1223,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
