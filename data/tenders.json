@@ -28,7 +28,7 @@
       "status": "open",
       "sourceStatus": "01",
       "statusForNotify": "",
-      "bidderCount": 0,
+      "bidderCount": null,
       "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-1-tbmt&id=70355265-45e2-4c8e-8909-1c2b9d587fcb&notifyId=70355265-45e2-4c8e-8909-1c2b9d587fcb&inputResultId=&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=ADB&bidMode=1_MTHS&notifyNo=IB2600607296&planNo=PL2600385371&pno=&step=tbmt&isInternet=1&caseKHKQ=&bidForm=DTRR",
       "winnerNames": [],
       "winningPrice": 0,
@@ -44,9 +44,7 @@
       "regionSlugs": [
         "da-nang",
         "gia-lai"
-      ],
-      "sourceBidderCount": null,
-      "sourceStage": "official-public-search"
+      ]
     },
     {
       "id": "48e15f09-6d9c-400c-b93e-a6e79ba2707f",
@@ -2602,7 +2600,7 @@
       "status": "awarded",
       "sourceStatus": "01",
       "statusForNotify": "CNTTT",
-      "bidderCount": 1,
+      "bidderCount": 2,
       "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=ab81e364-765c-409d-9cc8-d2e6f42713ae&notifyId=ab81e364-765c-409d-9cc8-d2e6f42713ae&inputResultId=d1596639-fffb-423f-8b46-754257dc0f7d&bidOpenId=&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2600638306&planNo=PL2600463477&pno=&step=kqlcnt&isInternet=1&caseKHKQ=&bidForm=CGTTRG",
       "winnerNames": [
         "CÔNG TY TNHH THIẾT BỊ DỤNG CỤ Y KHOA THUẬN THÀNH"
@@ -2611,12 +2609,24 @@
       "decisionDate": "2026-12-24T14:54:57",
       "resultPublishedDate": "2026-12-24T14:54:58",
       "hasResult": true,
-      "participantNames": [],
-      "loserNames": [],
-      "loserDetails": [],
-      "winningModels": [],
+      "participantNames": [
+        "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ KỸ THUẬT VIỆT TUẤN",
+        "CÔNG TY TNHH THIẾT BỊ DỤNG CỤ Y KHOA THUẬN THÀNH"
+      ],
+      "loserNames": [
+        "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ KỸ THUẬT VIỆT TUẤN"
+      ],
+      "loserDetails": [
+        {
+          "contractorName": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ KỸ THUẬT VIỆT TUẤN",
+          "reason": "giá cao"
+        }
+      ],
+      "winningModels": [
+        "Cung cấp dịch vụ sửa chữa máy siêu âm chẩn đoán màu Logiq P7"
+      ],
       "losingModels": [],
-      "losingModelDisclosure": "",
+      "losingModelDisclosure": "Nguồn công khai chưa công bố",
       "sourceBidderCount": null,
       "sourceStage": "official-public-search"
     },
@@ -574994,7 +575004,7 @@
         "LM-118",
         "TYT01K",
         "NP-MC423WG",
-        "Thánh Gióng VN800",
+        "Thánh Gióng  VN800",
         "E-Studio 2329A",
         "UVILINE 9600",
         "FC5706",
@@ -662058,74 +662068,9 @@
       ],
       "losingModels": [],
       "losingModelDisclosure": ""
-    },
-    {
-      "id": "9243ec1d-7fbb-4dcf-a857-292a0f564e5d",
-      "notifyId": "9243ec1d-7fbb-4dcf-a857-292a0f564e5d",
-      "bidId": "66e33241-c298-4896-a665-6a4de9460543",
-      "bidOpenId": "8e7cc960-f5fb-406f-bd88-18ea0974b2d7",
-      "inputResultId": "544d8e8f-edae-412b-bdbe-e09d7f94b2bf",
-      "bidForm": "CHCTRG",
-      "processApply": "LDT",
-      "stepCode": "notify-contractor-step-4-kqlcnt",
-      "notifyNo": "IB2300382764",
-      "name": "Gói 3: Vật tư, dụng cụ phục vụ xét nghiệm",
-      "regionSlug": "gia-lai",
-      "region": "Gia Lai",
-      "provinceCodes": [
-        "52",
-        "64"
-      ],
-      "investor": "Viện Sốt rét Ký sinh trùng Côn trùng Quy Nhơn",
-      "location": "Thành phố Quy Nhơn",
-      "closeDate": "2024-01-09T09:00:00",
-      "publicDate": "2023-12-25T15:06:13.225",
-      "price": 112462130,
-      "category": "Vật tư & hóa chất",
-      "status": "awarded",
-      "sourceStatus": "IS_PUBLISH",
-      "statusForNotify": "CNTTT",
-      "bidderCount": 2,
-      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/contractor-selection?p_p_id=egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_egpportalcontractorselectionv2_WAR_egpportalcontractorselectionv2_render=detail-v2&type=es-notify-contractor&stepCode=notify-contractor-step-4-kqlcnt&id=9243ec1d-7fbb-4dcf-a857-292a0f564e5d&notifyId=9243ec1d-7fbb-4dcf-a857-292a0f564e5d&inputResultId=544d8e8f-edae-412b-bdbe-e09d7f94b2bf&bidOpenId=8e7cc960-f5fb-406f-bd88-18ea0974b2d7&techReqId=&bidPreNotifyResultId=&bidPreOpenId=&processApply=LDT&bidMode=1_MTHS&notifyNo=IB2300382764&planNo=PL2300261488&pno=&step=kqlcnt&isInternet=1&caseKHKQ=&bidForm=CHCTRG",
-      "winnerNames": [
-        "CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TỔNG HỢP THUẬN VIỆT"
-      ],
-      "winningPrice": 67540000,
-      "decisionDate": "2024-01-30T23:59:59",
-      "resultPublishedDate": "2024-02-02T10:27:58",
-      "hasResult": true,
-      "participantNames": [
-        "CÔNG TY TNHH TRANG THIẾT BỊ Y TẾ - VẬT TƯ KHOA HỌC KỸ THUẬT LINH ANH",
-        "CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ TỔNG HỢP THUẬN VIỆT"
-      ],
-      "loserNames": [
-        "CÔNG TY TNHH TRANG THIẾT BỊ Y TẾ - VẬT TƯ KHOA HỌC KỸ THUẬT LINH ANH"
-      ],
-      "loserDetails": [
-        {
-          "contractorName": "CÔNG TY TNHH TRANG THIẾT BỊ Y TẾ - VẬT TƯ KHOA HỌC KỸ THUẬT LINH ANH",
-          "reason": "Giá cao hơn nhà thầu trúng thầu"
-        }
-      ],
-      "winningModels": [
-        "Đầu côn có lọc 10µl",
-        "Đầu côn vàng  có khía 200µl",
-        "Cup hóa chất 2ml để đựng mẫu và hóa chất",
-        "Đầu côn trắng  0.5-10µl",
-        "Đầu côn có lọc 1000µl",
-        "Đầu côn có lọc 20µl",
-        "Đầu côn có lọc 100µl",
-        "Đầu côn có lọc 200µl",
-        "Lamen (22x22)",
-        "Bơm tiêm 3cc",
-        "Bông thấm nước",
-        "Đầu côn xanh 100-1000µl"
-      ],
-      "losingModels": [],
-      "losingModelDisclosure": "Nguồn công khai chưa công bố"
     }
   ],
-  "fetchedAt": "2026-12-24T08:35:01.642Z",
+  "fetchedAt": "2026-12-24T08:47:00.400Z",
   "source": "muasamcong-public-api-central-region",
   "detailTenderCount": 6199,
   "regions": [
@@ -662244,12 +662189,12 @@
         "52",
         "64"
       ],
-      "tenderCount": 1223,
+      "tenderCount": 1222,
       "bidderCount": 30927,
-      "equipmentCount": 27556,
-      "detailTenderCount": 1170,
+      "equipmentCount": 27545,
+      "detailTenderCount": 1169,
       "coverageDays": 1095,
-      "fetchedAt": "2026-12-24T08:35:01.642Z",
+      "fetchedAt": "2026-12-24T08:47:00.400Z",
       "initialized": true,
       "source": "regional-scan"
     },
@@ -662308,6 +662253,6 @@
     "strategy": "merged-current-central-region-provinces",
     "configuredRegionCount": 11,
     "initializedRegionCount": 11,
-    "scannedTenderCount": 6288
+    "scannedTenderCount": 6287
   }
 }

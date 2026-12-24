@@ -1,9 +1,65 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 1,
+  "bidders": [
+    {
+      "id": "45e8f0b5-82ac-40cd-987d-be289cedb302",
+      "contractorCode": "vn0106845085",
+      "taxCode": "0106845085",
+      "contractorName": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ KỸ THUẬT VIỆT TUẤN",
+      "status": "lost",
+      "lotNo": "BP2601161114",
+      "lotName": "Cung cấp dịch vụ sửa chữa máy siêu âm chẩn đoán màu Logiq P7",
+      "bidPrice": 89000000,
+      "finalPrice": 89000000,
+      "winningPrice": 0,
+      "reason": "giá cao",
+      "submittedAt": "2026-12-24T14:54:58.313",
+      "models": []
+    },
+    {
+      "id": "2c469141-cff9-4e13-ba87-417f7e42a9b2",
+      "contractorCode": "vn0317933929",
+      "taxCode": "0317933929",
+      "contractorName": "CÔNG TY TNHH THIẾT BỊ DỤNG CỤ Y KHOA THUẬN THÀNH",
+      "status": "won",
+      "lotNo": "BP2601161114",
+      "lotName": "Cung cấp dịch vụ sửa chữa máy siêu âm chẩn đoán màu Logiq P7",
+      "bidPrice": 88500000,
+      "finalPrice": 88500000,
+      "winningPrice": 88500000,
+      "reason": "",
+      "submittedAt": "2026-12-24T14:54:58.313",
+      "models": [
+        "Cung cấp dịch vụ sửa chữa máy siêu âm chẩn đoán màu Logiq P7"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "2026111694022661",
+      "name": "Cung cấp dịch vụ sửa chữa máy siêu âm chẩn đoán màu Logiq P7",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "lần",
+      "quantity": 1,
+      "unitPrice": 88500000,
+      "amount": 88500000,
+      "contractorCode": "vn0317933929",
+      "winnerNames": [
+        "CÔNG TY TNHH THIẾT BỊ DỤNG CỤ Y KHOA THUẬN THÀNH"
+      ],
+      "lotNo": "",
+      "decisionNo": "339",
+      "decisionDate": "2026-12-24T14:54:57",
+      "resultPublishedDate": "2026-12-24T14:54:58"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -64,7 +120,7 @@
     "files": [],
     "disclosure": "public-structured-hsmt"
   },
-  "modelDisclosure": "as-published",
+  "modelDisclosure": "winning-bidders-only",
   "sourceIdentity": {
     "notifyNo": "IB2600638306",
     "notifyId": "ab81e364-765c-409d-9cc8-d2e6f42713ae",
@@ -72,5 +128,5 @@
     "bidForm": "CGTTRG",
     "sourceStage": "official-public-search"
   },
-  "fetchedAt": "2026-12-24T06:00:51.705Z"
+  "fetchedAt": "2026-12-24T08:46:48.163Z"
 }
