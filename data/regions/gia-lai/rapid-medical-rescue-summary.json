@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-24T00:41:55.479Z",
+  "rescuedAt": "2026-12-24T03:33:37.114Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,7 +12,7 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 95,
+      "count": 92,
       "error": ""
     },
     {
@@ -24,7 +24,7 @@
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -120,13 +120,13 @@
     {
       "name": "Địa danh Ia Grai",
       "success": true,
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
       "name": "Địa danh Ia Pa",
       "success": true,
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
     {
       "name": "Địa danh Phú Thiện",
       "success": true,
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 32,
+      "count": 30,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 70,
+      "count": 71,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 10,
+      "count": 11,
       "error": ""
     },
     {
@@ -276,25 +276,25 @@
     {
       "name": "Địa danh Bệnh viện Sản Nhi tỉnh Gia Lai",
       "success": true,
-      "count": 0,
+      "count": 1,
       "error": ""
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 650,
+  "candidateCount": 647,
   "acceptedCount": 34,
-  "rejectedCount": 616,
+  "rejectedCount": 613,
   "rejectedReasons": {
-    "excluded:xay dung": 218,
-    "insufficient-medical-context": 182,
+    "excluded:xay dung": 216,
+    "insufficient-medical-context": 178,
     "excluded:tu van": 105,
     "excluded:xay lap": 32,
     "excluded:sua chua": 27,
     "excluded:cai tao": 19,
-    "excluded:may tinh": 5,
+    "excluded:may tinh": 6,
     "excluded:bao hiem": 5,
+    "excluded:bao ve": 4,
     "excluded:phan bon": 3,
-    "excluded:bao ve": 3,
     "excluded:giam sat thi cong": 3,
     "excluded:bao tri": 2,
     "excluded:trang phuc": 2,
@@ -303,6 +303,7 @@
     "excluded:cong nghe thong tin": 1,
     "excluded:ve sinh cong nghiep": 1,
     "excluded:suat an": 1,
+    "excluded:waste-operations": 1,
     "excluded:tham tra bao cao kinh te": 1,
     "excluded:cay xanh": 1,
     "excluded:bao duong": 1
@@ -1277,8 +1278,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1229,
-  "afterCount": 1229,
+  "beforeCount": 1226,
+  "afterCount": 1226,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
