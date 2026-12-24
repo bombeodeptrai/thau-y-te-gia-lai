@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-24T00:22:14.878Z",
+  "auditedAt": "2026-12-24T05:01:33.304Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 578,
+      "count": 580,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 24,
+      "count": 25,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 21,
+      "count": 20,
       "error": ""
     },
     {
@@ -110,7 +110,7 @@
     {
       "term": "Ia Grai",
       "success": true,
-      "count": 10,
+      "count": 11,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 125,
+      "count": 129,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 22,
+      "count": 15,
       "error": ""
     },
     {
@@ -266,31 +266,32 @@
     {
       "term": "Bệnh viện Sản Nhi tỉnh Gia Lai",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1428,
+  "candidateCount": 1427,
   "acceptedCount": 40,
-  "rejectedCount": 1388,
+  "rejectedCount": 1387,
   "rejectedReasons": {
-    "excluded:xay dung": 507,
-    "insufficient-medical-context": 364,
-    "excluded:tu van": 319,
+    "excluded:xay dung": 509,
+    "insufficient-medical-context": 365,
+    "excluded:tu van": 312,
     "excluded:sua chua": 58,
     "excluded:xay lap": 50,
     "excluded:cai tao": 26,
     "excluded:bao hiem": 12,
-    "excluded:may tinh": 8,
+    "excluded:may tinh": 9,
+    "excluded:bao ve": 4,
     "excluded:giam sat thi cong": 4,
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
-    "excluded:bao ve": 3,
     "excluded:thuc pham": 3,
     "excluded:cay xanh": 3,
     "excluded:trang phuc": 3,
     "excluded:phan bon": 3,
+    "excluded:waste-operations": 2,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:tham dinh": 2,
     "excluded:bao tri": 2,
@@ -301,7 +302,6 @@
     "excluded:thiet bi tuong lua": 1,
     "excluded:kiem dinh": 1,
     "excluded:chat thai": 1,
-    "excluded:waste-operations": 1,
     "excluded:suat an": 1
   },
   "acceptedDiagnostics": [
@@ -927,6 +927,28 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600236092",
+      "name": "Dịch vụ bảo vệ phục vụ địa bàn Gia Lai (tỉnh Bình ĐỊnh cũ) NHNN Khu vực 11",
+      "investor": "NGÂN HÀNG NHÀ NƯỚC CHI NHÁNH KHU VỰC 11",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:bao ve",
+      "matched": [
+        "bao ve"
+      ]
+    },
+    {
+      "notifyNo": "DC2600222517",
+      "name": "Thu gom, vận chuyển và xử lý chất thải y tế nguy hại của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2027",
+      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:waste-operations",
+      "matched": [
+        "chat thai y te"
+      ]
+    },
+    {
       "notifyNo": "IB2600644143",
       "name": "Thi công xây dựng công trình và hệ thống điện chiếu sáng (GĐ 02)",
       "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
@@ -1371,34 +1393,12 @@
       "matched": [
         "cung cap"
       ]
-    },
-    {
-      "notifyNo": "DC2600212266",
-      "name": "Cung cấp, Hệ thống Camera an ninh, hệ thống Internet, thiết bị Wifi, máy lạnh",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "DC2600219437",
-      "name": "Mua bìa, hộp đựng tài liệu và thùng carton phục vụ công tác chỉnh lý, số hóa tài liệu",
-      "investor": "Trung tâm Lưu trữ Lịch sử tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1229,
-  "afterCount": 1229,
+  "beforeCount": 1226,
+  "afterCount": 1226,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
