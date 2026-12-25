@@ -1,6 +1,50 @@
 {
   "tenders": [
     {
+      "id": "DC2600235851",
+      "notifyId": "DC2600235851",
+      "bidId": "5bc1d87b-76f6-47be-a089-c9b6465b22e7",
+      "bidOpenId": "",
+      "inputResultId": "e1e787cc-a03a-45d2-bbc9-bdc3fd750662",
+      "bidForm": "CDTRG",
+      "processApply": "LDT",
+      "stepCode": "notify-contractor-step-4-kqlcnt",
+      "notifyNo": "DC2600235851",
+      "name": "Gói thầu số 1: vật tư y tế, công cụ, dụng cụ y tế",
+      "regionSlug": "gia-lai",
+      "region": "Gia Lai",
+      "provinceCodes": [
+        "52",
+        "64"
+      ],
+      "investor": "Trung tâm Y tế Vân Canh",
+      "location": "Gia Lai",
+      "closeDate": "2026-12-25T15:23:10.214",
+      "publicDate": "2026-12-25T15:23:08",
+      "price": 150648840,
+      "category": "Vật tư & hóa chất",
+      "status": "awarded",
+      "sourceStatus": "IS_PUBLISH",
+      "statusForNotify": "CNTTT",
+      "bidderCount": 0,
+      "sourceBidderCount": 0,
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/home",
+      "winnerNames": [
+        "CÔNG TY TNHH MTV THIẾT BỊ Y TẾ THANH LỘC PHÁT"
+      ],
+      "winningPrice": 150648840,
+      "decisionDate": "2026-12-25T23:59:59",
+      "resultPublishedDate": "2026-12-25T15:23:08",
+      "hasResult": true,
+      "participantNames": [],
+      "loserNames": [],
+      "loserDetails": [],
+      "winningModels": [],
+      "losingModels": [],
+      "losingModelDisclosure": "",
+      "sourceStage": "official-public-search"
+    },
+    {
       "id": "443f2642-10b5-4d9d-94b0-6ae7e8fbafe9",
       "notifyId": "443f2642-10b5-4d9d-94b0-6ae7e8fbafe9",
       "bidId": "3a552b07-d018-4373-8f12-354c14ac44ab",
@@ -661644,9 +661688,9 @@
       "losingModelDisclosure": ""
     }
   ],
-  "fetchedAt": "2026-12-25T06:36:42.884Z",
+  "fetchedAt": "2026-12-25T08:33:52.112Z",
   "source": "muasamcong-public-api-central-region",
-  "detailTenderCount": 6200,
+  "detailTenderCount": 6201,
   "regions": [
     {
       "slug": "thanh-hoa",
@@ -661763,12 +661807,12 @@
         "52",
         "64"
       ],
-      "tenderCount": 1218,
+      "tenderCount": 1219,
       "bidderCount": 30804,
       "equipmentCount": 27479,
-      "detailTenderCount": 1165,
+      "detailTenderCount": 1166,
       "coverageDays": 1095,
-      "fetchedAt": "2026-12-25T06:36:42.884Z",
+      "fetchedAt": "2026-12-25T08:33:52.112Z",
       "initialized": true,
       "source": "regional-scan"
     },
@@ -661827,6 +661871,6 @@
     "strategy": "merged-current-central-region-provinces",
     "configuredRegionCount": 11,
     "initializedRegionCount": 11,
-    "scannedTenderCount": 6283
+    "scannedTenderCount": 6284
   }
 }
