@@ -1,26 +1,26 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-26T05:53:28.317Z",
+  "auditedAt": "2026-12-26T10:30:44.749Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 602,
+      "count": 594,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 25,
+      "count": 23,
       "error": ""
     },
     {
       "term": "Pleiku",
       "success": true,
-      "count": 29,
+      "count": 28,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 26,
+      "count": 25,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
     {
       "term": "Ayun Pa",
       "success": true,
-      "count": 11,
+      "count": 10,
       "error": ""
     },
     {
@@ -56,25 +56,25 @@
     {
       "term": "Chư Păh",
       "success": true,
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 21,
+      "count": 20,
       "error": ""
     },
     {
       "term": "Chư Sê",
       "success": true,
-      "count": 14,
+      "count": 17,
       "error": ""
     },
     {
       "term": "Chư Pưh",
       "success": true,
-      "count": 16,
+      "count": 15,
       "error": ""
     },
     {
@@ -146,13 +146,13 @@
     {
       "term": "Phú Thiện",
       "success": true,
-      "count": 7,
+      "count": 9,
       "error": ""
     },
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 110,
+      "count": 108,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 98,
+      "count": 100,
       "error": ""
     },
     {
@@ -200,19 +200,19 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 69,
+      "count": 66,
       "error": ""
     },
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 79,
+      "count": 78,
       "error": ""
     },
     {
       "term": "Vân Canh",
       "success": true,
-      "count": 5,
+      "count": 7,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
@@ -271,29 +271,29 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1422,
+  "candidateCount": 1412,
   "acceptedCount": 39,
-  "rejectedCount": 1383,
+  "rejectedCount": 1373,
   "rejectedReasons": {
-    "excluded:xay dung": 507,
-    "insufficient-medical-context": 371,
-    "excluded:tu van": 299,
-    "excluded:sua chua": 61,
-    "excluded:xay lap": 52,
-    "excluded:cai tao": 27,
+    "excluded:xay dung": 503,
+    "insufficient-medical-context": 369,
+    "excluded:tu van": 296,
+    "excluded:sua chua": 60,
+    "excluded:xay lap": 53,
+    "excluded:cai tao": 26,
     "excluded:bao hiem": 11,
-    "excluded:may tinh": 9,
+    "excluded:may tinh": 8,
     "excluded:giam sat thi cong": 4,
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
     "excluded:trang phuc": 4,
+    "excluded:tham dinh": 3,
     "excluded:bao ve": 3,
     "excluded:thuc pham": 3,
     "excluded:cay xanh": 3,
     "excluded:phan bon": 3,
     "excluded:waste-operations": 2,
     "excluded:ve sinh cong nghiep": 2,
-    "excluded:tham dinh": 2,
     "excluded:bao tri": 2,
     "excluded:rac thai": 2,
     "excluded:bao duong": 2,
@@ -905,6 +905,72 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600234751",
+      "name": "Tư vấn giám sát thi công xây dựng: Hồ Suối Chiếp (Đường tránh ngập hoàn trả; nhà quản lý; hệ thống kênh tưới; lắp đặt thiết bị) (trừ hệ thống điện)); Hồ Suối Lớn (Toàn bộ hồ Suối Lớn; nhà quản lý; kênh chuyển nước; hệ thống kênh tưới; lắp đặt thiết bị) (trừ hệ thống điện))",
+      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600241343",
+      "name": "Thẩm định giá bán đấu giá tài sản từ khai thác lâm sản tại rừng trước khi khai thác (bán cây đứng) để thực hiện dự án Hồ chứa nước Suối Lớn - Suối Chiếp, huyện Vân Canh",
+      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tham dinh",
+      "matched": [
+        "tham dinh"
+      ]
+    },
+    {
+      "notifyNo": "IB2600647302",
+      "name": "Gói thầu số 01: Thuê dịch vụ “Truyền dẫn, phát sóng kênh truyền hình Gia Lai (GTV) chuẩn HD trên hạ tầng vệ tinh Vinasat-2”",
+      "investor": "BÁO VÀ PHÁT THANH, TRUYỀN HÌNH GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600647376",
+      "name": "Gói thầu số 52/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600647375",
+      "name": "Gói thầu số 07/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600643004",
+      "name": "Gói thầu số 47/2027/XL - Thi công xây dựng và xử lý hành lang tuyến công trình",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
       "notifyNo": "DC2600242512",
       "name": "Phê duyệt dự toán và kế hoạch lựa chọn nhà thầu; Gói thầu: Thi công trang trí tại Trung tâm hội nghị Ủy phục vụ Hội nghị Quan chức cấp cao không chính thức (ISOM)",
       "investor": "Trung tâm Văn hóa tỉnh Gia Lai",
@@ -1286,72 +1352,6 @@
         "xay dung",
         "tu van",
         "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600645707",
-      "name": "Toàn bộ khối lượng xây dựng nền, mặt đường, công trình thoát nước hạng mục: Sửa chữa, hoàn trả các tuyến đường địa phương bị ảnh hưởng do vận chuyển vật liệu phục vụ thi công",
-      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600219889",
-      "name": "Tư vấn thẩm định HSYC, thẩm định KQLCNT",
-      "investor": "Công an tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van",
-        "tham dinh"
-      ]
-    },
-    {
-      "notifyNo": "DC2600219883",
-      "name": "Tư vấn lập HSYC, đánh giá HSĐX",
-      "investor": "Công an tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600213688",
-      "name": "Tài trợ thiết bị dạy học cho Trường THCS Nguyễn Viết Xuân, phường Hội Phú, tỉnh Gia Lai",
-      "investor": "ĐẠI HỌC CÔNG NGHIỆP THÀNH PHỐ HỒ CHÍ MINH",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600227535",
-      "name": "Tư vấn lập nhiệm vụ khảo sát, nhiệm vụ thiết kế và dự toán chuẩn bị bước thiết kế bản vẽ thi công",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600236092",
-      "name": "Dịch vụ bảo vệ phục vụ địa bàn Gia Lai (tỉnh Bình ĐỊnh cũ) NHNN Khu vực 11",
-      "investor": "NGÂN HÀNG NHÀ NƯỚC CHI NHÁNH KHU VỰC 11",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:bao ve",
-      "matched": [
-        "bao ve"
       ]
     }
   ],
