@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-26T02:01:42.128Z",
+  "auditedAt": "2026-12-26T05:53:28.317Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 604,
+      "count": 602,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 26,
+      "count": 25,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 27,
+      "count": 26,
       "error": ""
     },
     {
@@ -56,7 +56,7 @@
     {
       "term": "Chư Păh",
       "success": true,
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
@@ -74,7 +74,7 @@
     {
       "term": "Chư Pưh",
       "success": true,
-      "count": 17,
+      "count": 16,
       "error": ""
     },
     {
@@ -116,13 +116,13 @@
     {
       "term": "Ia Pa",
       "success": true,
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
       "term": "Kbang",
       "success": true,
-      "count": 14,
+      "count": 7,
       "error": ""
     },
     {
@@ -146,13 +146,13 @@
     {
       "term": "Phú Thiện",
       "success": true,
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 112,
+      "count": 110,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 91,
+      "count": 98,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 70,
+      "count": 69,
       "error": ""
     },
     {
@@ -271,23 +271,23 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1427,
+  "candidateCount": 1422,
   "acceptedCount": 39,
-  "rejectedCount": 1388,
+  "rejectedCount": 1383,
   "rejectedReasons": {
-    "excluded:xay dung": 509,
-    "insufficient-medical-context": 374,
-    "excluded:tu van": 300,
+    "excluded:xay dung": 507,
+    "insufficient-medical-context": 371,
+    "excluded:tu van": 299,
     "excluded:sua chua": 61,
-    "excluded:xay lap": 50,
+    "excluded:xay lap": 52,
     "excluded:cai tao": 27,
     "excluded:bao hiem": 11,
     "excluded:may tinh": 9,
-    "excluded:bao ve": 4,
     "excluded:giam sat thi cong": 4,
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
     "excluded:trang phuc": 4,
+    "excluded:bao ve": 3,
     "excluded:thuc pham": 3,
     "excluded:cay xanh": 3,
     "excluded:phan bon": 3,
@@ -905,6 +905,26 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600242512",
+      "name": "Phê duyệt dự toán và kế hoạch lựa chọn nhà thầu; Gói thầu: Thi công trang trí tại Trung tâm hội nghị Ủy phục vụ Hội nghị Quan chức cấp cao không chính thức (ISOM)",
+      "investor": "Trung tâm Văn hóa tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600240316",
+      "name": "Tư vấn giám sát khảo sát bước lập báo cáo nghiên cứu khả thi ĐTXD",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
       "notifyNo": "IB2600646992",
       "name": "Gói thầu PTV số 09",
       "investor": "Công an tỉnh Gia Lai",
@@ -1333,34 +1353,12 @@
       "matched": [
         "bao ve"
       ]
-    },
-    {
-      "notifyNo": "DC2600222517",
-      "name": "Thu gom, vận chuyển và xử lý chất thải y tế nguy hại của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2027",
-      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:waste-operations",
-      "matched": [
-        "chat thai y te"
-      ]
-    },
-    {
-      "notifyNo": "IB2600644143",
-      "name": "Thi công xây dựng công trình và hệ thống điện chiếu sáng (GĐ 02)",
-      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1219,
-  "afterCount": 1219,
+  "beforeCount": 1216,
+  "afterCount": 1216,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
