@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-26T02:35:39.352Z",
+  "rescuedAt": "2026-12-26T05:18:38.823Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 240,
+      "count": 239,
       "error": ""
     },
     {
@@ -156,13 +156,13 @@
     {
       "name": "Địa danh Phú Thiện",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 43,
+      "count": 39,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 35,
+      "count": 40,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 68,
+      "count": 67,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 19,
+      "count": 20,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 16,
+      "count": 11,
       "error": ""
     },
     {
@@ -281,16 +281,16 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 633,
-  "acceptedCount": 32,
-  "rejectedCount": 601,
+  "candidateCount": 629,
+  "acceptedCount": 31,
+  "rejectedCount": 598,
   "rejectedReasons": {
-    "excluded:xay dung": 210,
+    "excluded:xay dung": 208,
     "insufficient-medical-context": 185,
-    "excluded:tu van": 105,
-    "excluded:xay lap": 31,
+    "excluded:tu van": 103,
+    "excluded:xay lap": 33,
     "excluded:sua chua": 23,
-    "excluded:cai tao": 17,
+    "excluded:cai tao": 16,
     "excluded:may tinh": 4,
     "excluded:bao hiem": 4,
     "excluded:trang phuc": 3,
@@ -561,18 +561,6 @@
       "reason": "explicit-medical-title",
       "matched": [
         "kham suc khoe"
-      ]
-    },
-    {
-      "notifyNo": "IB2600635253",
-      "name": "Mua que test ma tuý phục vụ công tác",
-      "investor": "Công an tỉnh Gia Lai",
-      "accepted": true,
-      "score": 100,
-      "reason": "explicit-medical-title",
-      "matched": [
-        "test ma tuy",
-        "mua"
       ]
     },
     {
@@ -1240,8 +1228,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1217,
-  "afterCount": 1217,
+  "beforeCount": 1216,
+  "afterCount": 1216,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
