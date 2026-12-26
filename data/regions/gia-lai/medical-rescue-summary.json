@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-26T10:31:18.097Z",
+  "rescuedAt": "2026-12-26T14:56:29.963Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,19 +12,19 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 284,
+      "count": 283,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 594,
+      "count": 592,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 23,
+      "count": 24,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 23,
+      "count": 16,
       "error": ""
     },
     {
@@ -150,7 +150,7 @@
     {
       "name": "Địa danh Mang Yang",
       "success": true,
-      "count": 13,
+      "count": 12,
       "error": ""
     },
     {
@@ -276,18 +276,18 @@
     {
       "name": "Địa danh Bệnh viện Sản Nhi tỉnh Gia Lai",
       "success": true,
-      "count": 5,
+      "count": 4,
       "error": ""
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1482,
+  "candidateCount": 1473,
   "acceptedCount": 52,
-  "rejectedCount": 1430,
+  "rejectedCount": 1421,
   "rejectedReasons": {
     "excluded:xay dung": 521,
-    "insufficient-medical-context": 397,
-    "excluded:tu van": 297,
+    "insufficient-medical-context": 395,
+    "excluded:tu van": 290,
     "excluded:sua chua": 61,
     "excluded:xay lap": 55,
     "excluded:cai tao": 26,
@@ -1395,8 +1395,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1216,
-  "afterCount": 1216,
+  "beforeCount": 1211,
+  "afterCount": 1211,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
