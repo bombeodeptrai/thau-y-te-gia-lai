@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-26T00:18:49.624Z",
+  "rescuedAt": "2026-12-26T02:35:39.352Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 76,
+      "count": 77,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 241,
+      "count": 240,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 44,
+      "count": 43,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 17,
+      "count": 16,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 635,
+  "candidateCount": 633,
   "acceptedCount": 32,
-  "rejectedCount": 603,
+  "rejectedCount": 601,
   "rejectedReasons": {
     "excluded:xay dung": 210,
-    "insufficient-medical-context": 186,
-    "excluded:tu van": 106,
+    "insufficient-medical-context": 185,
+    "excluded:tu van": 105,
     "excluded:xay lap": 31,
     "excluded:sua chua": 23,
     "excluded:cai tao": 17,
@@ -778,6 +778,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600641422",
+      "name": "Toàn bộ khối lượng xây dựng, thiết bị và nhà tạm để ở điều hành thi công",
+      "investor": "Ban Quản Lý xã Bình Phú",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
       "notifyNo": "IB2600636918",
       "name": "Mua sắm máy tính để bàn, máy vi tính xách tay, máy in và phần mềm văn phòng cho Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
@@ -1225,23 +1236,12 @@
         "tu van",
         "giam sat thi cong"
       ]
-    },
-    {
-      "notifyNo": "IB2600637892",
-      "name": "Toàn bộ khối lượng thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Ban Quản lý xã Đề Gi",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1219,
-  "afterCount": 1219,
+  "beforeCount": 1217,
+  "afterCount": 1217,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
