@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-26T05:18:38.823Z",
+  "rescuedAt": "2026-12-26T08:03:57.734Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 77,
+      "count": 78,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 239,
+      "count": 238,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 7,
+      "count": 10,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
     {
       "name": "Địa danh Phú Thiện",
       "success": true,
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 40,
+      "count": 44,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 67,
+      "count": 64,
       "error": ""
     },
     {
@@ -222,7 +222,7 @@
     {
       "name": "Địa danh Vân Canh",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 11,
+      "count": 10,
       "error": ""
     },
     {
@@ -281,14 +281,14 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 629,
+  "candidateCount": 634,
   "acceptedCount": 31,
-  "rejectedCount": 598,
+  "rejectedCount": 603,
   "rejectedReasons": {
-    "excluded:xay dung": 208,
-    "insufficient-medical-context": 185,
-    "excluded:tu van": 103,
-    "excluded:xay lap": 33,
+    "excluded:xay dung": 206,
+    "insufficient-medical-context": 189,
+    "excluded:tu van": 104,
+    "excluded:xay lap": 35,
     "excluded:sua chua": 23,
     "excluded:cai tao": 16,
     "excluded:may tinh": 4,
@@ -766,6 +766,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600647239",
+      "name": "Gói thầu 03-HHTCXL: Cung cấp cấu kiện thép mạ kẽm nhúng nóng",
+      "investor": "CÔNG TY DỊCH VỤ ĐIỆN LỰC MIỀN TRUNG - CHI NHÁNH TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
       "notifyNo": "IB2600641422",
       "name": "Toàn bộ khối lượng xây dựng, thiết bị và nhà tạm để ở điều hành thi công",
       "investor": "Ban Quản Lý xã Bình Phú",
@@ -1209,20 +1220,6 @@
       "matched": [
         "mua",
         "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600637656",
-      "name": "Tư vấn giám sát thi công xây dựng xây lắp toàn tuyến",
-      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay lap",
-      "matched": [
-        "xay lap",
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
       ]
     }
   ],
