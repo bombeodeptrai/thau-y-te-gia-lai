@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-27T01:51:48.173Z",
+  "rescuedAt": "2026-12-27T04:33:29.263Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 74,
+      "count": 75,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 236,
+      "count": 240,
       "error": ""
     },
     {
@@ -156,7 +156,7 @@
     {
       "name": "Địa danh Phú Thiện",
       "success": true,
-      "count": 7,
+      "count": 9,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 45,
+      "count": 46,
       "error": ""
     },
     {
@@ -281,14 +281,14 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 633,
+  "candidateCount": 640,
   "acceptedCount": 31,
-  "rejectedCount": 602,
+  "rejectedCount": 609,
   "rejectedReasons": {
-    "excluded:xay dung": 206,
+    "excluded:xay dung": 212,
     "insufficient-medical-context": 186,
     "excluded:tu van": 105,
-    "excluded:xay lap": 35,
+    "excluded:xay lap": 36,
     "excluded:sua chua": 24,
     "excluded:cai tao": 15,
     "excluded:may tinh": 4,
@@ -767,6 +767,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600647485",
+      "name": "Xây lắp",
+      "investor": "Ban Quản lý phường An Nhơn",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay lap",
+      "matched": [
+        "xay lap"
+      ]
+    },
+    {
       "notifyNo": "IB2600647302",
       "name": "Gói thầu số 01: Thuê dịch vụ “Truyền dẫn, phát sóng kênh truyền hình Gia Lai (GTV) chuẩn HD trên hạ tầng vệ tinh Vinasat-2”",
       "investor": "BÁO VÀ PHÁT THANH, TRUYỀN HÌNH GIA LAI",
@@ -1205,18 +1216,6 @@
       "reason": "excluded:xay dung",
       "matched": [
         "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600639477",
-      "name": "Mua sắm 01 xe ô tô 07 chỗ, 2 cầu phục vụ công tác chung của Hội LHPN tỉnh Gia Lai",
-      "investor": "HỘI LIÊN HIỆP PHỤ NỮ TỈNH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
       ]
     }
   ],
