@@ -131,14 +131,12 @@ function equipmentSearchText(item) {
   ].filter(Boolean).join(" "));
 }
 
-function indexEquipment(items) {
-  const byNotifyNo = new Map();
+function indexEquipment(items, byNotifyNo = new Map()) {
   for (const item of items) {
     const notifyNo = String(item.notifyNo || "").trim();
     if (!notifyNo) continue;
-    const indexedItem = { ...item, searchText: equipmentSearchText(item) };
     if (!byNotifyNo.has(notifyNo)) byNotifyNo.set(notifyNo, []);
-    byNotifyNo.get(notifyNo).push(indexedItem);
+    byNotifyNo.get(notifyNo).push(item);
   }
   return byNotifyNo;
 }
@@ -383,7 +381,7 @@ function filteredTenders() {
     const tenderText = tenderSearchText(tender);
     const equipment = state.equipmentByNotifyNo.get(tender.notifyNo) || [];
     const equipmentMatches = terms.length
-      ? equipment.filter((item) => searchTextMatches(item.searchText, terms))
+      ? equipment.filter((item) => searchTextMatches(item.searchText ??= equipmentSearchText(item), terms))
       : [];
     const contractors = state.contractorsByNotifyNo.get(tender.notifyNo) || [];
     const queryContractorMatches = terms.length
@@ -797,13 +795,14 @@ async function loadData(cacheBust = true) {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (!Array.isArray(data.tenders)) throw new Error("Tệp dữ liệu không hợp lệ");
-    let equipment = [];
+    let equipmentIndex = new Map();
     if (equipmentResponse?.ok) {
       try {
         const equipmentData = await equipmentResponse.json();
-        if (Array.isArray(equipmentData.equipment)) equipment = equipmentData.equipment;
+        if (Array.isArray(equipmentData.equipment)) indexEquipment(equipmentData.equipment, equipmentIndex);
         else if (Array.isArray(equipmentData.parts)) {
           // Keep order and memory bounded while fetching immutable index parts.
+          let count = 0;
           for (let i = 0; i < equipmentData.parts.length; i += 6) {
             const chunks = await Promise.all(equipmentData.parts.slice(i, i + 6).map(async file => {
               if (!/^equipment-part-[0-9a-f]{24}\.json$/.test(file)) throw new Error("Invalid index path");
@@ -811,12 +810,16 @@ async function loadData(cacheBust = true) {
               if (!response.ok) throw new Error("Incomplete equipment index");
               return response.json();
             }));
-            for (const chunk of chunks) equipment.push(...chunk);
+            for (const chunk of chunks) {
+              if (!Array.isArray(chunk)) throw new Error("Invalid equipment index part");
+              indexEquipment(chunk, equipmentIndex);
+              count += chunk.length;
+            }
           }
-          if (equipment.length !== equipmentData.count) throw new Error("Incomplete equipment index");
+          if (count !== equipmentData.count) throw new Error("Incomplete equipment index");
         }
       } catch {
-        equipment = [];
+        equipmentIndex.clear();
       }
     }
     let contractors = [];
@@ -829,7 +832,7 @@ async function loadData(cacheBust = true) {
       }
     }
     state.tenders = data.tenders;
-    state.equipmentByNotifyNo = indexEquipment(equipment);
+    state.equipmentByNotifyNo = equipmentIndex;
     state.contractorsByNotifyNo = indexContractors(contractors);
     state.searchMatchesByNotifyNo.clear();
     state.contractorMatchesByNotifyNo.clear();
@@ -837,7 +840,7 @@ async function loadData(cacheBust = true) {
     state.fetchedAt = data.fetchedAt || "";
     state.page = 1;
     elements.dataState.dataset.state = "live";
-    elements.sourceLabel.textContent = equipment.length || contractors.length
+    elements.sourceLabel.textContent = equipmentIndex.size || contractors.length
       ? "Dữ liệu, nhà thầu & model đã đồng bộ"
       : "Dữ liệu đã đồng bộ";
     elements.updatedLabel.textContent = state.fetchedAt
