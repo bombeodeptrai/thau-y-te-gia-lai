@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-27T10:30:52.363Z",
+  "auditedAt": "2026-12-27T15:15:46.160Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 576,
+      "count": 578,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 30,
+      "count": 25,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 119,
+      "count": 118,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
     {
       "term": "Tuy Phước",
       "success": true,
-      "count": 51,
+      "count": 35,
       "error": ""
     },
     {
@@ -271,29 +271,29 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1344,
+  "candidateCount": 1323,
   "acceptedCount": 37,
-  "rejectedCount": 1307,
+  "rejectedCount": 1286,
   "rejectedReasons": {
-    "excluded:xay dung": 491,
-    "insufficient-medical-context": 356,
-    "excluded:tu van": 266,
+    "excluded:xay dung": 484,
+    "insufficient-medical-context": 355,
+    "excluded:tu van": 255,
     "excluded:xay lap": 53,
     "excluded:sua chua": 51,
     "excluded:cai tao": 25,
     "excluded:bao hiem": 11,
-    "excluded:may tinh": 8,
+    "excluded:may tinh": 7,
     "excluded:van phong pham": 4,
     "excluded:cong nghe thong tin": 4,
     "excluded:trang phuc": 4,
     "excluded:tham dinh": 3,
     "excluded:bao ve": 3,
     "excluded:giam sat thi cong": 3,
-    "excluded:thuc pham": 3,
     "excluded:cay xanh": 3,
     "excluded:phan bon": 3,
     "excluded:waste-operations": 2,
     "excluded:ve sinh cong nghiep": 2,
+    "excluded:thuc pham": 2,
     "excluded:bao tri": 2,
     "excluded:rac thai": 2,
     "excluded:bao duong": 2,
@@ -878,6 +878,46 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600208305",
+      "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và thiết bị công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600221106",
+      "name": "Tư vấn giám sát Thi công xây dựng và thiết bị công trình",
+      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600241379",
+      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị.Dự án: Trường THPT Số 2 Tuy Phước, hạng mục: Sửa chữa, cải tạo nhà lớp học 02 tầng (dãy A, B); xây dựng mới các hạng mục phụ và trang thiết bị.",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "cai tao",
+        "sua chua",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
       "notifyNo": "DC2600243535",
       "name": "Xây dựng kênh truyền thông mới trên nền tảng số",
       "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
@@ -1287,45 +1327,6 @@
       "reason": "excluded:tu van",
       "matched": [
         "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600220075",
-      "name": "Tư vấn giám sát Thi công xây dựng và thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600220121",
-      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600220065",
-      "name": "Tư vấn giám sát Thi công xây dựng và thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
       ]
     }
   ],
