@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-27T07:18:32.221Z",
+  "rescuedAt": "2026-12-27T09:16:19.785Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,19 +12,19 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 75,
+      "count": 76,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 240,
+      "count": 241,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 12,
+      "count": 13,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 10,
+      "count": 11,
       "error": ""
     },
     {
@@ -281,12 +281,12 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 644,
+  "candidateCount": 647,
   "acceptedCount": 31,
-  "rejectedCount": 613,
+  "rejectedCount": 616,
   "rejectedReasons": {
-    "excluded:xay dung": 212,
-    "insufficient-medical-context": 190,
+    "excluded:xay dung": 213,
+    "insufficient-medical-context": 192,
     "excluded:tu van": 105,
     "excluded:xay lap": 36,
     "excluded:sua chua": 24,
@@ -767,6 +767,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600646367",
+      "name": "Mua hàng tết nguyên đán năm 2027",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua"
+      ]
+    },
+    {
       "notifyNo": "IB2600647485",
       "name": "Xây lắp",
       "investor": "Ban Quản lý phường An Nhơn",
@@ -1206,23 +1217,12 @@
         "duong day",
         "tram bien ap"
       ]
-    },
-    {
-      "notifyNo": "IB2600640022",
-      "name": "Toàn bộ khối lượng thi công xây dựng công trình",
-      "investor": "Ban quản lý dịch vụ đô thị và phát triển quỹ đất phường Hoài Nhơn",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1211,
-  "afterCount": 1211,
+  "beforeCount": 1209,
+  "afterCount": 1209,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
