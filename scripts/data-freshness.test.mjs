@@ -3,6 +3,21 @@ import { readFile } from "node:fs/promises";
 import test from "node:test";
 import vm from "node:vm";
 
+test("equipment shards share one index without duplicating rows or normalizing unused models", async () => {
+  const source = await readFile(new URL("../app.js", import.meta.url), "utf8");
+  const ctx = vm.createContext({});
+  vm.runInContext(source.slice(source.indexOf("function indexEquipment("), source.indexOf("function contractorSearchText(")), ctx);
+  const first = { notifyNo: "IB2600518070", model: "A" };
+  const second = { notifyNo: first.notifyNo, model: "B" };
+  const index = ctx.indexEquipment([first]);
+  assert.equal(ctx.indexEquipment([second], index), index);
+  const rows = index.get(first.notifyNo);
+  assert.equal(rows.length, 2);
+  assert.equal(rows[0], first);
+  assert.equal(rows[1], second);
+  assert.equal(Object.hasOwn(first, "searchText"), false);
+});
+
 test("tải trang lần đầu lấy snapshot mới như nút Cập nhật, không dùng JSON cache cũ", async () => {
   const source = await readFile(new URL("../app.js", import.meta.url), "utf8");
   const code = source.slice(source.indexOf("async function loadData("), source.indexOf('elements.form.addEventListener("submit"'));
