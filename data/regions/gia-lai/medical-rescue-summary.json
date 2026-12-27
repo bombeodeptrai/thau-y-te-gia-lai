@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-27T05:45:05.739Z",
+  "rescuedAt": "2026-12-27T10:31:34.773Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,19 +12,19 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 280,
+      "count": 276,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 585,
+      "count": 576,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 26,
+      "count": 30,
       "error": ""
     },
     {
@@ -42,7 +42,7 @@
     {
       "name": "Địa danh An Khê",
       "success": true,
-      "count": 25,
+      "count": 24,
       "error": ""
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "Địa danh Ayun Pa",
       "success": true,
-      "count": 10,
+      "count": 8,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 105,
+      "count": 104,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 122,
+      "count": 119,
       "error": ""
     },
     {
@@ -198,19 +198,19 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 68,
+      "count": 51,
       "error": ""
     },
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 47,
+      "count": 44,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 64,
+      "count": 63,
       "error": ""
     },
     {
@@ -281,16 +281,16 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1445,
-  "acceptedCount": 52,
-  "rejectedCount": 1393,
+  "candidateCount": 1411,
+  "acceptedCount": 49,
+  "rejectedCount": 1362,
   "rejectedReasons": {
-    "excluded:xay dung": 519,
-    "insufficient-medical-context": 389,
-    "excluded:tu van": 272,
-    "excluded:sua chua": 60,
+    "excluded:xay dung": 508,
+    "insufficient-medical-context": 383,
+    "excluded:tu van": 267,
     "excluded:xay lap": 55,
-    "excluded:cai tao": 26,
+    "excluded:sua chua": 52,
+    "excluded:cai tao": 25,
     "excluded:bao hiem": 12,
     "excluded:may tinh": 8,
     "excluded:cong nghe thong tin": 6,
@@ -894,51 +894,53 @@
       ]
     },
     {
-      "notifyNo": "IB2600621926",
-      "name": "Mua sắm dụng cụ, thiết bị phục vụ chuyên môn",
-      "investor": "Trung Tâm Y Tế Ayun Pa",
+      "notifyNo": "DC2600240729",
+      "name": "Mua que test ma túy phục vụ công tác",
+      "investor": "Công an tỉnh Gia Lai",
       "accepted": true,
-      "score": 105,
-      "reason": "medical-investor+medical-context-supply",
+      "score": 100,
+      "reason": "explicit-medical-title",
       "matched": [
-        "trung tam y te",
-        "thiet bi phuc vu chuyen mon",
-        "mua",
-        "mua sam"
+        "test ma tuy",
+        "mua"
       ]
     },
     {
-      "notifyNo": "IB2600608475",
-      "name": "Mua sắm thiết bị chuyên dùng thuộc lĩnh vực y tế năm 2026 phục vụ công tác khám, chữa bệnh của Bệnh viện ĐKKV Bồng Sơn",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
+      "notifyNo": "DC2600221340",
+      "name": "Khám sức khỏe cho sinh viên năm học 2026-2027",
+      "investor": "Trường Cao đẳng Y tế Gia Lai",
       "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+medical-investor",
+      "score": 100,
+      "reason": "explicit-medical-title",
       "matched": [
-        "clinical-equipment-context",
-        "benh vien",
-        "da khoa",
-        "mua",
-        "mua sam",
-        "kham chua benh",
-        "chua benh"
+        "kham suc khoe"
       ]
     },
     {
-      "notifyNo": "IB2600621134",
-      "name": "Mua sắm đồ vải năm 2026 của Trung tâm Y tế Ayun Pa",
-      "investor": "Trung Tâm Y Tế Ayun Pa",
+      "notifyNo": "IB2600635253",
+      "name": "Mua que test ma tuý phục vụ công tác",
+      "investor": "Công an tỉnh Gia Lai",
       "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
+      "score": 100,
+      "reason": "explicit-medical-title",
       "matched": [
-        "trung tam y te",
-        "mua",
-        "mua sam"
+        "test ma tuy",
+        "mua"
       ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600646367",
+      "name": "Mua hàng tết nguyên đán năm 2027",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua"
+      ]
+    },
     {
       "notifyNo": "IB2600647485",
       "name": "Xây lắp",
@@ -1379,23 +1381,12 @@
         "duong day",
         "tram bien ap"
       ]
-    },
-    {
-      "notifyNo": "IB2600640022",
-      "name": "Toàn bộ khối lượng thi công xây dựng công trình",
-      "investor": "Ban quản lý dịch vụ đô thị và phát triển quỹ đất phường Hoài Nhơn",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1211,
-  "afterCount": 1211,
+  "beforeCount": 1209,
+  "afterCount": 1209,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

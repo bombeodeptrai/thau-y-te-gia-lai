@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-27T05:44:27.260Z",
+  "auditedAt": "2026-12-27T10:30:52.363Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 585,
+      "count": 576,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 26,
+      "count": 30,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 25,
+      "count": 24,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
     {
       "term": "Ayun Pa",
       "success": true,
-      "count": 10,
+      "count": 8,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 105,
+      "count": 104,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 122,
+      "count": 119,
       "error": ""
     },
     {
@@ -188,19 +188,19 @@
     {
       "term": "Tuy Phước",
       "success": true,
-      "count": 68,
+      "count": 51,
       "error": ""
     },
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 47,
+      "count": 44,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 64,
+      "count": 63,
       "error": ""
     },
     {
@@ -271,16 +271,16 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1377,
-  "acceptedCount": 39,
-  "rejectedCount": 1338,
+  "candidateCount": 1344,
+  "acceptedCount": 37,
+  "rejectedCount": 1307,
   "rejectedReasons": {
-    "excluded:xay dung": 502,
-    "insufficient-medical-context": 362,
-    "excluded:tu van": 271,
-    "excluded:sua chua": 59,
+    "excluded:xay dung": 491,
+    "insufficient-medical-context": 356,
+    "excluded:tu van": 266,
     "excluded:xay lap": 53,
-    "excluded:cai tao": 26,
+    "excluded:sua chua": 51,
+    "excluded:cai tao": 25,
     "excluded:bao hiem": 11,
     "excluded:may tinh": 8,
     "excluded:van phong pham": 4,
@@ -558,33 +558,6 @@
         "x quang",
         "trung tam y te",
         "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600621926",
-      "name": "Mua sắm dụng cụ, thiết bị phục vụ chuyên môn",
-      "investor": "Trung Tâm Y Tế Ayun Pa",
-      "accepted": true,
-      "score": 105,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "trung tam y te",
-        "thiet bi phuc vu chuyen mon",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600621134",
-      "name": "Mua sắm đồ vải năm 2026 của Trung tâm Y tế Ayun Pa",
-      "investor": "Trung Tâm Y Tế Ayun Pa",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "trung tam y te",
-        "mua",
-        "mua sam"
       ]
     },
     {
@@ -904,6 +877,17 @@
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600243535",
+      "name": "Xây dựng kênh truyền thông mới trên nền tảng số",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
     {
       "notifyNo": "DC2600240494",
       "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị. Dự án: Trường PTDTNT THPT số 1 tỉnh Gia Lai, hạng mục: Sửa chữa, cải tạo ký túc xá nữ, nhà đa năng; nâng cấp hệ thống phòng cháy, chữa cháy.",
@@ -1343,25 +1327,12 @@
         "tu van",
         "giam sat thi cong"
       ]
-    },
-    {
-      "notifyNo": "DC2600220061",
-      "name": "Tư vấn giám sát Thi công xây dựng và thiết bị công trình",
-      "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1211,
-  "afterCount": 1211,
+  "beforeCount": 1209,
+  "afterCount": 1209,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
