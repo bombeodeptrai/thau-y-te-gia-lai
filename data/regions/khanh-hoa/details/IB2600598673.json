@@ -1,25 +1,50 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 1,
   "bidders": [
     {
-      "id": "88ecf8dd-736d-44a4-8be7-3796a4742552",
+      "id": "a1255ffc-1d12-46a5-9545-0ca00eceec2b",
       "contractorCode": "vn0104089394",
-      "taxCode": "",
+      "taxCode": "0104089394",
       "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM CPC1 HÀ NỘI",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600467482",
       "lotName": "Fenoterol + ipratropium",
       "bidPrice": 546840000,
       "finalPrice": 546840000,
-      "winningPrice": 0,
+      "winningPrice": 546840000,
       "reason": "",
-      "submittedAt": "2026-11-12T10:34:41.219",
-      "models": []
+      "submittedAt": "2026-12-21T14:51:22.531",
+      "models": [
+        "Prafeno Inhaler"
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "2600467482",
+      "name": "Prafeno Inhaler",
+      "model": "",
+      "brand": "",
+      "manufacturer": "",
+      "origin": "Việt Nam",
+      "manufactureYear": "",
+      "specification": "",
+      "unit": "Bình",
+      "quantity": 4200,
+      "unitPrice": 130200,
+      "amount": 546840000,
+      "contractorCode": "vn0104089394",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM CPC1 HÀ NỘI"
+      ],
+      "lotNo": "PP2600467482",
+      "decisionNo": "283/QĐ-BVPNT",
+      "decisionDate": "2026-12-21T14:51:21",
+      "resultPublishedDate": "2026-12-21T14:51:22"
+    }
+  ],
   "requirements": {
     "total": 3,
     "items": [
@@ -65,5 +90,5 @@
     "disclosure": "official-captcha-required"
   },
   "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-20T20:56:24.640Z"
+  "fetchedAt": "2026-12-27T21:49:44.206Z"
 }

@@ -1,70 +1,90 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 1,
   "bidders": [
     {
-      "id": "03b9fdd2-9f77-4060-b06e-48e7731fb063",
+      "id": "cd3433d4-6f2f-4c85-922a-c867c5c9cb82",
       "contractorCode": "vn0105118288",
-      "taxCode": "",
+      "taxCode": "0105118288",
       "contractorName": "CÔNG TY CỔ PHẦN THIẾT BỊ Y TẾ XANH",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2601013701",
       "lotName": "Mua Máy phân tích sinh hoá tự động",
       "bidPrice": 622000000,
       "finalPrice": 622000000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-12-01T10:37:28.106",
+      "reason": "do giá dự thầu cao hơn nhà thầu xếp hạng thứ nhất.",
+      "submittedAt": "2026-12-23T10:09:02.951",
       "models": []
     },
     {
-      "id": "e1f19537-ba90-4cfc-95be-9453b3e36c5e",
+      "id": "b3aa4a9b-1718-49be-a9f3-c448a330495b",
       "contractorCode": "vn6001513534",
-      "taxCode": "",
+      "taxCode": "6001513534",
       "contractorName": "CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ M-PROTECH",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2601013701",
       "lotName": "Mua Máy phân tích sinh hoá tự động",
       "bidPrice": 525000000,
       "finalPrice": 525000000,
-      "winningPrice": 0,
+      "winningPrice": 525000000,
       "reason": "",
-      "submittedAt": "2026-12-01T10:37:28.384",
+      "submittedAt": "2026-12-23T10:09:02.951",
       "models": []
     },
     {
-      "id": "b32416e1-1038-4624-b51a-aa11e7b2183c",
+      "id": "4e01e823-d04e-4713-8950-e63983dacf35",
       "contractorCode": "vn0300483319",
-      "taxCode": "",
+      "taxCode": "0300483319",
       "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM TRUNG ƯƠNG CODUPHA",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2601013701",
       "lotName": "Mua Máy phân tích sinh hoá tự động",
       "bidPrice": 620000000,
       "finalPrice": 620000000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-12-01T10:37:28.603",
+      "reason": "không đáp ứng yêu cầu về kỹ thuật.",
+      "submittedAt": "2026-12-23T10:09:02.951",
       "models": []
     },
     {
-      "id": "396b7894-d0b7-4df2-abce-deb94d639845",
+      "id": "9478c912-f4f0-4afd-a8b5-636ef338ae1e",
       "contractorCode": "vn0101268476",
-      "taxCode": "",
+      "taxCode": "0101268476",
       "contractorName": "CÔNG TY TNHH THIẾT BỊ MINH TÂM",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2601013701",
       "lotName": "Mua Máy phân tích sinh hoá tự động",
       "bidPrice": 1437660000,
       "finalPrice": 1437660000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-12-01T10:37:28.826",
+      "reason": "không đáp ứng yêu cầu về kỹ thuật.",
+      "submittedAt": "2026-12-23T10:09:02.951",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "1753f72e-bb03-4e86-ba46-952bbfdd00ea",
+      "name": "Máy phân tích sinh hóa tự động",
+      "model": "Model: BK-400",
+      "brand": "Biobase",
+      "manufacturer": "Biobase Biodustry (Shandong) Co.,Ltd",
+      "origin": "Trung Quốc",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "Theo bảng đáp ứng kỹ thuật đính kèm E-HSDT",
+      "unit": "Bộ",
+      "quantity": 1,
+      "unitPrice": 525000000,
+      "winnerNames": [
+        "CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ M-PROTECH"
+      ],
+      "decisionNo": "501/QĐ-TTYT",
+      "decisionDate": "2026-12-23T10:09:02",
+      "resultPublishedDate": "2026-12-23T10:09:02"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -89,6 +109,6 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-20T20:57:38.654Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-27T21:50:49.353Z"
 }

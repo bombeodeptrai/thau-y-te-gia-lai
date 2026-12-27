@@ -1,9 +1,104 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
-  "bidders": [],
-  "items": [],
+  "total": 2,
+  "bidders": [
+    {
+      "id": "16da4471-d454-4cb7-b101-2fc05edf20d8",
+      "contractorCode": "vn0500391400",
+      "taxCode": "0500391400",
+      "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM HÀ TÂY",
+      "status": "lost",
+      "lotNo": "PP2600542469",
+      "lotName": "Paracetamol (acetaminophen)",
+      "bidPrice": 25620000,
+      "finalPrice": 25620000,
+      "winningPrice": 0,
+      "reason": "Xếp thứ 2",
+      "submittedAt": "2026-12-24T16:30:26.238",
+      "models": []
+    },
+    {
+      "id": "13cc9bd8-15c3-46bc-be7b-9180748a07b9",
+      "contractorCode": "vn4200562765",
+      "taxCode": "4200562765",
+      "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM KHÁNH HÒA",
+      "status": "won",
+      "lotNo": "PP2600542469",
+      "lotName": "Paracetamol (acetaminophen)",
+      "bidPrice": 25200000,
+      "finalPrice": 25200000,
+      "winningPrice": 25200000,
+      "reason": "",
+      "submittedAt": "2026-12-24T16:30:26.238",
+      "models": [
+        "."
+      ]
+    },
+    {
+      "id": "de580902-41f2-488b-a470-7ff8f07d0db3",
+      "contractorCode": "vn0100108536",
+      "taxCode": "0100108536",
+      "contractorName": "CÔNG TY CỔ PHẦN DƯỢC PHẨM TRUNG ƯƠNG CPC1",
+      "status": "won",
+      "lotNo": "PP2600542471",
+      "lotName": "Ephedrin",
+      "bidPrice": 14437500,
+      "finalPrice": 14437500,
+      "winningPrice": 14437500,
+      "reason": "",
+      "submittedAt": "2026-12-24T16:30:26.238",
+      "models": [
+        "."
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "9455c8aa-4ed3-4018-a247-c66730a33133",
+      "name": "Ephedrin",
+      "model": ".",
+      "brand": ".",
+      "manufacturer": "Laboratoire Aguettant",
+      "origin": "Pháp",
+      "manufactureYear": ".",
+      "specification": "Tên thuốc: Ephedrine Aguettant 30mg/ml; Nồng độ, hàm lượng: 30mg/ml; Đường dùng: Tiêm truyền tĩnh mạch; SĐK: VN-19221-15 (gia hạn số 185/QĐ-QLD ngày 19/04/2022);  Quy cách: Hộp 10 ống, ống thủy tinh, 1 ml;  Nhóm TCKT: Nhóm 1",
+      "unit": "Chai/Lọ/Ống/Túi/Gói",
+      "quantity": 250,
+      "unitPrice": 57750,
+      "amount": 14437500,
+      "contractorCode": "vn0100108536",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM TRUNG ƯƠNG CPC1"
+      ],
+      "lotNo": "",
+      "decisionNo": "1437/QĐ-BVCT",
+      "decisionDate": "2026-12-24T16:30:25",
+      "resultPublishedDate": "2026-12-24T16:30:26"
+    },
+    {
+      "id": "a33c99f9-e3c0-47b9-a4af-d15ce1b13b69",
+      "name": "Paracetamol (acetaminophen)",
+      "model": ".",
+      "brand": ".",
+      "manufacturer": "Công ty Cổ phần Dược phẩm Khánh Hòa",
+      "origin": "Việt Nam",
+      "manufactureYear": ".",
+      "specification": "Tên thuốc: Panactol; Nồng độ, hàm lượng: 500mg;  Dạng bào chế: Viên nén; Đường dùng: Uống; SĐK: 893100024300; Quy cách: Chai 1000 viên; Nhóm TCKT: Nhóm 4",
+      "unit": "Viên",
+      "quantity": 140000,
+      "unitPrice": 180,
+      "amount": 25200000,
+      "contractorCode": "vn4200562765",
+      "winnerNames": [
+        "CÔNG TY CỔ PHẦN DƯỢC PHẨM KHÁNH HÒA"
+      ],
+      "lotNo": "",
+      "decisionNo": "1437/QĐ-BVCT",
+      "decisionDate": "2026-12-24T16:30:25",
+      "resultPublishedDate": "2026-12-24T16:30:26"
+    }
+  ],
   "requirements": {
     "total": 6,
     "items": [
@@ -218,6 +313,6 @@
     "files": [],
     "disclosure": "public-structured-hsmt"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-20T20:38:43.484Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-27T21:30:10.166Z"
 }

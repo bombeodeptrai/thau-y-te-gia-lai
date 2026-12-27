@@ -1,55 +1,127 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 3,
   "bidders": [
     {
-      "id": "a2803c8c-5962-4667-ad57-c43625941743",
+      "id": "dc999fc1-d4b6-42c9-be84-ca8614a95dca",
       "contractorCode": "vn0309781158",
-      "taxCode": "",
+      "taxCode": "0309781158",
       "contractorName": "CÔNG TY TNHH THIẾT BỊ Y TẾ BÌNH MINH",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600479861",
       "lotName": "Phần 1: Thiết bị cận lâm sàng",
       "bidPrice": 1440000000,
       "finalPrice": 1440000000,
-      "winningPrice": 0,
+      "winningPrice": 1440000000,
       "reason": "",
-      "submittedAt": "2026-11-22T11:57:10.358",
-      "models": []
+      "submittedAt": "2026-12-21T17:02:39.141",
+      "models": [
+        "Clinical Chemistry Analyzer CA-270",
+        "MEK-7300K"
+      ]
     },
     {
-      "id": "6fa70b6f-4673-4de4-8ff2-5517e4b71496",
+      "id": "534c59d0-1e3f-41ee-8a67-0bd68d29744e",
       "contractorCode": "vn0106756773",
-      "taxCode": "",
+      "taxCode": "0106756773",
       "contractorName": "CÔNG TY TNHH THIẾT BỊ VẬT TƯ VIỆT TIẾN",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "PP2600479861",
       "lotName": "Phần 1: Thiết bị cận lâm sàng",
       "bidPrice": 1500000000,
       "finalPrice": 1500000000,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-11-22T11:57:10.587",
+      "reason": "Xếp hạng thứ 2 (giá dự thầu 1.500.000.000 đồng). Nhà thầu xếp hạng thứ nhất đã được đánh giá đáp ứng yêu cầu của E-HSMT và đối chiếu tài liệu phù hợp nên nhà thầu không được xem xét, đánh giá chi tiết.",
+      "submittedAt": "2026-12-21T17:02:39.141",
       "models": []
     },
     {
-      "id": "33d5fd77-ceac-4ac4-9efa-a328b700f2c7",
+      "id": "d6d620e5-2c7f-42b1-b25e-99620105dd35",
       "contractorCode": "vn0100985583",
-      "taxCode": "",
+      "taxCode": "0100985583",
       "contractorName": "CÔNG TY TNHH VIỆT PHAN",
-      "status": "participating",
+      "status": "won",
       "lotNo": "PP2600479862",
       "lotName": "Phần 2: Thiết bị phục hồi chức năng",
       "bidPrice": 1350000000,
       "finalPrice": 1350000000,
-      "winningPrice": 0,
+      "winningPrice": 1350000000,
       "reason": "",
-      "submittedAt": "2026-11-22T11:57:10.838",
-      "models": []
+      "submittedAt": "2026-12-21T17:02:39.141",
+      "models": [
+        "GB9200"
+      ]
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "c3f089da-6439-423a-a1cd-35e4953fa67b",
+      "name": "Xe đạp tập phục hồi chức năng",
+      "model": "GB9200",
+      "brand": "GB9200",
+      "manufacturer": "GEE HOO",
+      "origin": "Đài Loan",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "CẤU HÌNH Xe đạp tập phục hồi chức năng và bộ phụ kiện tiêu chuẩn: 01 bộ, bao gồm: - Máy chính: 01 cái - Bàn đạp: 01 bộ - Tay cầm: 01 bộ - Ghế tựa lưng: 01 cái - Màn hình điều khiển/hiển thị: 01 cái - Tài liệu hướng dẫn sử dụng tiếng Anh, tiếng Việt: 01 bộ",
+      "unit": "Cái",
+      "quantity": 10,
+      "unitPrice": 135000000,
+      "amount": 1350000000,
+      "contractorCode": "vn0100985583",
+      "winnerNames": [
+        "CÔNG TY TNHH VIỆT PHAN"
+      ],
+      "lotNo": "",
+      "decisionNo": "407/QĐ-BV",
+      "decisionDate": "2026-12-21T17:02:37",
+      "resultPublishedDate": "2026-12-21T17:02:39"
+    },
+    {
+      "id": "ee84b6c1-a8c7-44f6-8739-d49c6bedd5ae",
+      "name": "Máy xét nghiệm sinh hóa các loại",
+      "model": "Clinical Chemistry Analyzer CA-270",
+      "brand": "FURUNO",
+      "manufacturer": "Furuno Electric Co., Ltd.",
+      "origin": "Nhật Bản",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "Đáp ứng theo yêu cầu chương V E-HSMT",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 1040000000,
+      "amount": 1040000000,
+      "contractorCode": "vn0309781158",
+      "winnerNames": [
+        "CÔNG TY TNHH THIẾT BỊ Y TẾ BÌNH MINH"
+      ],
+      "lotNo": "",
+      "decisionNo": "407/QĐ-BV",
+      "decisionDate": "2026-12-21T17:02:37",
+      "resultPublishedDate": "2026-12-21T17:02:39"
+    },
+    {
+      "id": "0260b977-3932-48af-be59-479834993fcc",
+      "name": "Máy xét nghiệm huyết học các loại",
+      "model": "MEK-7300K",
+      "brand": "NIHON KOHDEN",
+      "manufacturer": "Nihon Kohden Tomioka Corporation",
+      "origin": "Nhật Bản",
+      "manufactureYear": "2025 trở về sau",
+      "specification": "Đáp ứng theo yêu cầu chương V E-HSMT",
+      "unit": "Máy",
+      "quantity": 1,
+      "unitPrice": 400000000,
+      "amount": 400000000,
+      "contractorCode": "vn0309781158",
+      "winnerNames": [
+        "CÔNG TY TNHH THIẾT BỊ Y TẾ BÌNH MINH"
+      ],
+      "lotNo": "",
+      "decisionNo": "407/QĐ-BV",
+      "decisionDate": "2026-12-21T17:02:37",
+      "resultPublishedDate": "2026-12-21T17:02:39"
+    }
+  ],
   "requirements": {
     "total": 2,
     "items": [
@@ -84,6 +156,6 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-20T20:52:22.776Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-27T21:46:22.372Z"
 }
