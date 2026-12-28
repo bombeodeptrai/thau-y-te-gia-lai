@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-28T07:09:22.591Z",
+  "rescuedAt": "2026-12-28T07:34:16.966Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 73,
+      "count": 74,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 242,
+      "count": 241,
       "error": ""
     },
     {
@@ -66,7 +66,7 @@
     {
       "name": "Địa danh Chư Păh",
       "success": true,
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -138,7 +138,7 @@
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 42,
+      "count": 44,
       "error": ""
     },
     {
@@ -281,12 +281,12 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 631,
-  "acceptedCount": 17,
-  "rejectedCount": 614,
+  "candidateCount": 635,
+  "acceptedCount": 18,
+  "rejectedCount": 617,
   "rejectedReasons": {
-    "excluded:xay dung": 214,
-    "insufficient-medical-context": 194,
+    "excluded:xay dung": 216,
+    "insufficient-medical-context": 195,
     "excluded:tu van": 102,
     "excluded:xay lap": 35,
     "excluded:sua chua": 23,
@@ -308,6 +308,22 @@
     "excluded:bao duong": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600647510",
+      "name": "Mua sắm thuốc Generic phục vụ công tác khám, chữa bệnh của Trung tâm Y tế Quy Nhơn năm 2026-2027 (Đợt 2, đấu thầu lại)",
+      "investor": "Trung tâm Y tế Quy Nhơn",
+      "accepted": true,
+      "score": 145,
+      "reason": "medical-investor+medical-drug-supply",
+      "matched": [
+        "trung tam y te",
+        "thuoc",
+        "mua",
+        "mua sam",
+        "kham chua benh",
+        "chua benh"
+      ]
+    },
     {
       "notifyNo": "IB2600647921",
       "name": "Mua hóa chất phục vụ chương trình ngoại kiểm chất lượng xét nghiệm đông máu năm 2027",
@@ -1019,7 +1035,7 @@
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
   "beforeCount": 1206,
-  "afterCount": 1206,
-  "newCount": 0,
+  "afterCount": 1207,
+  "newCount": 1,
   "filterStrategy": "unified-medical-scope-v28"
 }
