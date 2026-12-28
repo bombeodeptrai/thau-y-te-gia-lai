@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-28T06:30:58.622Z",
+  "rescuedAt": "2026-12-28T11:16:48.967Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 275,
+      "count": 284,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 581,
+      "count": 585,
       "error": ""
     },
     {
@@ -66,7 +66,7 @@
     {
       "name": "Địa danh Chư Păh",
       "success": true,
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -84,7 +84,7 @@
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 15,
+      "count": 16,
       "error": ""
     },
     {
@@ -102,7 +102,7 @@
     {
       "name": "Địa danh Đak Pơ",
       "success": true,
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
@@ -138,7 +138,7 @@
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 2,
+      "count": 10,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 102,
+      "count": 108,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 104,
+      "count": 105,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 44,
+      "count": 46,
       "error": ""
     },
     {
@@ -222,7 +222,7 @@
     {
       "name": "Địa danh Vân Canh",
       "success": true,
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -281,21 +281,21 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1394,
-  "acceptedCount": 50,
-  "rejectedCount": 1344,
+  "candidateCount": 1420,
+  "acceptedCount": 53,
+  "rejectedCount": 1367,
   "rejectedReasons": {
-    "excluded:xay dung": 504,
-    "insufficient-medical-context": 387,
-    "excluded:tu van": 254,
+    "excluded:xay dung": 513,
+    "insufficient-medical-context": 390,
+    "excluded:tu van": 264,
     "excluded:xay lap": 52,
     "excluded:sua chua": 51,
     "excluded:cai tao": 25,
     "excluded:bao hiem": 12,
     "excluded:may tinh": 7,
     "excluded:cong nghe thong tin": 7,
+    "excluded:trang phuc": 5,
     "excluded:bao ve": 5,
-    "excluded:trang phuc": 4,
     "excluded:van phong pham": 4,
     "excluded:bao tri": 3,
     "excluded:phan bon": 3,
@@ -316,6 +316,57 @@
     "excluded:chat thai": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600646305",
+      "name": "Gói thầu số 2: mua sắm vật tư, hóa chất xét nghiệm và sinh phẩm chẩn đoán invitro",
+      "investor": "Trung tâm Y tế Phù Cát",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "hoa chat xet nghiem",
+        "sinh pham chan doan",
+        "trung tam y te",
+        "hoa chat",
+        "sinh pham",
+        "xet nghiem",
+        "chan doan",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600646177",
+      "name": "Gói thầu số 1: Mua sắm vật tư y tế và công cụ, dụng cụ",
+      "investor": "Trung tâm Y tế Phù Cát",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "trung tam y te",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600647510",
+      "name": "Mua sắm thuốc Generic phục vụ công tác khám, chữa bệnh của Trung tâm Y tế Quy Nhơn năm 2026-2027 (Đợt 2, đấu thầu lại)",
+      "investor": "Trung tâm Y tế Quy Nhơn",
+      "accepted": true,
+      "score": 145,
+      "reason": "medical-investor+medical-drug-supply",
+      "matched": [
+        "trung tam y te",
+        "thuoc",
+        "mua",
+        "mua sam",
+        "kham chua benh",
+        "chua benh"
+      ]
+    },
     {
       "notifyNo": "IB2600647921",
       "name": "Mua hóa chất phục vụ chương trình ngoại kiểm chất lượng xét nghiệm đông máu năm 2027",
@@ -893,46 +944,32 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600622133",
-      "name": "Gói thầu MS-04: Mua sắm, lắp đặt trang thiết bị y tế",
-      "investor": "Sư đoàn 320/Quân đoàn 34",
-      "accepted": true,
-      "score": 110,
-      "reason": "explicit-medical-title",
-      "matched": [
-        "thiet bi y te",
-        "trang thiet bi y te",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "DC2600240729",
-      "name": "Mua que test ma túy phục vụ công tác",
-      "investor": "Công an tỉnh Gia Lai",
-      "accepted": true,
-      "score": 100,
-      "reason": "explicit-medical-title",
-      "matched": [
-        "test ma tuy",
-        "mua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600221340",
-      "name": "Khám sức khỏe cho sinh viên năm học 2026-2027",
-      "investor": "Trường Cao đẳng Y tế Gia Lai",
-      "accepted": true,
-      "score": 100,
-      "reason": "explicit-medical-title",
-      "matched": [
-        "kham suc khoe"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600647859",
+      "name": "Gói thầu số 04: Thi công xây dựng",
+      "investor": "Ban Quản lý dự án và dịch vụ công ích phường An Bình",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600647719",
+      "name": "Thuê phần mềm Quản lý Bệnh viện (HIS/LIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (PACS) tại Trung tâm Y tế Đak Pơ (thuê trọn gói 03 phần mềm trong 36 tháng)",
+      "investor": "Trung tâm Y tế Đak Pơ",
+      "accepted": false,
+      "score": 90,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "trung tam y te",
+        "chan doan"
+      ]
+    },
     {
       "notifyNo": "IB2600646367",
       "name": "Mua hàng tết nguyên đán năm 2027",
@@ -1360,34 +1397,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600632897",
-      "name": "Gói thầu số 3: Mua sắm, trang bị bổ sung thiết bị mạng nội bộ; bổ sung thiết bị lưu trữ, sao lưu dữ liệu, phần mềm và các thiết bị công nghệ thông tin phục vụ hoạt động chuyên môn; Mua sắm bổ sung trang thiết bị phục vụ hệ thống họp trực tuyến",
-      "investor": "Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cong nghe thong tin",
-      "matched": [
-        "cong nghe thong tin"
-      ]
-    },
-    {
-      "notifyNo": "IB2600640338",
-      "name": "Xây lắp và thiết bị",
-      "investor": "Ban quản lý phường Diên Hồng",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay lap",
-      "matched": [
-        "xay lap"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1207,
-  "afterCount": 1207,
+  "beforeCount": 1208,
+  "afterCount": 1208,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
