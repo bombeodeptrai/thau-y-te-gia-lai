@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-28T08:34:34.866Z",
+  "rescuedAt": "2026-12-28T09:04:02.445Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 77,
+      "count": 78,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 232,
+      "count": 226,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 59,
+      "count": 58,
       "error": ""
     },
     {
@@ -222,7 +222,7 @@
     {
       "name": "Địa danh Vân Canh",
       "success": true,
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -281,19 +281,19 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 631,
+  "candidateCount": 626,
   "acceptedCount": 20,
-  "rejectedCount": 611,
+  "rejectedCount": 606,
   "rejectedReasons": {
-    "excluded:xay dung": 210,
-    "insufficient-medical-context": 192,
+    "excluded:xay dung": 205,
+    "insufficient-medical-context": 191,
     "excluded:tu van": 106,
     "excluded:xay lap": 34,
     "excluded:sua chua": 23,
     "excluded:cai tao": 14,
     "excluded:may tinh": 4,
+    "excluded:trang phuc": 4,
     "excluded:bao hiem": 4,
-    "excluded:trang phuc": 3,
     "excluded:phan bon": 3,
     "excluded:bao ve": 3,
     "excluded:bao tri": 2,
@@ -616,6 +616,17 @@
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600647859",
+      "name": "Gói thầu số 04: Thi công xây dựng",
+      "investor": "Ban Quản lý dự án và dịch vụ công ích phường An Bình",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
     {
       "notifyNo": "IB2600647719",
       "name": "Thuê phần mềm Quản lý Bệnh viện (HIS/LIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (PACS) tại Trung tâm Y tế Đak Pơ (thuê trọn gói 03 phần mềm trong 36 tháng)",
@@ -1054,17 +1065,6 @@
       "reason": "excluded:xay dung",
       "matched": [
         "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600632897",
-      "name": "Gói thầu số 3: Mua sắm, trang bị bổ sung thiết bị mạng nội bộ; bổ sung thiết bị lưu trữ, sao lưu dữ liệu, phần mềm và các thiết bị công nghệ thông tin phục vụ hoạt động chuyên môn; Mua sắm bổ sung trang thiết bị phục vụ hệ thống họp trực tuyến",
-      "investor": "Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cong nghe thong tin",
-      "matched": [
-        "cong nghe thong tin"
       ]
     }
   ],
