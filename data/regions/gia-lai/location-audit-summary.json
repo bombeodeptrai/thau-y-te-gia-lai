@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-28T01:16:27.239Z",
+  "auditedAt": "2026-12-28T06:01:49.289Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 578,
+      "count": 581,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
     {
       "term": "Ayun Pa",
       "success": true,
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
     {
       "term": "Đak Pơ",
       "success": true,
-      "count": 12,
+      "count": 11,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 104,
+      "count": 102,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 101,
+      "count": 104,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 116,
+      "count": 114,
       "error": ""
     },
     {
@@ -194,13 +194,13 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 45,
+      "count": 44,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 63,
+      "count": 68,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 21,
+      "count": 22,
       "error": ""
     },
     {
@@ -271,20 +271,20 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1324,
-  "acceptedCount": 37,
-  "rejectedCount": 1287,
+  "candidateCount": 1328,
+  "acceptedCount": 38,
+  "rejectedCount": 1290,
   "rejectedReasons": {
-    "excluded:xay dung": 482,
-    "insufficient-medical-context": 358,
-    "excluded:tu van": 255,
-    "excluded:xay lap": 53,
-    "excluded:sua chua": 51,
+    "excluded:xay dung": 487,
+    "insufficient-medical-context": 361,
+    "excluded:tu van": 253,
+    "excluded:sua chua": 50,
+    "excluded:xay lap": 50,
     "excluded:cai tao": 25,
     "excluded:bao hiem": 11,
     "excluded:may tinh": 7,
+    "excluded:cong nghe thong tin": 5,
     "excluded:van phong pham": 4,
-    "excluded:cong nghe thong tin": 4,
     "excluded:trang phuc": 4,
     "excluded:tham dinh": 3,
     "excluded:bao ve": 3,
@@ -545,6 +545,21 @@
         "mua sam",
         "kham chua benh",
         "chua benh"
+      ]
+    },
+    {
+      "notifyNo": "IB2600647921",
+      "name": "Mua hóa chất phục vụ chương trình ngoại kiểm chất lượng xét nghiệm đông máu năm 2027",
+      "investor": "Trung Tâm Y Tế Ayun Pa",
+      "accepted": true,
+      "score": 130,
+      "reason": "medical-investor+laboratory-supply+laboratory-analyzer-context",
+      "matched": [
+        "trung tam y te",
+        "hoa chat",
+        "xet nghiem",
+        "dong mau",
+        "mua"
       ]
     },
     {
@@ -877,6 +892,51 @@
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600648057",
+      "name": "Thuê quản lý và khai thác máy phát sóng FM tại Hàm Rồng (Gia Lai)",
+      "investor": "ĐÀI PHÁT SÓNG AN NHƠN",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600244109",
+      "name": "Gói thầu số 01: Tư vấn khảo sát địa hình, lập quy hoạch Điều chỉnh tổng thể Quy hoạch chi tiết xây dựng tỷ lệ 1/500 Khu dân cư thôn Diêm Tiêu, xã Phù Mỹ",
+      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600244076",
+      "name": "Tư vấn giám sát thi công xây dựng công trình: San lấp mặt bằng và tuyến đường vào Nghĩa trang nhân dân xã Phù Mỹ",
+      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600243308",
+      "name": "Mua sắm thiết bị công nghệ thông tin phục vụ công tác chuyên môn,quản lý điều hành của Đảng ủy xã Xuân An",
+      "investor": "Văn Phòng Đảng ủy xã Xuân An, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cong nghe thong tin",
+      "matched": [
+        "cong nghe thong tin"
+      ]
+    },
     {
       "notifyNo": "DC2600208305",
       "name": "Tư vấn lập hồ sơ yêu cầu và đánh giá hồ sơ đề xuất gói thầu Thi công xây dựng và thiết bị công trình",
@@ -1288,52 +1348,12 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "DC2600239056",
-      "name": "Sản xuất chương trình toạ đàm",
-      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600239202",
-      "name": "Thi công xây dựng",
-      "investor": "Văn Phòng Đảng Uỷ Xã Cửu An Tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "DC2600209348",
-      "name": "Thí nghiệm cọc",
-      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600640387",
-      "name": "Tư vấn lập các tài liệu chính sách an toàn môi trường và xã hội",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1209,
-  "afterCount": 1209,
+  "beforeCount": 1207,
+  "afterCount": 1207,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
