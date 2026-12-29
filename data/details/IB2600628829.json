@@ -1,40 +1,60 @@
 {
   "schemaVersion": 3,
   "resultItemParserVersion": 3,
-  "total": 0,
+  "total": 1,
   "bidders": [
     {
-      "id": "15684fe5-5f30-4d3d-a57b-32a2a33cfcc5",
+      "id": "069499ac-d9f1-41f5-af6d-e4506dc46a6a",
       "contractorCode": "vn0106826519",
-      "taxCode": "",
+      "taxCode": "0106826519",
       "contractorName": "CÔNG TY TNHH THIẾT BỊ Y TẾ TRƯỜNG MINH",
-      "status": "participating",
+      "status": "lost",
       "lotNo": "BP2601114185",
       "lotName": "Mua que test ma tuý phục vụ công tác đợt 2",
-      "bidPrice": 4063637500,
+      "bidPrice": 4780750000,
       "finalPrice": 4063637500,
       "winningPrice": 0,
-      "reason": "",
-      "submittedAt": "2026-12-16T09:19:36.035",
+      "reason": "Không đáp ứng về kỹ thuật",
+      "submittedAt": "2026-12-29T16:01:18.615",
       "models": []
     },
     {
-      "id": "b9897196-c0e5-4d96-aacd-032974cac250",
+      "id": "cc65d1eb-de49-433f-9169-c4f9c443dca2",
       "contractorCode": "vn0109093676",
-      "taxCode": "",
+      "taxCode": "0109093676",
       "contractorName": "CÔNG TY TNHH THIẾT BỊ KHOA HỌC VÀ CÔNG NGHỆ HTD",
-      "status": "participating",
+      "status": "won",
       "lotNo": "BP2601114185",
       "lotName": "Mua que test ma tuý phục vụ công tác đợt 2",
       "bidPrice": 4743975000,
       "finalPrice": 4743975000,
-      "winningPrice": 0,
+      "winningPrice": 4743975000,
       "reason": "",
-      "submittedAt": "2026-12-16T09:19:36.255",
+      "submittedAt": "2026-12-29T16:01:18.615",
       "models": []
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "9d73e5bb-e907-4294-a830-167bd3495d6b",
+      "name": "Que test ma túy",
+      "model": "MD-U56 (OPI/MET/THC/MDMA/AMP/KET)",
+      "brand": "Assure Tech. (Hangzhou) Co., Ltd.",
+      "manufacturer": "Assure Tech. (Hangzhou) Co., Ltd.",
+      "origin": "Trung Quốc",
+      "manufactureYear": "2026",
+      "specification": "- Tên sản phẩm: Panel thử xét nghiệm định tính - Mô tả: Xét nghiệm miễn dịch sắc ký nhanh để phát hiện định tính và đồng thời nhiều loại ma túy khác nhau trong nước tiểu của người với nhiều dạng kết hợp khác nhau. - Ngưỡng phát hiện:  OPI: 300 ng/mL  MET: 300 ng/mL  THC: 50 ng/mL  MDMA: 300 ng/mL  AMP: 300 ng/mL  KET: 300 ng/mL",
+      "unit": "Test",
+      "quantity": 73550,
+      "unitPrice": 64500,
+      "winnerNames": [
+        "CÔNG TY TNHH THIẾT BỊ KHOA HỌC VÀ CÔNG NGHỆ HTD"
+      ],
+      "decisionNo": "15714/QĐ-CAT-PH10",
+      "decisionDate": "2026-12-29T16:01:17",
+      "resultPublishedDate": "2026-12-29T16:01:18"
+    }
+  ],
   "requirements": {
     "total": 1,
     "items": [
@@ -59,6 +79,6 @@
     "files": [],
     "disclosure": "official-captcha-required"
   },
-  "modelDisclosure": "as-published",
-  "fetchedAt": "2026-12-29T11:16:10.394Z"
+  "modelDisclosure": "winning-bidders-only",
+  "fetchedAt": "2026-12-29T12:49:09.976Z"
 }
