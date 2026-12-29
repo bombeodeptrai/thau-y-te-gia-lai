@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-29T12:33:01.813Z",
+  "auditedAt": "2026-12-29T17:16:04.322Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 617,
+      "count": 624,
       "error": ""
     },
     {
@@ -104,7 +104,7 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 18,
+      "count": 24,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 115,
+      "count": 116,
       "error": ""
     },
     {
@@ -271,20 +271,20 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1433,
+  "candidateCount": 1446,
   "acceptedCount": 43,
-  "rejectedCount": 1390,
+  "rejectedCount": 1403,
   "rejectedReasons": {
-    "excluded:xay dung": 524,
-    "insufficient-medical-context": 388,
-    "excluded:tu van": 279,
+    "excluded:xay dung": 527,
+    "insufficient-medical-context": 398,
+    "excluded:tu van": 280,
     "excluded:sua chua": 52,
     "excluded:xay lap": 51,
     "excluded:cai tao": 27,
     "excluded:bao hiem": 11,
     "excluded:may tinh": 7,
-    "excluded:cong nghe thong tin": 6,
     "excluded:bao ve": 5,
+    "excluded:cong nghe thong tin": 5,
     "excluded:trang phuc": 5,
     "excluded:van phong pham": 4,
     "excluded:tham dinh": 3,
@@ -920,6 +920,75 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600246806",
+      "name": "Cung cấp, lắp đặt hệ thống camera giám sát tại Nghĩa trang liệt sĩ Quy Nhơn, tỉnh Gia Lai năm 2026",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "DC2600249081",
+      "name": "Tư vấn giám sát thi công xây dựng công trình và lắp đặt thiết bị",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
+      "notifyNo": "DC2600249113",
+      "name": "Tư vấn quản lý dự án",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van",
+        "quan ly du an"
+      ]
+    },
+    {
+      "notifyNo": "DC2600249128",
+      "name": "Toàn bộ khối lượng thi công xây dựng",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "DC2600249102",
+      "name": "Cung cấp, lắp đặt thiết bị, nội thất trưng bày",
+      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "DC2600241163",
+      "name": "Lập quy hoạch tổng mặt bằng tỷ lệ 1/500",
+      "investor": "Sở Y tế tỉnh Gia Lai",
+      "accepted": false,
+      "score": 35,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "so y te"
+      ]
+    },
+    {
       "notifyNo": "DC2600241941",
       "name": "Dịch vụ xuất bản, in và phát hành ấn phẩm “Kết quả Tổng điều tra nông thôn, nông nghiệp năm 2025 tỉnh Gia Lai”",
       "investor": "Thống kê tỉnh Gia Lai",
@@ -1277,73 +1346,6 @@
       "matched": [
         "sua chua",
         "bao ve"
-      ]
-    },
-    {
-      "notifyNo": "IB2600648546",
-      "name": "Thi công",
-      "investor": "Phòng Kinh tế xã Cửu An, tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600648482",
-      "name": "Tư vấn thống kê đất đai năm 2025",
-      "investor": "Phòng Kinh tế xã Cửu An, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600245502",
-      "name": "Tư vấn lập E-HSMT, đánh giá E-HSDT",
-      "investor": "Văn phòng Đoàn ĐBQH và HĐND tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van",
-        "lap e hsmt",
-        "danh gia e hsdt"
-      ]
-    },
-    {
-      "notifyNo": "IB2600648057",
-      "name": "Thuê quản lý và khai thác máy phát sóng FM tại Hàm Rồng (Gia Lai)",
-      "investor": "ĐÀI PHÁT SÓNG AN NHƠN",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600244109",
-      "name": "Gói thầu số 01: Tư vấn khảo sát địa hình, lập quy hoạch Điều chỉnh tổng thể Quy hoạch chi tiết xây dựng tỷ lệ 1/500 Khu dân cư thôn Diêm Tiêu, xã Phù Mỹ",
-      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "DC2600244076",
-      "name": "Tư vấn giám sát thi công xây dựng công trình: San lấp mặt bằng và tuyến đường vào Nghĩa trang nhân dân xã Phù Mỹ",
-      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
       ]
     }
   ],
