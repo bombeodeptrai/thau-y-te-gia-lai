@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-29T10:05:10.317Z",
+  "rescuedAt": "2026-12-29T10:36:16.971Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 77,
+      "count": 78,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 238,
+      "count": 232,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 49,
+      "count": 50,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 46,
+      "count": 45,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 619,
+  "candidateCount": 614,
   "acceptedCount": 18,
-  "rejectedCount": 601,
+  "rejectedCount": 596,
   "rejectedReasons": {
-    "excluded:xay dung": 208,
-    "insufficient-medical-context": 193,
-    "excluded:tu van": 101,
+    "excluded:xay dung": 204,
+    "insufficient-medical-context": 194,
+    "excluded:tu van": 99,
     "excluded:xay lap": 33,
     "excluded:sua chua": 18,
     "excluded:cai tao": 14,
@@ -576,6 +576,17 @@
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600649708",
+      "name": "Mua xe ô tô 07 chỗ phục vụ hoạt động sản xuất kinh doanh của Chi nhánh Công ty - Nhà máy thủy điện Ry Ninh II",
+      "investor": "CÔNG TY CỔ PHẦN THUỶ ĐIỆN CẦN ĐƠN",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua"
+      ]
+    },
     {
       "notifyNo": "IB2600648445",
       "name": "Mua Báo Đại biểu Nhân dân năm 2027",
@@ -1017,24 +1028,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600619141",
-      "name": "Thuê dịch vụ sử dụng phần mềm quản lý bệnh viện, phần mềm quản lý bệnh án điện tử, phần mềm quản lý chẩn đoán hình ảnh",
-      "investor": "Trung tâm Y tế Tây Sơn",
-      "accepted": false,
-      "score": 90,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "trung tam y te",
-        "chan doan"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1208,
+  "beforeCount": 1209,
   "afterCount": 1209,
-  "newCount": 1,
+  "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
