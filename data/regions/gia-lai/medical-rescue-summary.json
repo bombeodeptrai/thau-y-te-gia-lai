@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-29T02:59:53.975Z",
+  "rescuedAt": "2026-12-29T07:46:46.248Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 284,
+      "count": 286,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 603,
+      "count": 609,
       "error": ""
     },
     {
@@ -66,7 +66,7 @@
     {
       "name": "Địa danh Chư Păh",
       "success": true,
-      "count": 3,
+      "count": 5,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 108,
+      "count": 109,
       "error": ""
     },
     {
@@ -198,7 +198,7 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 35,
+      "count": 36,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 78,
+      "count": 79,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 24,
+      "count": 26,
       "error": ""
     },
     {
@@ -281,16 +281,16 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1463,
+  "candidateCount": 1476,
   "acceptedCount": 53,
-  "rejectedCount": 1410,
+  "rejectedCount": 1423,
   "rejectedReasons": {
-    "excluded:xay dung": 537,
-    "insufficient-medical-context": 399,
-    "excluded:tu van": 273,
-    "excluded:xay lap": 52,
-    "excluded:sua chua": 52,
-    "excluded:cai tao": 25,
+    "excluded:xay dung": 539,
+    "insufficient-medical-context": 402,
+    "excluded:tu van": 278,
+    "excluded:xay lap": 53,
+    "excluded:sua chua": 53,
+    "excluded:cai tao": 26,
     "excluded:bao hiem": 12,
     "excluded:may tinh": 7,
     "excluded:cong nghe thong tin": 7,
@@ -948,6 +948,28 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600648033",
+      "name": "27.14.HH Cung cấp dầu máy biến áp",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600647569",
+      "name": "Thi công xây dựng",
+      "investor": "PHÒNG KINH TẾ XÃ TUY PHƯỚC",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
       "notifyNo": "IB2600647859",
       "name": "Gói thầu số 04: Thi công xây dựng",
       "investor": "Ban Quản lý dự án và dịch vụ công ích phường An Bình",
@@ -1376,26 +1398,6 @@
       "reason": "insufficient-medical-context",
       "matched": [
         "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600640366",
-      "name": "Thi công Trang trí phục vụ Tết Nguyên đán Đinh Mùi năm 2027 tại đô thị Quy Nhơn và Pleiku",
-      "investor": "Ban Quản lý dịch vụ công Quy Nhơn",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600638962",
-      "name": "Toàn bộ khối lượng thi công và lắp đặt thiết bị công trình: Nâng cấp, xây dựng mới các nhà văn hóa, trụ sở thôn trên địa bàn xã (giai đoạn 1: Thôn Tân Hòa, thôn An Hành và thôn An Hành Tây).",
-      "investor": "Ban Quản lý xã Phù Cát",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
       ]
     }
   ],

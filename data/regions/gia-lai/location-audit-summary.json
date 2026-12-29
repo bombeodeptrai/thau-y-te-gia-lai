@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-29T02:59:11.244Z",
+  "auditedAt": "2026-12-29T07:45:58.739Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 603,
+      "count": 609,
       "error": ""
     },
     {
@@ -56,7 +56,7 @@
     {
       "term": "Chư Păh",
       "success": true,
-      "count": 3,
+      "count": 5,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 108,
+      "count": 109,
       "error": ""
     },
     {
@@ -188,7 +188,7 @@
     {
       "term": "Tuy Phước",
       "success": true,
-      "count": 35,
+      "count": 36,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 78,
+      "count": 79,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 24,
+      "count": 26,
       "error": ""
     },
     {
@@ -271,16 +271,16 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1396,
+  "candidateCount": 1409,
   "acceptedCount": 41,
-  "rejectedCount": 1355,
+  "rejectedCount": 1368,
   "rejectedReasons": {
-    "excluded:xay dung": 519,
-    "insufficient-medical-context": 373,
-    "excluded:tu van": 272,
-    "excluded:sua chua": 51,
-    "excluded:xay lap": 50,
-    "excluded:cai tao": 25,
+    "excluded:xay dung": 521,
+    "insufficient-medical-context": 376,
+    "excluded:tu van": 277,
+    "excluded:sua chua": 52,
+    "excluded:xay lap": 51,
+    "excluded:cai tao": 26,
     "excluded:bao hiem": 11,
     "excluded:may tinh": 7,
     "excluded:cong nghe thong tin": 5,
@@ -925,6 +925,70 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600231465",
+      "name": "Thay thế cửa đi, hệ thống đèn chiếu sáng và cải tạo lắp đặt một số vật dụng thiết bị tại phòng làm việc, nội thất phòng làm việc Lãnh đạo, phòng họp tầng 6",
+      "investor": "BẢO HIỂM XÃ HỘI TỈNH GIA LAI",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:cai tao",
+      "matched": [
+        "cai tao"
+      ]
+    },
+    {
+      "notifyNo": "DC2600243852",
+      "name": "Tư vấn Thẩm tra Báo cáo nghiên cứu khả thi ĐTXD",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "IB2600648033",
+      "name": "27.14.HH Cung cấp dầu máy biến áp",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "DC2600247539",
+      "name": "Tư vấn giám sát lắp đặt, cài đặt thiết bị",
+      "investor": "Chi cục Kiểm lâm Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600243539",
+      "name": "Kiểm toán báo cáo tài chính năm 2026",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN KHAI THÁC CÔNG TRÌNH THỦY LỢI GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600247271",
+      "name": "Tư vấn lập hồ sơ mời thầu, đánh giá hồ sơ dự thầu gói thầu khảo sát, lập thiết kế bản vẽ thi công, dự toán và BIM",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
       "notifyNo": "DC2600246927",
       "name": "Tư vấn lập đề cương và dự toán chi phí lập báo cáo đánh giá tác động môi trường",
       "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
@@ -1300,85 +1364,6 @@
         "xay dung",
         "cai tao",
         "sua chua",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600238795",
-      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị. Dự án: Trường THPT Anh Hùng Núp (nay là Trường trung học cơ sở và trung học phổ thông Anh Hùng Núp), hạng mục: Dãy nhà 02 tầng 06 phòng học bộ môn; nhà ở học sinh 04 phòng 01 tầng; nhà bếp, nhà ăn 01 tầng; cải tạo dãy nhà 02 tầng 04 phòng thành khu hành chính quản trị; các hạng mục phụ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "cai tao",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600238771",
-      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị. Dự án: Trường THPT Hà Huy Tập.Hạng mục: Nhà 03 tầng gồm 12 phòng học lý thuyết, 02 phòng học bộ môn;nhà vệ sinh; sân bê tông; hệ thống phòng cháy, chữa cháy; thiết bị phòng cháy, chữa cháy, thiết bị dạy học.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600238798",
-      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị. Dự án: Trường THPT Tăng Bạt Hổ. Hạng mục: Xây mới dãy nhà 2 tầng; các hạng mục phụ trợ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600238789",
-      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị. Dự án: Trường THPT Võ Giữ. Hạng mục: Nhà 02 tầng gồm 04 phòng học lý thuyết, 02 phòng học bộ môn; nhà để xe học sinh; mở rộng cổng chính; các hạng mục phụ trợ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600240469",
-      "name": "Tư vấn giám sát thi công xây dựng và lắp đặt thiết bị.Dự án: Trường THPT Huỳnh Thúc Kháng, hạng mục: Nhà 04 tầng gồm phòng hội đồng, phòng thiết bị, phòng họp tổ chuyên môn, 04 phòng học bộ môn và 12 phòng học lý thuyết; các hạng mục phụ trợ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "tu van",
-        "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600234751",
-      "name": "Tư vấn giám sát thi công xây dựng: Hồ Suối Chiếp (Đường tránh ngập hoàn trả; nhà quản lý; hệ thống kênh tưới; lắp đặt thiết bị) (trừ hệ thống điện)); Hồ Suối Lớn (Toàn bộ hồ Suối Lớn; nhà quản lý; kênh chuyển nước; hệ thống kênh tưới; lắp đặt thiết bị) (trừ hệ thống điện))",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
         "tu van",
         "giam sat thi cong"
       ]
