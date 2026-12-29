@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-29T06:03:13.913Z",
+  "rescuedAt": "2026-12-29T08:56:32.387Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 75,
+      "count": 76,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 234,
+      "count": 237,
       "error": ""
     },
     {
@@ -66,19 +66,19 @@
     {
       "name": "Địa danh Chư Păh",
       "success": true,
-      "count": 3,
+      "count": 5,
       "error": ""
     },
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 8,
+      "count": 4,
       "error": ""
     },
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
@@ -126,7 +126,7 @@
     {
       "name": "Địa danh Ia Pa",
       "success": true,
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -138,7 +138,7 @@
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 8,
+      "count": 10,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 46,
+      "count": 49,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 53,
+      "count": 52,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 46,
+      "count": 45,
       "error": ""
     },
     {
@@ -281,23 +281,23 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 630,
+  "candidateCount": 631,
   "acceptedCount": 31,
-  "rejectedCount": 599,
+  "rejectedCount": 600,
   "rejectedReasons": {
-    "excluded:xay dung": 210,
+    "excluded:xay dung": 208,
     "insufficient-medical-context": 194,
-    "excluded:tu van": 99,
+    "excluded:tu van": 101,
     "excluded:xay lap": 33,
-    "excluded:sua chua": 19,
-    "excluded:cai tao": 13,
+    "excluded:sua chua": 18,
+    "excluded:cai tao": 14,
     "excluded:may tinh": 4,
     "excluded:bao hiem": 4,
     "excluded:trang phuc": 3,
+    "excluded:cong nghe thong tin": 3,
     "excluded:phan bon": 3,
     "excluded:bao ve": 3,
     "excluded:bao tri": 2,
-    "excluded:cong nghe thong tin": 2,
     "excluded:giam sat thi cong": 2,
     "excluded:rac thai": 2,
     "excluded:tham dinh": 1,
@@ -767,6 +767,29 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600649112",
+      "name": "Mua sắm xe ô tô phục vụ công tác chung",
+      "investor": "VĂN PHÒNG HĐND-UBND XÃ CHƯ PĂH",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600648033",
+      "name": "27.14.HH Cung cấp dầu máy biến áp",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
       "notifyNo": "IB2600647569",
       "name": "Thi công xây dựng",
       "investor": "PHÒNG KINH TẾ XÃ TUY PHƯỚC",
@@ -1196,26 +1219,6 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600640806",
-      "name": "Cung cấp các thanh bạc vành điều chỉnh",
-      "investor": "CÔNG TY PHÁT TRIỂN THỦY ĐIỆN SÊ SAN - CHI NHÁNH TẬP ĐOÀN ĐIỆN LỰC VIỆT NAM",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600640366",
-      "name": "Thi công Trang trí phục vụ Tết Nguyên đán Đinh Mùi năm 2027 tại đô thị Quy Nhơn và Pleiku",
-      "investor": "Ban Quản lý dịch vụ công Quy Nhơn",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
