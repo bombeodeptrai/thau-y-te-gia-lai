@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-28T23:46:20.548Z",
+  "auditedAt": "2026-12-29T02:59:11.244Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 602,
+      "count": 603,
       "error": ""
     },
     {
@@ -194,13 +194,13 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 46,
+      "count": 47,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 68,
+      "count": 90,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 22,
+      "count": 24,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1370,
+  "candidateCount": 1396,
   "acceptedCount": 41,
-  "rejectedCount": 1329,
+  "rejectedCount": 1355,
   "rejectedReasons": {
-    "excluded:xay dung": 502,
-    "insufficient-medical-context": 372,
-    "excluded:tu van": 264,
+    "excluded:xay dung": 519,
+    "insufficient-medical-context": 373,
+    "excluded:tu van": 272,
     "excluded:sua chua": 51,
     "excluded:xay lap": 50,
     "excluded:cai tao": 25,
@@ -925,6 +925,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600246927",
+      "name": "Tư vấn lập đề cương và dự toán chi phí lập báo cáo đánh giá tác động môi trường",
+      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
       "notifyNo": "DC2600241902",
       "name": "Tư vấn thẩm tra thiết kế bản vẽ thi công - dự toán",
       "investor": "Trung tâm Phát triển Quỹ đất tỉnh Gia Lai",
@@ -1370,17 +1381,6 @@
         "xay dung",
         "tu van",
         "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "DC2600241343",
-      "name": "Thẩm định giá bán đấu giá tài sản từ khai thác lâm sản tại rừng trước khi khai thác (bán cây đứng) để thực hiện dự án Hồ chứa nước Suối Lớn - Suối Chiếp, huyện Vân Canh",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tham dinh",
-      "matched": [
-        "tham dinh"
       ]
     }
   ],
