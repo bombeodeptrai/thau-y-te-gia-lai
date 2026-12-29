@@ -1,6 +1,50 @@
 {
   "tenders": [
     {
+      "id": "DC2600246072",
+      "notifyId": "DC2600246072",
+      "bidId": "3ccd07be-8e02-4e34-91a3-c20a9429a3b4",
+      "bidOpenId": "",
+      "inputResultId": "053f9e21-8329-4fa3-bc75-0bd4077db346",
+      "bidForm": "CDTRG",
+      "processApply": "LDT",
+      "stepCode": "notify-contractor-step-4-kqlcnt",
+      "notifyNo": "DC2600246072",
+      "name": "Mua que test ma tuý phục vụ công tác",
+      "regionSlug": "gia-lai",
+      "region": "Gia Lai",
+      "provinceCodes": [
+        "52",
+        "64"
+      ],
+      "investor": "Công an tỉnh Gia Lai",
+      "location": "Gia Lai",
+      "closeDate": "2026-12-29T16:47:16.848",
+      "publicDate": "2026-12-29T16:47:14",
+      "price": 971555000,
+      "category": "Vật tư & hóa chất",
+      "status": "awarded",
+      "sourceStatus": "IS_PUBLISH",
+      "statusForNotify": "CNTTT",
+      "bidderCount": 0,
+      "sourceBidderCount": 0,
+      "sourceUrl": "https://muasamcong.mof.gov.vn/web/guest/home",
+      "winnerNames": [
+        "CÔNG TY TNHH THIẾT BỊ KHOA HỌC VÀ CÔNG NGHỆ HTD"
+      ],
+      "winningPrice": 971555000,
+      "decisionDate": "2026-12-29T23:59:59",
+      "resultPublishedDate": "2026-12-29T16:47:14",
+      "hasResult": true,
+      "participantNames": [],
+      "loserNames": [],
+      "loserDetails": [],
+      "winningModels": [],
+      "losingModels": [],
+      "losingModelDisclosure": "",
+      "sourceStage": "official-public-search"
+    },
+    {
       "id": "fac163a2-5269-49a5-bac1-760b8cfef529",
       "notifyId": "fac163a2-5269-49a5-bac1-760b8cfef529",
       "bidId": "66bfbd2e-91b0-4180-9607-c86b47bc7c2b",
@@ -665521,9 +665565,9 @@
       "losingModelDisclosure": "Nguồn công khai chưa công bố"
     }
   ],
-  "fetchedAt": "2026-12-29T08:56:32.387Z",
+  "fetchedAt": "2026-12-29T10:05:10.317Z",
   "source": "muasamcong-public-api-central-region",
-  "detailTenderCount": 6303,
+  "detailTenderCount": 6304,
   "regions": [
     {
       "slug": "thanh-hoa",
@@ -665640,12 +665684,12 @@
         "52",
         "64"
       ],
-      "tenderCount": 1208,
+      "tenderCount": 1209,
       "bidderCount": 28006,
       "equipmentCount": 26508,
-      "detailTenderCount": 1155,
+      "detailTenderCount": 1156,
       "coverageDays": 1095,
-      "fetchedAt": "2026-12-29T08:56:32.387Z",
+      "fetchedAt": "2026-12-29T10:05:10.317Z",
       "initialized": true,
       "source": "regional-scan"
     },
@@ -665704,6 +665748,6 @@
     "strategy": "merged-current-central-region-provinces",
     "configuredRegionCount": 11,
     "initializedRegionCount": 11,
-    "scannedTenderCount": 6344
+    "scannedTenderCount": 6345
   }
 }
