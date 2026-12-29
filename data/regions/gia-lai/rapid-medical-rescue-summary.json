@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-29T10:36:16.971Z",
+  "rescuedAt": "2026-12-29T11:04:05.456Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,25 +12,25 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 78,
+      "count": 77,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 232,
+      "count": 230,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 50,
+      "count": 49,
       "error": ""
     },
     {
@@ -281,12 +281,12 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 614,
-  "acceptedCount": 18,
-  "rejectedCount": 596,
+  "candidateCount": 613,
+  "acceptedCount": 19,
+  "rejectedCount": 594,
   "rejectedReasons": {
     "excluded:xay dung": 204,
-    "insufficient-medical-context": 194,
+    "insufficient-medical-context": 192,
     "excluded:tu van": 99,
     "excluded:xay lap": 33,
     "excluded:sua chua": 18,
@@ -553,6 +553,17 @@
       "notifyNo": "DC2600221340",
       "name": "Khám sức khỏe cho sinh viên năm học 2026-2027",
       "investor": "Trường Cao đẳng Y tế Gia Lai",
+      "accepted": true,
+      "score": 100,
+      "reason": "explicit-medical-title",
+      "matched": [
+        "kham suc khoe"
+      ]
+    },
+    {
+      "notifyNo": "DC2600248926",
+      "name": "Khám sức khoẻ Người cao tuổi thuộc diện đặc biệt năm 2026.",
+      "investor": "Phòng Văn hóa- Xã hội phường Bình Định",
       "accepted": true,
       "score": 100,
       "reason": "explicit-medical-title",
@@ -1033,7 +1044,7 @@
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
   "beforeCount": 1209,
-  "afterCount": 1209,
-  "newCount": 0,
+  "afterCount": 1210,
+  "newCount": 1,
   "filterStrategy": "unified-medical-scope-v28"
 }
