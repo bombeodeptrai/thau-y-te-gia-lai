@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-29T07:46:46.248Z",
+  "rescuedAt": "2026-12-29T12:33:44.908Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,25 +12,25 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 286,
+      "count": 292,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 609,
+      "count": 617,
       "error": ""
     },
     {
       "name": "Địa danh Bình Định",
       "success": true,
-      "count": 25,
+      "count": 26,
       "error": ""
     },
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 26,
+      "count": 28,
       "error": ""
     },
     {
@@ -66,7 +66,7 @@
     {
       "name": "Địa danh Chư Păh",
       "success": true,
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -138,7 +138,7 @@
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 10,
+      "count": 12,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 109,
+      "count": 115,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 105,
+      "count": 106,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 114,
+      "count": 116,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 79,
+      "count": 80,
       "error": ""
     },
     {
@@ -281,21 +281,21 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1476,
-  "acceptedCount": 53,
-  "rejectedCount": 1423,
+  "candidateCount": 1501,
+  "acceptedCount": 55,
+  "rejectedCount": 1446,
   "rejectedReasons": {
-    "excluded:xay dung": 539,
-    "insufficient-medical-context": 402,
-    "excluded:tu van": 278,
+    "excluded:xay dung": 542,
+    "insufficient-medical-context": 415,
+    "excluded:tu van": 280,
     "excluded:xay lap": 53,
     "excluded:sua chua": 53,
-    "excluded:cai tao": 26,
+    "excluded:cai tao": 27,
     "excluded:bao hiem": 12,
+    "excluded:cong nghe thong tin": 8,
     "excluded:may tinh": 7,
-    "excluded:cong nghe thong tin": 7,
+    "excluded:bao ve": 7,
     "excluded:trang phuc": 5,
-    "excluded:bao ve": 5,
     "excluded:van phong pham": 4,
     "excluded:bao tri": 3,
     "excluded:phan bon": 3,
@@ -303,12 +303,12 @@
     "excluded:giam sat thi cong": 3,
     "excluded:cay xanh": 3,
     "excluded:ve sinh cong nghiep": 2,
+    "excluded:may in": 2,
     "excluded:waste-operations": 2,
     "excluded:thuc pham": 2,
     "excluded:rac thai": 2,
     "excluded:bao duong": 2,
     "excluded:suat an": 1,
-    "excluded:may in": 1,
     "excluded:thiet bi tuong lua": 1,
     "excluded:cap dien": 1,
     "excluded:tham tra bao cao kinh te": 1,
@@ -948,6 +948,63 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600649708",
+      "name": "Mua xe ô tô 07 chỗ phục vụ hoạt động sản xuất kinh doanh của Chi nhánh Công ty - Nhà máy thủy điện Ry Ninh II",
+      "investor": "CÔNG TY CỔ PHẦN THUỶ ĐIỆN CẦN ĐƠN",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600648445",
+      "name": "Mua Báo Đại biểu Nhân dân năm 2027",
+      "investor": "Văn phòng Đoàn ĐBQH và HĐND tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua"
+      ]
+    },
+    {
+      "notifyNo": "IB2600634726",
+      "name": "Thuê phần mềm quản lý bệnh viện, phần mềm quản lý bệnh án điện tử, phần mềm quản lý chẩn đoán hình ảnh cho Bệnh viện Tâm thần Quy Nhơn",
+      "investor": "Bệnh viện Tâm thần Quy Nhơn",
+      "accepted": false,
+      "score": 90,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "benh vien",
+        "chan doan"
+      ]
+    },
+    {
+      "notifyNo": "IB2600648742",
+      "name": "Toàn bộ khối lượng xây dựng công trình",
+      "investor": "Ban Quản lý phường An Nhơn Bắc",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600649112",
+      "name": "Mua sắm xe ô tô phục vụ công tác chung",
+      "investor": "VĂN PHÒNG HĐND-UBND XÃ CHƯ PĂH",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "IB2600648033",
       "name": "27.14.HH Cung cấp dầu máy biến áp",
       "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
@@ -1342,69 +1399,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600619141",
-      "name": "Thuê dịch vụ sử dụng phần mềm quản lý bệnh viện, phần mềm quản lý bệnh án điện tử, phần mềm quản lý chẩn đoán hình ảnh",
-      "investor": "Trung tâm Y tế Tây Sơn",
-      "accepted": false,
-      "score": 90,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "trung tam y te",
-        "chan doan"
-      ]
-    },
-    {
-      "notifyNo": "IB2600639259",
-      "name": "Mua sắm thiết bị và nâng cấp, bổ sung tính năng phần mềm, website",
-      "investor": "Sở Nội vụ tỉnh Gia Lai",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600635895",
-      "name": "Gói thầu thi công xây dựng công trình",
-      "investor": "Ban Quản lý dự án Đầu tư xây dựng và Phát triển quỹ đất phường Quy Nhơn Tây",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600635240",
-      "name": "Toàn bộ khối lượng xây dựng công trình công trình: San lấp mặt bằng và tuyến đường vào Nghĩa trang nhân dân xã Phù Mỹ",
-      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600640806",
-      "name": "Cung cấp các thanh bạc vành điều chỉnh",
-      "investor": "CÔNG TY PHÁT TRIỂN THỦY ĐIỆN SÊ SAN - CHI NHÁNH TẬP ĐOÀN ĐIỆN LỰC VIỆT NAM",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1208,
-  "afterCount": 1208,
+  "beforeCount": 1210,
+  "afterCount": 1210,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
