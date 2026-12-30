@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-30T06:24:48.934Z",
+  "rescuedAt": "2026-12-30T11:02:19.128Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 297,
+      "count": 302,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 617,
+      "count": 628,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 27,
+      "count": 26,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 15,
+      "count": 17,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 24,
+      "count": 25,
       "error": ""
     },
     {
@@ -150,7 +150,7 @@
     {
       "name": "Địa danh Mang Yang",
       "success": true,
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 106,
+      "count": 103,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 119,
+      "count": 125,
       "error": ""
     },
     {
@@ -198,43 +198,43 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 37,
+      "count": 38,
       "error": ""
     },
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 46,
+      "count": 44,
       "error": ""
     },
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 90,
+      "count": 91,
       "error": ""
     },
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 77,
+      "count": 75,
       "error": ""
     },
     {
       "name": "Địa danh Vân Canh",
       "success": true,
-      "count": 7,
+      "count": 9,
       "error": ""
     },
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 15,
+      "count": 20,
       "error": ""
     },
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 26,
+      "count": 28,
       "error": ""
     },
     {
@@ -276,22 +276,22 @@
     {
       "name": "Địa danh Bệnh viện Sản Nhi tỉnh Gia Lai",
       "success": true,
-      "count": 4,
+      "count": 2,
       "error": ""
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1524,
+  "candidateCount": 1542,
   "acceptedCount": 56,
-  "rejectedCount": 1468,
+  "rejectedCount": 1486,
   "rejectedReasons": {
-    "excluded:xay dung": 545,
-    "insufficient-medical-context": 423,
-    "excluded:tu van": 290,
-    "excluded:sua chua": 55,
+    "excluded:xay dung": 560,
+    "insufficient-medical-context": 421,
+    "excluded:tu van": 289,
+    "excluded:sua chua": 57,
     "excluded:xay lap": 53,
     "excluded:cai tao": 26,
-    "excluded:bao hiem": 12,
+    "excluded:bao hiem": 13,
     "excluded:may tinh": 7,
     "excluded:cong nghe thong tin": 7,
     "excluded:bao ve": 7,
@@ -300,22 +300,57 @@
     "excluded:van phong pham": 4,
     "excluded:bao tri": 3,
     "excluded:phan bon": 3,
+    "excluded:suat an": 3,
+    "excluded:may in": 3,
     "excluded:giam sat thi cong": 3,
-    "excluded:cay xanh": 3,
     "excluded:ve sinh cong nghiep": 2,
-    "excluded:may in": 2,
+    "excluded:thiet bi tuong lua": 2,
     "excluded:waste-operations": 2,
     "excluded:thuc pham": 2,
+    "excluded:cay xanh": 2,
     "excluded:rac thai": 2,
     "excluded:bao duong": 2,
-    "excluded:suat an": 1,
-    "excluded:thiet bi tuong lua": 1,
     "excluded:cap dien": 1,
     "excluded:tham tra bao cao kinh te": 1,
     "excluded:kiem dinh": 1,
     "excluded:chat thai": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600646248",
+      "name": "Mua sắm một số mặt hàng Vật tư y tế (07 mặt hàng)",
+      "investor": "Bệnh viện Đa khoa Gia Lai",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "benh vien",
+        "da khoa",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600650641",
+      "name": "Mua sắm Vật tư tiêu hao, hóa chất (14 mặt hàng) không có nhà thầu tham dự của gói thầu Mua sắm vật tư y tế, hóa chất, sinh phẩm năm 2026-2027 của Bệnh viện Đa khoa Gia Lai (Đợt 3).",
+      "investor": "Bệnh viện Đa khoa Gia Lai",
+      "accepted": true,
+      "score": 285,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle+medical-laboratory-supply-bundle+medical-context-supply",
+      "matched": [
+        "vat tu y te",
+        "benh vien",
+        "da khoa",
+        "vat tu tieu hao",
+        "hoa chat",
+        "sinh pham",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600647522",
       "name": "Gói thầu số 2: Mua sắm hóa chất y tế, sinh phẩm chẩn đoán in vitro năm 2027-2028 (24 tháng)",
@@ -918,37 +953,53 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600624918",
-      "name": "Mua sắm vật tư y tế, công cụ, dụng cụ",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "trung tam y te",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600625529",
-      "name": "Mua thuốc bổ trợ, thuốc tân dược luân lưu cơ số sẵn sàng chiến đấu",
-      "investor": "Quân đoàn 34",
-      "accepted": true,
-      "score": 100,
-      "reason": "explicit-medical-title",
-      "matched": [
-        "thuoc bo",
-        "thuoc",
-        "mua"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600646531",
+      "name": "Toàn bộ khối lượng xây dựng công trình",
+      "investor": "Ban quản lý xã Bình Khê",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600648521",
+      "name": "Thuê đơn vị phun thuốc phòng, trị bệnh phấn trắng khu vực Mang Yang năm 2027",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "thuoc"
+      ]
+    },
+    {
+      "notifyNo": "IB2600648099",
+      "name": "Thuê đơn vị phun thuốc phòng, trị bệnh phấn trắng khu vực Chư Sê năm 2027",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "thuoc"
+      ]
+    },
+    {
+      "notifyNo": "IB2600649806",
+      "name": "27.04.HH Cung cấp keo bọt nở, keo silicon các loại",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
     {
       "notifyNo": "IB2600650192",
       "name": "Cung cấp và lắp đặt thiết bị thuộc nhiệm vụ: Mua sắm thiết bị cho các phòng học nhà A,M và Ký túc xá 2 tầng Phân hiệu Gia Lai Trường Đại học Sư phạm Thành phố Hồ Chí Minh.",
@@ -1359,54 +1410,12 @@
       "matched": [
         "xay dung"
       ]
-    },
-    {
-      "notifyNo": "IB2600637028",
-      "name": "Tư vấn khảo sát, lập Báo cáo nghiên cứu khả thi và cắm cọc giải phóng mặt bằng",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641856",
-      "name": "Toàn bộ khối lượng xây dựng công trình.Dự án: Trường THPT Lê Lợi, hạng mục: Khối nhà học, hành chính quản trị 4 tầng; các hạng mục phụ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641761",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT Số 2 Phan Bội Châu, hạng mục: Xây mới nhà học 04 tầng, 18 phòng học, 03 phòng học bộ môn; các hạng mục phụ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641926",
-      "name": "Gói thầu số 01: Tổ chức Chương trình nghệ thuật Countdown chào đón năm mới 2027 tại Quảng trường Nguyễn Tất Thành, phường Quy Nhơn",
-      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1211,
-  "afterCount": 1211,
+  "beforeCount": 1213,
+  "afterCount": 1213,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
