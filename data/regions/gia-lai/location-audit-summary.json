@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-30T11:01:12.825Z",
+  "auditedAt": "2026-12-30T15:46:38.738Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 628,
+      "count": 629,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 103,
+      "count": 101,
       "error": ""
     },
     {
@@ -194,13 +194,13 @@
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 44,
+      "count": 45,
       "error": ""
     },
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 91,
+      "count": 92,
       "error": ""
     },
     {
@@ -271,18 +271,18 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1477,
-  "acceptedCount": 45,
+  "candidateCount": 1478,
+  "acceptedCount": 46,
   "rejectedCount": 1432,
   "rejectedReasons": {
-    "excluded:xay dung": 542,
-    "insufficient-medical-context": 396,
-    "excluded:tu van": 288,
+    "excluded:xay dung": 543,
+    "insufficient-medical-context": 398,
+    "excluded:tu van": 284,
     "excluded:sua chua": 56,
     "excluded:xay lap": 51,
     "excluded:cai tao": 26,
     "excluded:bao hiem": 12,
-    "excluded:may tinh": 7,
+    "excluded:may tinh": 8,
     "excluded:bao ve": 5,
     "excluded:cong nghe thong tin": 5,
     "excluded:trang phuc": 5,
@@ -853,6 +853,20 @@
       ]
     },
     {
+      "notifyNo": "IB2600650210",
+      "name": "Mua sắm Máy lọc nước RO cho phòng xét nghiệm",
+      "investor": "Trung tâm Y tế Phù Cát",
+      "accepted": true,
+      "score": 100,
+      "reason": "medical-investor+laboratory-analyzer-context",
+      "matched": [
+        "trung tam y te",
+        "xet nghiem",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "IB2600646305",
       "name": "Gói thầu số 2: mua sắm vật tư, hóa chất xét nghiệm và sinh phẩm chẩn đoán invitro",
       "investor": "Trung tâm Y tế Phù Cát",
@@ -900,24 +914,21 @@
         "trung tam y te",
         "vat tu"
       ]
-    },
-    {
-      "notifyNo": "IB2600638306",
-      "name": "Cung cấp dịch vụ sửa chữa máy siêu âm chẩn đoán màu Logiq P7",
-      "investor": "Trung tâm Y tế Vân Canh",
-      "accepted": true,
-      "score": 280,
-      "reason": "explicit-medical-title+medical-equipment-service+medical-investor+laboratory-analyzer-context",
-      "matched": [
-        "may sieu am",
-        "trung tam y te",
-        "sua chua",
-        "chan doan",
-        "cung cap"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600650853",
+      "name": "Gói thầu số 02: Mua sắm mới 01 xe ô tô 7 chỗ, 2 cầu phục vụ công tác chung của Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
+      "investor": "Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "DC2600251617",
       "name": "Gói thầu số 01: Tư vấn lập EHSMT và đánh giá E-HSDT gói thầu Mua sắm mới 01 xe ô tô 7 chỗ, 2 cầu phục vụ công tác chung của Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
@@ -1359,21 +1370,12 @@
       "matched": [
         "tu van"
       ]
-    },
-    {
-      "notifyNo": "DC2600243539",
-      "name": "Kiểm toán báo cáo tài chính năm 2026",
-      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN KHAI THÁC CÔNG TRÌNH THỦY LỢI GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1213,
-  "afterCount": 1213,
+  "beforeCount": 1214,
+  "afterCount": 1214,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
