@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-30T03:01:30.116Z",
+  "rescuedAt": "2026-12-30T03:34:23.185Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,7 +12,7 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 72,
+      "count": 70,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 6,
+      "count": 4,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 43,
+      "count": 40,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 54,
+      "count": 55,
       "error": ""
     },
     {
@@ -204,7 +204,7 @@
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 18,
+      "count": 16,
       "error": ""
     },
     {
@@ -281,21 +281,20 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 649,
+  "candidateCount": 643,
   "acceptedCount": 30,
-  "rejectedCount": 619,
+  "rejectedCount": 613,
   "rejectedReasons": {
     "excluded:xay dung": 206,
     "insufficient-medical-context": 201,
     "excluded:tu van": 112,
-    "excluded:xay lap": 33,
+    "excluded:xay lap": 29,
     "excluded:sua chua": 20,
     "excluded:cai tao": 13,
     "excluded:bao ve": 5,
     "excluded:may tinh": 4,
     "excluded:trang phuc": 3,
     "excluded:cong nghe thong tin": 3,
-    "excluded:phan bon": 3,
     "excluded:bao hiem": 3,
     "excluded:bao tri": 2,
     "excluded:giam sat thi cong": 2,
@@ -305,6 +304,7 @@
     "excluded:tham tra bao cao kinh te": 1,
     "excluded:van phong pham": 1,
     "excluded:cay xanh": 1,
+    "excluded:phan bon": 1,
     "excluded:bao duong": 1,
     "excluded:may in": 1
   },
