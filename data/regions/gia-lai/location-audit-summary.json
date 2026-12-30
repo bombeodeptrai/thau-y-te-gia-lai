@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-29T22:16:25.313Z",
+  "auditedAt": "2026-12-30T03:01:09.227Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 624,
+      "count": 621,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 26,
+      "count": 30,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
@@ -128,7 +128,7 @@
     {
       "term": "Kông Chro",
       "success": true,
-      "count": 12,
+      "count": 22,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 116,
+      "count": 118,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 80,
+      "count": 78,
       "error": ""
     },
     {
@@ -271,14 +271,14 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1446,
-  "acceptedCount": 43,
-  "rejectedCount": 1403,
+  "candidateCount": 1458,
+  "acceptedCount": 42,
+  "rejectedCount": 1416,
   "rejectedReasons": {
-    "excluded:xay dung": 527,
-    "insufficient-medical-context": 398,
-    "excluded:tu van": 280,
-    "excluded:sua chua": 52,
+    "excluded:xay dung": 530,
+    "insufficient-medical-context": 395,
+    "excluded:tu van": 292,
+    "excluded:sua chua": 53,
     "excluded:xay lap": 51,
     "excluded:cai tao": 27,
     "excluded:bao hiem": 11,
@@ -920,6 +920,30 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600249651",
+      "name": "Gói thầu TV-16: Tư vấn kiểm toán",
+      "investor": "Ban chỉ huy bộ đội biên phòng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600243287",
+      "name": "Gói thầu TV-15: Tư vấn giám sát thi công xây dựng",
+      "investor": "Ban chỉ huy bộ đội biên phòng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "giam sat thi cong"
+      ]
+    },
+    {
       "notifyNo": "DC2600246806",
       "name": "Cung cấp, lắp đặt hệ thống camera giám sát tại Nghĩa trang liệt sĩ Quy Nhơn, tỉnh Gia Lai năm 2026",
       "investor": "Sở Nội vụ tỉnh Gia Lai",
@@ -1326,27 +1350,6 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "DC2600228529",
-      "name": "Kiểm toán độc lập công trình",
-      "investor": "Viện kiểm sát nhân dân tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600228490",
-      "name": "Kiểm toán độc lập công trình: Trụ sở Viện kiểm sát nhân dân khu vực 8 tỉnh Gia Lai. Hạng mục: Sửa chữa nhà làm việc, nhà công vụ, nhà bảo vệ và tường rào, cổng ngõ phía trước",
-      "investor": "Viện kiểm sát nhân dân tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua",
-        "bao ve"
-      ]
     }
   ],
   "removedManualCount": 0,
