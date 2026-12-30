@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-30T03:01:09.227Z",
+  "auditedAt": "2026-12-30T06:24:12.104Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 621,
+      "count": 617,
       "error": ""
     },
     {
@@ -20,7 +20,7 @@
     {
       "term": "Pleiku",
       "success": true,
-      "count": 28,
+      "count": 27,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 21,
+      "count": 22,
       "error": ""
     },
     {
@@ -122,7 +122,7 @@
     {
       "term": "Kbang",
       "success": true,
-      "count": 7,
+      "count": 5,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 116,
+      "count": 118,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 118,
+      "count": 119,
       "error": ""
     },
     {
@@ -188,13 +188,13 @@
     {
       "term": "Tuy Phước",
       "success": true,
-      "count": 36,
+      "count": 37,
       "error": ""
     },
     {
       "term": "Phù Cát",
       "success": true,
-      "count": 47,
+      "count": 46,
       "error": ""
     },
     {
@@ -206,19 +206,19 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 78,
+      "count": 77,
       "error": ""
     },
     {
       "term": "Vân Canh",
       "success": true,
-      "count": 8,
+      "count": 7,
       "error": ""
     },
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 16,
+      "count": 15,
       "error": ""
     },
     {
@@ -230,7 +230,7 @@
     {
       "term": "Hoài Ân",
       "success": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
@@ -271,23 +271,23 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1458,
-  "acceptedCount": 42,
-  "rejectedCount": 1416,
+  "candidateCount": 1457,
+  "acceptedCount": 44,
+  "rejectedCount": 1413,
   "rejectedReasons": {
-    "excluded:xay dung": 530,
-    "insufficient-medical-context": 395,
-    "excluded:tu van": 292,
-    "excluded:sua chua": 53,
+    "excluded:xay dung": 528,
+    "insufficient-medical-context": 396,
+    "excluded:tu van": 289,
+    "excluded:sua chua": 54,
     "excluded:xay lap": 51,
-    "excluded:cai tao": 27,
+    "excluded:cai tao": 26,
     "excluded:bao hiem": 11,
     "excluded:may tinh": 7,
     "excluded:bao ve": 5,
     "excluded:cong nghe thong tin": 5,
     "excluded:trang phuc": 5,
+    "excluded:tham dinh": 4,
     "excluded:van phong pham": 4,
-    "excluded:tham dinh": 3,
     "excluded:giam sat thi cong": 3,
     "excluded:cay xanh": 3,
     "excluded:phan bon": 3,
@@ -674,6 +674,41 @@
       ]
     },
     {
+      "notifyNo": "IB2600647522",
+      "name": "Gói thầu số 2: Mua sắm hóa chất y tế, sinh phẩm chẩn đoán in vitro năm 2027-2028 (24 tháng)",
+      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "hoa chat y te",
+        "sinh pham chan doan",
+        "chan doan in vitro",
+        "benh vien",
+        "hoa chat",
+        "sinh pham",
+        "chan doan",
+        "in vitro",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600647508",
+      "name": "Gói thầu số 1: Mua sắm vật tư y tế, công cụ dụng cụ năm 2027-2028 (24 tháng)",
+      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "benh vien",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
       "notifyNo": "IB2600647510",
       "name": "Mua sắm thuốc Generic phục vụ công tác khám, chữa bệnh của Trung tâm Y tế Quy Nhơn năm 2026-2027 (Đợt 2, đấu thầu lại)",
       "investor": "Trung tâm Y tế Quy Nhơn",
@@ -886,39 +921,33 @@
         "kham benh",
         "chua benh"
       ]
-    },
-    {
-      "notifyNo": "IB2600635857",
-      "name": "Thuê dịch vụ di dời và lắp đặt thiết bị y tế tại Trung tâm Y tế Vĩnh Thạnh",
-      "investor": "TRUNG TÂM Y TẾ VĨNH THẠNH",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "thiet bi y te",
-        "trung tam y te"
-      ]
-    },
-    {
-      "notifyNo": "IB2600633984",
-      "name": "Mua sắm hóa chất y tế, sinh phẩm để phục vụ công tác khám bệnh, chữa bệnh của Trung tâm Y tế Vĩnh Thạnh năm 2027 - 2028",
-      "investor": "TRUNG TÂM Y TẾ VĨNH THẠNH",
-      "accepted": true,
-      "score": 245,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "hoa chat y te",
-        "trung tam y te",
-        "hoa chat",
-        "sinh pham",
-        "mua",
-        "mua sam",
-        "kham benh",
-        "chua benh"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600650192",
+      "name": "Cung cấp và lắp đặt thiết bị thuộc nhiệm vụ: Mua sắm thiết bị cho các phòng học nhà A,M và Ký túc xá 2 tầng Phân hiệu Gia Lai Trường Đại học Sư phạm Thành phố Hồ Chí Minh.",
+      "investor": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam",
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "DC2600232713",
+      "name": "Thẩm định giá thiết bị Nhiệm vụ: Mua sắm thiết bị thí nghiệm Lý, Hóa, Sinh cho ngành Sư phạm Khoa học tự nhiên - Phân hiệu Gia Lai",
+      "investor": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tham dinh",
+      "matched": [
+        "tham dinh"
+      ]
+    },
     {
       "notifyNo": "DC2600249651",
       "name": "Gói thầu TV-16: Tư vấn kiểm toán",
@@ -1332,30 +1361,12 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "DC2600228542",
-      "name": "Kiểm toán độc lập",
-      "investor": "Viện kiểm sát nhân dân tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600228537",
-      "name": "Kiểm toán độc lập công trình",
-      "investor": "Viện kiểm sát nhân dân tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1210,
-  "afterCount": 1210,
+  "beforeCount": 1211,
+  "afterCount": 1211,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

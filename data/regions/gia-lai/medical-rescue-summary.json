@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-30T03:01:55.758Z",
+  "rescuedAt": "2026-12-30T06:24:48.934Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 293,
+      "count": 297,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 621,
+      "count": 617,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 28,
+      "count": 27,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 21,
+      "count": 22,
       "error": ""
     },
     {
@@ -132,7 +132,7 @@
     {
       "name": "Địa danh Kbang",
       "success": true,
-      "count": 7,
+      "count": 5,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 116,
+      "count": 118,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 118,
+      "count": 119,
       "error": ""
     },
     {
@@ -198,13 +198,13 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 36,
+      "count": 37,
       "error": ""
     },
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 47,
+      "count": 46,
       "error": ""
     },
     {
@@ -216,19 +216,19 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 78,
+      "count": 77,
       "error": ""
     },
     {
       "name": "Địa danh Vân Canh",
       "success": true,
-      "count": 8,
+      "count": 7,
       "error": ""
     },
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 16,
+      "count": 15,
       "error": ""
     },
     {
@@ -240,7 +240,7 @@
     {
       "name": "Địa danh Hoài Ân",
       "success": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
@@ -281,25 +281,25 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1526,
-  "acceptedCount": 54,
-  "rejectedCount": 1472,
+  "candidateCount": 1524,
+  "acceptedCount": 56,
+  "rejectedCount": 1468,
   "rejectedReasons": {
-    "excluded:xay dung": 548,
-    "insufficient-medical-context": 422,
-    "excluded:tu van": 293,
-    "excluded:sua chua": 54,
+    "excluded:xay dung": 545,
+    "insufficient-medical-context": 423,
+    "excluded:tu van": 290,
+    "excluded:sua chua": 55,
     "excluded:xay lap": 53,
-    "excluded:cai tao": 27,
+    "excluded:cai tao": 26,
     "excluded:bao hiem": 12,
     "excluded:may tinh": 7,
     "excluded:cong nghe thong tin": 7,
     "excluded:bao ve": 7,
     "excluded:trang phuc": 5,
+    "excluded:tham dinh": 4,
     "excluded:van phong pham": 4,
     "excluded:bao tri": 3,
     "excluded:phan bon": 3,
-    "excluded:tham dinh": 3,
     "excluded:giam sat thi cong": 3,
     "excluded:cay xanh": 3,
     "excluded:ve sinh cong nghiep": 2,
@@ -316,6 +316,41 @@
     "excluded:chat thai": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600647522",
+      "name": "Gói thầu số 2: Mua sắm hóa chất y tế, sinh phẩm chẩn đoán in vitro năm 2027-2028 (24 tháng)",
+      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "hoa chat y te",
+        "sinh pham chan doan",
+        "chan doan in vitro",
+        "benh vien",
+        "hoa chat",
+        "sinh pham",
+        "chan doan",
+        "in vitro",
+        "mua",
+        "mua sam"
+      ]
+    },
+    {
+      "notifyNo": "IB2600647508",
+      "name": "Gói thầu số 1: Mua sắm vật tư y tế, công cụ dụng cụ năm 2027-2028 (24 tháng)",
+      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "vat tu y te",
+        "benh vien",
+        "vat tu",
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600646305",
       "name": "Gói thầu số 2: mua sắm vật tư, hóa chất xét nghiệm và sinh phẩm chẩn đoán invitro",
@@ -911,42 +946,44 @@
         "thuoc",
         "mua"
       ]
-    },
-    {
-      "notifyNo": "IB2600620331",
-      "name": "Gói thầu số 2: Mua sắm hóa chất y tế và sinh phẩm chẩn đoán invitro",
-      "investor": "Trung tâm Y tế Tuy Phước",
-      "accepted": true,
-      "score": 280,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "hoa chat y te",
-        "sinh pham chan doan",
-        "trung tam y te",
-        "hoa chat",
-        "sinh pham",
-        "chan doan",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600618979",
-      "name": "Gói thầu số 1: Mua sắm vật tư y tế, công cụ và dụng cụ",
-      "investor": "Trung tâm Y tế Tuy Phước",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "trung tam y te",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600650192",
+      "name": "Cung cấp và lắp đặt thiết bị thuộc nhiệm vụ: Mua sắm thiết bị cho các phòng học nhà A,M và Ký túc xá 2 tầng Phân hiệu Gia Lai Trường Đại học Sư phạm Thành phố Hồ Chí Minh.",
+      "investor": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam",
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600638494",
+      "name": "Xây dựng",
+      "investor": "Ban quản lý xã Tuy Phước Đông",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600650102",
+      "name": "Phun thuốc phòng trị bệnh phấn trắng cho vườn cây cao su",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ PRÔNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "thuoc"
+      ]
+    },
     {
       "notifyNo": "IB2600646603",
       "name": "Mua sắm vật tư che mưa và vật tư trang bị vườn cạo úp năm 2027 (gói số 1)",
@@ -1364,47 +1401,12 @@
       "score": 0,
       "reason": "insufficient-medical-context",
       "matched": []
-    },
-    {
-      "notifyNo": "IB2600632289",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường Trung học phổ thông chuyên Lê Quý Đôn, hạng mục: sửa chữa dãy nhà học A, B, D, E; nhà đa năng;nhà xe giáo viên.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600635784",
-      "name": "Thuê phần mềm Quản lý Bệnh viện (HIS), phần mềm Quản lý Bệnh án Điện tử (EMR), phần mềm Quản lý chẩn đoán hình ảnh (PACS)",
-      "investor": "Trung tâm Y tế Chư Sê",
-      "accepted": false,
-      "score": 90,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "trung tam y te",
-        "chan doan"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641350",
-      "name": "Toàn bộ khối lượng thi công xây dựng công trình",
-      "investor": "Ban quản lý dịch vụ đô thị và phát triển quỹ đất phường Hoài Nhơn",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1210,
-  "afterCount": 1210,
+  "beforeCount": 1211,
+  "afterCount": 1211,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
