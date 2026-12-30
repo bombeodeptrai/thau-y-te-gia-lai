@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-30T05:49:46.955Z",
+  "rescuedAt": "2026-12-30T08:34:59.681Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,7 +12,7 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 75,
+      "count": 77,
       "error": ""
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "Địa danh Ayun Pa",
       "success": true,
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -78,7 +78,7 @@
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 9,
+      "count": 11,
       "error": ""
     },
     {
@@ -132,7 +132,7 @@
     {
       "name": "Địa danh Kbang",
       "success": true,
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -150,7 +150,7 @@
     {
       "name": "Địa danh Mang Yang",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 55,
+      "count": 59,
       "error": ""
     },
     {
@@ -198,7 +198,7 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 41,
+      "count": 40,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 1,
+      "count": 4,
       "error": ""
     },
     {
@@ -281,32 +281,34 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 640,
+  "candidateCount": 647,
   "acceptedCount": 32,
-  "rejectedCount": 608,
+  "rejectedCount": 615,
   "rejectedReasons": {
-    "excluded:xay dung": 205,
-    "insufficient-medical-context": 198,
-    "excluded:tu van": 110,
+    "excluded:xay dung": 211,
+    "insufficient-medical-context": 200,
+    "excluded:tu van": 107,
     "excluded:xay lap": 28,
     "excluded:sua chua": 21,
     "excluded:cai tao": 13,
     "excluded:bao ve": 5,
     "excluded:may tinh": 4,
+    "excluded:bao hiem": 4,
     "excluded:trang phuc": 3,
     "excluded:cong nghe thong tin": 3,
-    "excluded:bao hiem": 3,
     "excluded:bao tri": 2,
     "excluded:tham dinh": 2,
-    "excluded:giam sat thi cong": 2,
     "excluded:rac thai": 2,
+    "excluded:thiet bi tuong lua": 1,
     "excluded:waste-operations": 1,
     "excluded:tham tra bao cao kinh te": 1,
+    "excluded:giam sat thi cong": 1,
     "excluded:van phong pham": 1,
     "excluded:cay xanh": 1,
     "excluded:phan bon": 1,
     "excluded:bao duong": 1,
-    "excluded:may in": 1
+    "excluded:may in": 1,
+    "excluded:suat an": 1
   },
   "acceptedDiagnostics": [
     {
@@ -779,6 +781,39 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600648521",
+      "name": "Thuê đơn vị phun thuốc phòng, trị bệnh phấn trắng khu vực Mang Yang năm 2027",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "thuoc"
+      ]
+    },
+    {
+      "notifyNo": "IB2600648099",
+      "name": "Thuê đơn vị phun thuốc phòng, trị bệnh phấn trắng khu vực Chư Sê năm 2027",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "thuoc"
+      ]
+    },
+    {
+      "notifyNo": "IB2600649806",
+      "name": "27.04.HH Cung cấp keo bọt nở, keo silicon các loại",
+      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
       "notifyNo": "IB2600650192",
       "name": "Cung cấp và lắp đặt thiết bị thuộc nhiệm vụ: Mua sắm thiết bị cho các phòng học nhà A,M và Ký túc xá 2 tầng Phân hiệu Gia Lai Trường Đại học Sư phạm Thành phố Hồ Chí Minh.",
       "investor": "Trường Đại học Sư phạm Thành phố Hồ Chí Minh",
@@ -1199,37 +1234,6 @@
       "matched": [
         "tu van"
       ]
-    },
-    {
-      "notifyNo": "IB2600641856",
-      "name": "Toàn bộ khối lượng xây dựng công trình.Dự án: Trường THPT Lê Lợi, hạng mục: Khối nhà học, hành chính quản trị 4 tầng; các hạng mục phụ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641761",
-      "name": "Toàn bộ khối lượng xây dựng công trình. Dự án: Trường THPT Số 2 Phan Bội Châu, hạng mục: Xây mới nhà học 04 tầng, 18 phòng học, 03 phòng học bộ môn; các hạng mục phụ và trang thiết bị.",
-      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641926",
-      "name": "Gói thầu số 01: Tổ chức Chương trình nghệ thuật Countdown chào đón năm mới 2027 tại Quảng trường Nguyễn Tất Thành, phường Quy Nhơn",
-      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
