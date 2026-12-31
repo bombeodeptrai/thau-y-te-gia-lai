@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-31T09:46:40.712Z",
+  "rescuedAt": "2026-12-31T11:44:21.445Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,7 +12,7 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 88,
+      "count": 89,
       "error": ""
     },
     {
@@ -78,13 +78,13 @@
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 9,
+      "count": 21,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 19,
+      "count": 20,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 56,
+      "count": 55,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 11,
+      "count": 13,
       "error": ""
     },
     {
@@ -281,14 +281,14 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 654,
-  "acceptedCount": 39,
-  "rejectedCount": 615,
+  "candidateCount": 657,
+  "acceptedCount": 25,
+  "rejectedCount": 632,
   "rejectedReasons": {
     "excluded:xay dung": 200,
-    "insufficient-medical-context": 192,
-    "excluded:tu van": 120,
-    "excluded:xay lap": 28,
+    "insufficient-medical-context": 195,
+    "excluded:tu van": 133,
+    "excluded:xay lap": 27,
     "excluded:sua chua": 24,
     "excluded:cai tao": 11,
     "excluded:bao ve": 6,
@@ -308,6 +308,8 @@
     "excluded:giam sat thi cong": 1,
     "excluded:van phong pham": 1,
     "excluded:cay xanh": 1,
+    "excluded:ve sinh cong nghiep": 1,
+    "excluded:security-camera-site": 1,
     "excluded:may chu": 1,
     "excluded:phan bon": 1,
     "excluded:bao duong": 1
@@ -685,21 +687,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600620342",
-      "name": "Mua sắm và lắp đặt Camera an ninh tại khu vực cấp cứu, các kho thuốc và quầy thuốc khoa Dược, khu vực thu chi viện phí Bệnh viện Hữu Nghị Việt Đức cơ sở Ninh Bình",
-      "investor": "Bệnh viện Hữu Nghị Việt Đức",
-      "accepted": true,
-      "score": 145,
-      "reason": "medical-investor+medical-drug-supply",
-      "matched": [
-        "benh vien",
-        "thuoc",
-        "mua",
-        "mua sam",
-        "cap cuu"
-      ]
-    },
-    {
       "notifyNo": "DC2600235851",
       "name": "Gói thầu số 1: vật tư y tế, công cụ, dụng cụ y tế",
       "investor": "Trung tâm Y tế Vân Canh",
@@ -712,195 +699,38 @@
         "trung tam y te",
         "vat tu"
       ]
-    },
-    {
-      "notifyNo": "IB2600621134",
-      "name": "Mua sắm đồ vải năm 2026 của Trung tâm Y tế Ayun Pa",
-      "investor": "Trung Tâm Y Tế Ayun Pa",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "trung tam y te",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600615954",
-      "name": "Mua sắm chiếu, nệm, đồ vải tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 195,
-      "reason": "explicit-medical-title+medical-investor+medical-context-supply",
-      "matched": [
-        "khăn trải bàn mổ",
-        "khăn gói đồ hấp",
-        "trung tam y te",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600566906",
-      "name": "Cung cấp đồ vải, quần áo người bệnh tại Trung tâm Y tế Phù Cát năm 2026",
-      "investor": "Trung tâm Y tế Phù Cát",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "trung tam y te",
-        "quan ao nguoi benh",
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600388994",
-      "name": "Mua sắm Trang phục y tế và đồ vải của Bệnh viện Sản - Nhi tỉnh Gia Lai năm 2026",
-      "investor": "BỆNH VIỆN SẢN - NHI TỈNH GIA LAI",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "benh vien",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600384423",
-      "name": "Cung ứng đồ vải chuyên môn của Bệnh viện ĐKKV Bồng Sơn",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
-      "accepted": true,
-      "score": 95,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "benh vien",
-        "da khoa",
-        "cung ung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600394945",
-      "name": "Mua sắm chiếu, nệm, đồ vải phục vụ khám chữa bệnh năm 2026 tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 155,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "đồ vải phục vụ khám chữa bệnh",
-        "trung tam y te",
-        "mua",
-        "mua sam",
-        "kham chua benh",
-        "chua benh"
-      ]
-    },
-    {
-      "notifyNo": "IB2600237961",
-      "name": "Mua sắm trang phục bảo hộ lao động cho viên chức người lao động, quần áo người bệnh, áo người nhà bệnh nhân và Drap trải giường, đồ vải phục vụ chuyên môn tại Bệnh viện Lao và Bệnh phổi Quy Nhơn năm 2026",
-      "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
-      "accepted": true,
-      "score": 115,
-      "reason": "medical-investor+medical-context-supply",
-      "matched": [
-        "benh vien",
-        "quan ao nguoi benh",
-        "mua",
-        "mua sam",
-        "benh nhan"
-      ]
-    },
-    {
-      "notifyNo": "IB2600097481",
-      "name": "May đồ vải cho các khoa, phòng để phục vụ công tác khám chữa bệnh, làm thủ thuật và phẫu thuật của Trung tâm Y tế Quy Nhơn 2026.",
-      "investor": "Trung tâm Y tế Quy Nhơn",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "phau thuat",
-        "trung tam y te",
-        "kham chua benh",
-        "chua benh"
-      ]
-    },
-    {
-      "notifyNo": "IB2600022902",
-      "name": "Mua sắm trang thiết bị đào tạo ngành Điều dưỡng, Dược và Kỹ thuật Xét nghiệm Y học năm 2025 (đợt 2)",
-      "investor": "Trường Cao đẳng Y tế Gia Lai",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+laboratory-analyzer-context",
-      "matched": [
-        "đào tạo ngành điều dưỡng",
-        "xet nghiem",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2500358338",
-      "name": "Mua sắm trang thiết bị đào tạo ngành Điều dưỡng, Dược và Kỹ thuật Xét nghiệm Y học năm 2025",
-      "investor": "Trường Cao đẳng Y tế Gia Lai",
-      "accepted": true,
-      "score": 165,
-      "reason": "explicit-medical-title+laboratory-analyzer-context",
-      "matched": [
-        "đào tạo ngành điều dưỡng",
-        "xet nghiem",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600616804",
-      "name": "Mua sắm, lắp đặt trang thiết bị",
-      "investor": "Trường Cao đẳng Y tế Gia Lai",
-      "accepted": true,
-      "score": 110,
-      "reason": "explicit-medical-title",
-      "matched": [
-        "mô phỏng nghe tim phổi",
-        "mô phỏng đỡ đẻ",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600629651",
-      "name": "Dịch vụ sửa chữa Hệ thống khí nén trung tâm và Hệ thống khí CO2 trung tâm",
-      "investor": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
-      "accepted": true,
-      "score": 115,
-      "reason": "medical-equipment-service+medical-investor",
-      "matched": [
-        "benh vien",
-        "da khoa",
-        "sua chua",
-        "khi nen trung tam",
-        "khi co2 trung tam"
-      ]
-    },
-    {
-      "notifyNo": "DC2600111801",
-      "name": "Lắp đặt, kết nối hệ thống khí oxy trung tâm phục vụ công tác khám, chữa bệnh Đơn vị điều trị dịch vụ-Bệnh viện Đa khoa Gia Lai",
-      "investor": "Bệnh viện Đa khoa Gia Lai",
-      "accepted": true,
-      "score": 135,
-      "reason": "medical-equipment-service+medical-investor",
-      "matched": [
-        "benh vien",
-        "da khoa",
-        "lap dat",
-        "khi oxy trung tam",
-        "kham chua benh",
-        "chua benh",
-        "dieu tri"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600651151",
+      "name": "In các ấn phẩm Báo Xuân Đinh Mùi 2027",
+      "investor": "Báo Nhân Dân",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600651981",
+      "name": "Triển khai lắp đặt phát sóng thiết bị reuse 4G cho các vị trí CSHT mới tại miền trung",
+      "investor": "Trung tâm Mạng lưới MobiFone - Chi nhánh Tổng công ty Viễn thông MobiFone",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "IB2600650097",
+      "name": "Gói thầu XL9: Thi công xây dựng hạng mục công trình: San nền trong khu công nghiệp (San nền giai đoạn 2)",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
     {
       "notifyNo": "IB2600651081",
       "name": "Thi công xây dựng công trình",
@@ -1316,44 +1146,12 @@
         "xay dung",
         "sua chua"
       ]
-    },
-    {
-      "notifyNo": "IB2600644370",
-      "name": "Gói thầu số 03: Mua sắm thiết bị giáo dục các trường mầm non, tiểu học, trung học năm 2026",
-      "investor": "Ban Quản lý dự án và dịch vụ công ích phường An Bình",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600644143",
-      "name": "Thi công xây dựng công trình và hệ thống điện chiếu sáng (GĐ 02)",
-      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600644013",
-      "name": "Gói thầu số 01: Thay mới thiết bị tại Cụm thông tin cơ sở Cửa khẩu quốc tế Lệ Thanh",
-      "investor": "SỞ VĂN HÓA, THỂ THAO VÀ DU LỊCH GIA LAI",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": []
     }
   ],
   "removedManualCount": 0,
-  "removedRejectedStoredCount": 0,
+  "removedRejectedStoredCount": 1,
   "beforeCount": 1219,
-  "afterCount": 1219,
+  "afterCount": 1218,
   "newCount": 0,
-  "filterStrategy": "unified-medical-scope-v28"
+  "filterStrategy": "unified-medical-scope-v29"
 }
