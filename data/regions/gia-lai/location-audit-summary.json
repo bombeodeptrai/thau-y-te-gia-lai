@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-31T16:26:39.714Z",
+  "auditedAt": "2026-12-31T21:02:41.324Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 626,
+      "count": 627,
       "error": ""
     },
     {
@@ -271,9 +271,9 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1486,
+  "candidateCount": 1487,
   "acceptedCount": 45,
-  "rejectedCount": 1441,
+  "rejectedCount": 1442,
   "rejectedReasons": {
     "excluded:xay dung": 540,
     "insufficient-medical-context": 390,
@@ -299,6 +299,7 @@
     "excluded:cay xanh": 2,
     "excluded:rac thai": 2,
     "excluded:bao duong": 2,
+    "excluded:in an": 1,
     "excluded:tham tra bao cao kinh te": 1,
     "excluded:kiem dinh": 1,
     "excluded:chat thai": 1,
@@ -930,6 +931,17 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600247679",
+      "name": "In ấn tài liệu tuyên truyền văn hóa công vụ, đạo đức công vụ năm 2026",
+      "investor": "Sở Nội vụ tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:in an",
+      "matched": [
+        "in an"
+      ]
+    },
+    {
       "notifyNo": "DC2600253750",
       "name": "In giấy khen và mua khung khen thưởng năm 2026",
       "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
@@ -1370,17 +1382,6 @@
     {
       "notifyNo": "DC2600241776",
       "name": "Cung cấp, lắp đặt thiết bị rèm cửa",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "DC2600241766",
-      "name": "Cung cấp, lắp đặt thiết bị dạy học và nhà bếp bổ sung",
       "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
       "accepted": false,
       "score": 10,
