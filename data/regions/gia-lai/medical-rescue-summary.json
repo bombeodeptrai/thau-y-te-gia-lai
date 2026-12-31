@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-31T11:02:18.637Z",
+  "rescuedAt": "2026-12-31T11:42:06.405Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 629,
+      "count": 626,
       "error": ""
     },
     {
@@ -114,7 +114,7 @@
     {
       "name": "Địa danh Đức Cơ",
       "success": true,
-      "count": 27,
+      "count": 28,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 100,
+      "count": 98,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1548,
-  "acceptedCount": 59,
-  "rejectedCount": 1489,
+  "candidateCount": 1545,
+  "acceptedCount": 58,
+  "rejectedCount": 1487,
   "rejectedReasons": {
-    "excluded:xay dung": 560,
-    "insufficient-medical-context": 413,
-    "excluded:tu van": 305,
+    "excluded:xay dung": 557,
+    "insufficient-medical-context": 414,
+    "excluded:tu van": 303,
     "excluded:sua chua": 56,
     "excluded:xay lap": 51,
     "excluded:cai tao": 26,
@@ -298,13 +298,13 @@
     "excluded:trang phuc": 5,
     "excluded:van phong pham": 4,
     "excluded:phan bon": 3,
+    "excluded:ve sinh cong nghiep": 3,
     "excluded:suat an": 3,
     "excluded:may in": 3,
     "excluded:thuc pham": 3,
     "excluded:tham dinh": 3,
     "excluded:giam sat thi cong": 3,
     "excluded:bao tri": 2,
-    "excluded:ve sinh cong nghiep": 2,
     "excluded:thiet bi tuong lua": 2,
     "excluded:waste-operations": 2,
     "excluded:cay xanh": 2,
@@ -314,6 +314,7 @@
     "excluded:tham tra bao cao kinh te": 1,
     "excluded:kiem dinh": 1,
     "excluded:chat thai": 1,
+    "excluded:security-camera-site": 1,
     "excluded:may chu": 1
   },
   "acceptedDiagnostics": [
@@ -955,6 +956,15 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600651151",
+      "name": "In các ấn phẩm Báo Xuân Đinh Mùi 2027",
+      "investor": "Báo Nhân Dân",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "IB2600651981",
       "name": "Triển khai lắp đặt phát sóng thiết bị reuse 4G cho các vị trí CSHT mới tại miền trung",
       "investor": "Trung tâm Mạng lưới MobiFone - Chi nhánh Tổng công ty Viễn thông MobiFone",
@@ -1389,24 +1399,12 @@
         "xay dung",
         "sua chua"
       ]
-    },
-    {
-      "notifyNo": "IB2600644370",
-      "name": "Gói thầu số 03: Mua sắm thiết bị giáo dục các trường mầm non, tiểu học, trung học năm 2026",
-      "investor": "Ban Quản lý dự án và dịch vụ công ích phường An Bình",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1219,
-  "afterCount": 1219,
+  "beforeCount": 1218,
+  "afterCount": 1218,
   "newCount": 0,
-  "filterStrategy": "unified-medical-scope-v28"
+  "filterStrategy": "unified-medical-scope-v29"
 }

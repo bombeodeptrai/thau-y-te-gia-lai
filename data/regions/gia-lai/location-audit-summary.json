@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-31T11:01:41.215Z",
+  "auditedAt": "2026-12-31T11:41:33.307Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 629,
+      "count": 626,
       "error": ""
     },
     {
@@ -104,7 +104,7 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 27,
+      "count": 28,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 100,
+      "count": 98,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1482,
-  "acceptedCount": 46,
-  "rejectedCount": 1436,
+  "candidateCount": 1478,
+  "acceptedCount": 45,
+  "rejectedCount": 1433,
   "rejectedReasons": {
-    "excluded:xay dung": 542,
+    "excluded:xay dung": 539,
     "insufficient-medical-context": 389,
-    "excluded:tu van": 304,
+    "excluded:tu van": 302,
     "excluded:sua chua": 55,
     "excluded:xay lap": 49,
     "excluded:cai tao": 26,
@@ -290,18 +290,19 @@
     "excluded:thuc pham": 3,
     "excluded:tham dinh": 3,
     "excluded:giam sat thi cong": 3,
+    "excluded:ve sinh cong nghiep": 3,
     "excluded:may in": 3,
     "excluded:phan bon": 3,
     "excluded:suat an": 3,
     "excluded:thiet bi tuong lua": 2,
     "excluded:waste-operations": 2,
-    "excluded:ve sinh cong nghiep": 2,
     "excluded:cay xanh": 2,
     "excluded:rac thai": 2,
     "excluded:bao duong": 2,
     "excluded:tham tra bao cao kinh te": 1,
     "excluded:kiem dinh": 1,
     "excluded:chat thai": 1,
+    "excluded:security-camera-site": 1,
     "excluded:may chu": 1,
     "excluded:bao tri": 1
   },
@@ -616,21 +617,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600620342",
-      "name": "Mua sắm và lắp đặt Camera an ninh tại khu vực cấp cứu, các kho thuốc và quầy thuốc khoa Dược, khu vực thu chi viện phí Bệnh viện Hữu Nghị Việt Đức cơ sở Ninh Bình",
-      "investor": "Bệnh viện Hữu Nghị Việt Đức",
-      "accepted": true,
-      "score": 145,
-      "reason": "medical-investor+medical-drug-supply",
-      "matched": [
-        "benh vien",
-        "thuoc",
-        "mua",
-        "mua sam",
-        "cap cuu"
-      ]
-    },
-    {
       "notifyNo": "DC2600183664",
       "name": "Sửa chữa, thay thế thiết bị máy xét nghiệm sinh hoá tự động Sphera năm 2026 của Trung tâm Y tế Ia Panăm 2026 của Trung tâm Y tế Ia Pa",
       "investor": "Trung tâm Y tế Ia Pa",
@@ -924,6 +910,21 @@
         "dung cu y te",
         "trung tam y te",
         "vat tu"
+      ]
+    },
+    {
+      "notifyNo": "IB2600638306",
+      "name": "Cung cấp dịch vụ sửa chữa máy siêu âm chẩn đoán màu Logiq P7",
+      "investor": "Trung tâm Y tế Vân Canh",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-equipment-service+medical-investor+laboratory-analyzer-context",
+      "matched": [
+        "may sieu am",
+        "trung tam y te",
+        "sua chua",
+        "chan doan",
+        "cung cap"
       ]
     }
   ],
@@ -1389,9 +1390,9 @@
     }
   ],
   "removedManualCount": 0,
-  "removedRejectedStoredCount": 0,
+  "removedRejectedStoredCount": 1,
   "beforeCount": 1219,
-  "afterCount": 1219,
+  "afterCount": 1218,
   "newCount": 0,
-  "filterStrategy": "unified-medical-scope-v28"
+  "filterStrategy": "unified-medical-scope-v29"
 }
