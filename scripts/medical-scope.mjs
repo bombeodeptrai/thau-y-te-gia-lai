@@ -1,4 +1,4 @@
-export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v28";
+export const MEDICAL_SCOPE_VERSION = "unified-medical-scope-v29";
 
 // The public search index omits the goods table. Keep only substantiated item
 // names keyed by the official notice; never generate a tender from this table.
@@ -226,6 +226,12 @@ export function classifyMedicalTender(item) {
   const goods = [...(publishedGoods.get(canonicalNotifyNo(item.notifyNo)) || []),
     ...(Array.isArray(item.goodsNames) ? item.goodsNames.filter(x => typeof x === "string") : [])];
   const clinicalGoods = goods.flatMap(name => matchedTerms(name, [...clinicalLinen, ...clinicalModels, "vật tư y tế", "thiết bị y tế", "hóa chất xét nghiệm"]));
+  // A drug store or emergency department after “tại” is the installation
+  // site, not an item being purchased. Keep clinical cameras and mixed lots.
+  const securityOnly = /^(?:(?:mua sam|cung cap|lap dat|va|he thong) )*(?:camera an ninh|security cameras?|cctv)$/;
+  if (securityOnly.test(title.split(/\s+(?:tai|at)\s+/)[0]) && !goods.length) {
+    return { accepted: false, category: "", score: -100, reason: "excluded:security-camera-site", matched: [] };
+  }
   explicit.push(...matchedTerms(title, [...clinicalLinen, ...clinicalModels, "đào tạo ngành điều dưỡng", "đồ vải phục vụ khám chữa bệnh"]), ...clinicalGoods);
   const medicalInvestor = matchedTerms(investor, MEDICAL_INVESTOR_TERMS);
   // Identify the clinical object directly, never via the preposition "thuộc".
