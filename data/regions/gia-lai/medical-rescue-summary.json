@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-30T22:07:15.130Z",
+  "rescuedAt": "2026-12-31T02:47:19.780Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 306,
+      "count": 312,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 629,
+      "count": 632,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 118,
+      "count": 122,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 101,
+      "count": 102,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 92,
+      "count": 91,
       "error": ""
     },
     {
@@ -234,7 +234,7 @@
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 28,
+      "count": 29,
       "error": ""
     },
     {
@@ -281,20 +281,20 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1543,
-  "acceptedCount": 57,
-  "rejectedCount": 1486,
+  "candidateCount": 1550,
+  "acceptedCount": 58,
+  "rejectedCount": 1492,
   "rejectedReasons": {
-    "excluded:xay dung": 561,
+    "excluded:xay dung": 565,
     "insufficient-medical-context": 423,
-    "excluded:tu van": 285,
+    "excluded:tu van": 287,
     "excluded:sua chua": 57,
-    "excluded:xay lap": 53,
+    "excluded:xay lap": 54,
     "excluded:cai tao": 26,
     "excluded:bao hiem": 13,
     "excluded:may tinh": 8,
-    "excluded:cong nghe thong tin": 7,
     "excluded:bao ve": 7,
+    "excluded:cong nghe thong tin": 6,
     "excluded:trang phuc": 5,
     "excluded:tham dinh": 4,
     "excluded:van phong pham": 4,
@@ -316,6 +316,30 @@
     "excluded:chat thai": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600650321",
+      "name": "Mua sắm vật tư, công cụ, dụng cụ y tế, hóa chất, vật tư dùng trong xét nghiệm, sinh phẩm chẩn đoán in vitro phục vụ công tác khám chữa bệnh của Trung tâm Y tế Quy Nhơn năm 2027-2028 (Đấu thầu lại)",
+      "investor": "Trung tâm Y tế Quy Nhơn",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "sinh pham chan doan",
+        "chan doan in vitro",
+        "dung cu y te",
+        "trung tam y te",
+        "hoa chat",
+        "sinh pham",
+        "xet nghiem",
+        "chan doan",
+        "in vitro",
+        "vat tu",
+        "mua",
+        "mua sam",
+        "kham chua benh",
+        "chua benh"
+      ]
+    },
     {
       "notifyNo": "IB2600650210",
       "name": "Mua sắm Máy lọc nước RO cho phòng xét nghiệm",
@@ -932,25 +956,76 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600613556",
-      "name": "Gói thầu số 1: Mua kim tiêm và các vật tư y tế khác",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "kim tiem",
-        "benh vien",
-        "da khoa",
-        "vat tu",
-        "mua"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "IB2600650786",
+      "name": "Xây lắp",
+      "investor": "Ban Quản lý phường An Nhơn",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay lap",
+      "matched": [
+        "xay lap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600649986",
+      "name": "Thi công xây dựng và cung cấp, lắp đặt thiết bị công trình",
+      "investor": "Ban Quản lý phường Quy Nhơn Nam",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600650467",
+      "name": "Thi công xây dựng Dự án: Đầu tư ô chôn lấp tạm tại khu vực sân ủ lên men thuộc Khu xử lý chất thải rắn Long Mỹ",
+      "investor": "Ban Quản lý dịch vụ công Quy Nhơn",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "chat thai"
+      ]
+    },
+    {
+      "notifyNo": "IB2600595413",
+      "name": "Gói thầu 26TBT-G36: Cung cấp LBS",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600594228",
+      "name": "Gói thầu 26TBT-G35: Cung cấp Recloser",
+      "investor": "TỔNG CÔNG TY ĐIỆN LỰC MIỀN TRUNG",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600649990",
+      "name": "Thi công xây lắp toàn bộ khối lượng công trình",
+      "investor": "Ban Quản lý phường Quy Nhơn Nam",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay lap",
+      "matched": [
+        "xay lap"
+      ]
+    },
     {
       "notifyNo": "IB2600650853",
       "name": "Gói thầu số 02: Mua sắm mới 01 xe ô tô 7 chỗ, 2 cầu phục vụ công tác chung của Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
@@ -1332,84 +1407,12 @@
       "matched": [
         "cung cap"
       ]
-    },
-    {
-      "notifyNo": "IB2600635384",
-      "name": "Mua vật tư khai thác vườn cây cao su năm 2027",
-      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "vat tu",
-        "mua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600638247",
-      "name": "Bảo trì, bảo dưỡng 04 thang máy hiệu Mitsubishi có tải trọng 1.600kg tại khu khám kỹ thuật nghiệp vụ 5 tầng thuộc Bệnh viện ĐKKV Bồng Sơn",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:bao tri",
-      "matched": [
-        "bao tri",
-        "bao duong",
-        "thang may"
-      ]
-    },
-    {
-      "notifyNo": "IB2600638223",
-      "name": "Gói thầu cung ứng máy thổi khí cạn, máy bơm chìm nước thải của hệ thống xử lý nước thải thuộc Bệnh viện ĐKKV Bồng Sơn",
-      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
-      "accepted": false,
-      "score": 45,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "benh vien",
-        "da khoa",
-        "cung ung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600642955",
-      "name": "Gói thầu số 01: Mua sắm, lắp đặt màn hình LED phục vụ biểu diễn tại sân khấu lớn thuộc Rạp biểu diễn Nhà hát Nghệ thuật truyền thống tỉnh",
-      "investor": "Nhà hát nghệ thuật truyền thống tỉnh",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641442",
-      "name": "Toàn bộ khối lượng thi công xây dựng công trình",
-      "investor": "Ban Quản lý phường Hoài Nhơn Tây",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641941",
-      "name": "Mua sắm trang phục y tế năm 2026 tại Trung tâm Y tế An Nhơn",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:trang phuc",
-      "matched": [
-        "trang phuc"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1214,
-  "afterCount": 1214,
+  "beforeCount": 1215,
+  "afterCount": 1215,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

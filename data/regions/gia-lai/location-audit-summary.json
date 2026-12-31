@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-30T22:06:37.267Z",
+  "auditedAt": "2026-12-31T02:46:32.626Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 629,
+      "count": 632,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 118,
+      "count": 122,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 101,
+      "count": 102,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 92,
+      "count": 91,
       "error": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "term": "An Lão",
       "success": true,
-      "count": 28,
+      "count": 29,
       "error": ""
     },
     {
@@ -271,22 +271,22 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1478,
-  "acceptedCount": 46,
-  "rejectedCount": 1432,
+  "candidateCount": 1485,
+  "acceptedCount": 47,
+  "rejectedCount": 1438,
   "rejectedReasons": {
-    "excluded:xay dung": 543,
+    "excluded:xay dung": 547,
     "insufficient-medical-context": 398,
-    "excluded:tu van": 284,
+    "excluded:tu van": 286,
     "excluded:sua chua": 56,
-    "excluded:xay lap": 51,
+    "excluded:xay lap": 52,
     "excluded:cai tao": 26,
     "excluded:bao hiem": 12,
     "excluded:may tinh": 8,
     "excluded:bao ve": 5,
-    "excluded:cong nghe thong tin": 5,
     "excluded:trang phuc": 5,
     "excluded:tham dinh": 4,
+    "excluded:cong nghe thong tin": 4,
     "excluded:van phong pham": 4,
     "excluded:giam sat thi cong": 3,
     "excluded:may in": 3,
@@ -686,6 +686,30 @@
       ]
     },
     {
+      "notifyNo": "IB2600650321",
+      "name": "Mua sắm vật tư, công cụ, dụng cụ y tế, hóa chất, vật tư dùng trong xét nghiệm, sinh phẩm chẩn đoán in vitro phục vụ công tác khám chữa bệnh của Trung tâm Y tế Quy Nhơn năm 2027-2028 (Đấu thầu lại)",
+      "investor": "Trung tâm Y tế Quy Nhơn",
+      "accepted": true,
+      "score": 280,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "sinh pham chan doan",
+        "chan doan in vitro",
+        "dung cu y te",
+        "trung tam y te",
+        "hoa chat",
+        "sinh pham",
+        "xet nghiem",
+        "chan doan",
+        "in vitro",
+        "vat tu",
+        "mua",
+        "mua sam",
+        "kham chua benh",
+        "chua benh"
+      ]
+    },
+    {
       "notifyNo": "IB2600647522",
       "name": "Gói thầu số 2: Mua sắm hóa chất y tế, sinh phẩm chẩn đoán in vitro năm 2027-2028 (24 tháng)",
       "investor": "Bệnh viện Lao và Bệnh phổi Quy Nhơn",
@@ -900,23 +924,68 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "DC2600235851",
-      "name": "Gói thầu số 1: vật tư y tế, công cụ, dụng cụ y tế",
-      "investor": "Trung tâm Y tế Vân Canh",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "dung cu y te",
-        "trung tam y te",
-        "vat tu"
-      ]
     }
   ],
   "rejectedDiagnostics": [
+    {
+      "notifyNo": "DC2600241201",
+      "name": "Tư vấn khảo sát, lập thiết kế bản vẽ thi công, dự toán và cắm cọc GPMB",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600252306",
+      "name": "Tư vấn giám sát công tác khảo sát",
+      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600250912",
+      "name": "Dịch vụ đo mưa tự động theo hình thức thuê bao phục vụ công tác phòng, chống thiên tai năm 2027",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN KHAI THÁC CÔNG TRÌNH THỦY LỢI GIA LAI",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua"
+      ]
+    },
+    {
+      "notifyNo": "DC2600249727",
+      "name": "Tư vấn lập E-HSMT và đánh giá E-HSDT. Dự án: Trường Phổ thông dân tộc nội trú THCS và THPT An Lão; Hạng mục: Xây dựng mới nhà ở học sinh nội trú 03 tầng, 27 phòng, các hạng mục phụ và trang thiết bị",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "lap e hsmt",
+        "danh gia e hsdt"
+      ]
+    },
+    {
+      "notifyNo": "DC2600245541",
+      "name": "Mua sắm và lắp đặt thiết bị camera phục vụ các kỳ thi",
+      "investor": "Sở Giáo dục và Đào tạo tỉnh Gia Lai",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600650853",
       "name": "Gói thầu số 02: Mua sắm mới 01 xe ô tô 7 chỗ, 2 cầu phục vụ công tác chung của Sở Nông nghiệp và Môi trường tỉnh Gia Lai",
@@ -1317,65 +1386,12 @@
       "matched": [
         "bao ve"
       ]
-    },
-    {
-      "notifyNo": "DC2600247898",
-      "name": "Gói thầu: Thi công tuyên truyền trực quan phục vụ Hội nghị Quan chức cấp cao không chính thức (ISOM)",
-      "investor": "Trung tâm Văn hóa tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600231465",
-      "name": "Thay thế cửa đi, hệ thống đèn chiếu sáng và cải tạo lắp đặt một số vật dụng thiết bị tại phòng làm việc, nội thất phòng làm việc Lãnh đạo, phòng họp tầng 6",
-      "investor": "BẢO HIỂM XÃ HỘI TỈNH GIA LAI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cai tao",
-      "matched": [
-        "cai tao"
-      ]
-    },
-    {
-      "notifyNo": "DC2600243852",
-      "name": "Tư vấn Thẩm tra Báo cáo nghiên cứu khả thi ĐTXD",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600648033",
-      "name": "27.14.HH Cung cấp dầu máy biến áp",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "DC2600247539",
-      "name": "Tư vấn giám sát lắp đặt, cài đặt thiết bị",
-      "investor": "Chi cục Kiểm lâm Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1214,
-  "afterCount": 1214,
+  "beforeCount": 1215,
+  "afterCount": 1215,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
