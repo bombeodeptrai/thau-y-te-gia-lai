@@ -9,6 +9,14 @@ import {
 
 const hospital = "Bệnh viện Đa khoa tỉnh";
 
+test("IB2600620342: kho thuốc là địa điểm lắp camera, không phải hàng hóa", () => {
+  const item = { notifyNo: "IB2600620342", investor: hospital,
+    name: "Mua sắm và lắp đặt Camera an ninh tại khu vực cấp cứu, các kho thuốc và quầy thuốc khoa Dược, khu vực thu chi viện phí Bệnh viện Hữu Nghị Việt Đức cơ sở Ninh Bình" };
+  assert.equal(classifyMedicalTender(item).reason, "excluded:security-camera-site");
+  assert.equal(isMedicalTender({ ...item, goodsNames: ["Thiết bị y tế"] }), true);
+  assert.equal(isMedicalTender({ ...item, name: "Mua sắm camera an ninh và máy phá rung tim tại bệnh viện" }), true);
+});
+
 test("thiết bị lâm sàng không phụ thuộc vào chữ thuộc", () => {
   for (const [notifyNo,name] of [
     ["IB2500307892","Mua sắm máy phá rung tim cho Trung tâm Y tế An Nhơn"],
