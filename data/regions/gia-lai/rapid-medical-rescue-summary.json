@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-31T15:19:25.443Z",
+  "rescuedAt": "2026-12-31T18:06:08.419Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 92,
+      "count": 91,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 239,
+      "count": 240,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 13,
+      "count": 23,
       "error": ""
     },
     {
@@ -281,14 +281,14 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 671,
+  "candidateCount": 681,
   "acceptedCount": 38,
-  "rejectedCount": 633,
+  "rejectedCount": 643,
   "rejectedReasons": {
-    "excluded:xay dung": 202,
+    "excluded:xay dung": 204,
     "insufficient-medical-context": 196,
-    "excluded:tu van": 133,
-    "excluded:xay lap": 27,
+    "excluded:tu van": 141,
+    "excluded:xay lap": 26,
     "excluded:sua chua": 23,
     "excluded:cai tao": 11,
     "excluded:bao ve": 6,
@@ -301,6 +301,7 @@
     "excluded:rac thai": 2,
     "excluded:may in": 2,
     "excluded:suat an": 2,
+    "excluded:in an": 1,
     "excluded:thuc pham": 1,
     "excluded:thiet bi tuong lua": 1,
     "excluded:waste-operations": 1,
