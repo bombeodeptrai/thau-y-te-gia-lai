@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2026-12-31T02:46:32.626Z",
+  "auditedAt": "2026-12-31T06:20:09.236Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 632,
+      "count": 631,
       "error": ""
     },
     {
@@ -20,7 +20,7 @@
     {
       "term": "Pleiku",
       "success": true,
-      "count": 26,
+      "count": 24,
       "error": ""
     },
     {
@@ -74,13 +74,13 @@
     {
       "term": "Chư Pưh",
       "success": true,
-      "count": 16,
+      "count": 15,
       "error": ""
     },
     {
       "term": "Đak Đoa",
       "success": true,
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
     {
       "term": "Đak Pơ",
       "success": true,
-      "count": 12,
+      "count": 11,
       "error": ""
     },
     {
@@ -110,7 +110,7 @@
     {
       "term": "Ia Grai",
       "success": true,
-      "count": 10,
+      "count": 5,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 122,
+      "count": 118,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 125,
+      "count": 124,
       "error": ""
     },
     {
@@ -200,7 +200,7 @@
     {
       "term": "Phù Mỹ",
       "success": true,
-      "count": 91,
+      "count": 89,
       "error": ""
     },
     {
@@ -271,23 +271,23 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1485,
+  "candidateCount": 1470,
   "acceptedCount": 47,
-  "rejectedCount": 1438,
+  "rejectedCount": 1423,
   "rejectedReasons": {
-    "excluded:xay dung": 547,
-    "insufficient-medical-context": 398,
-    "excluded:tu van": 286,
+    "excluded:xay dung": 545,
+    "insufficient-medical-context": 389,
+    "excluded:tu van": 285,
     "excluded:sua chua": 56,
-    "excluded:xay lap": 52,
+    "excluded:xay lap": 51,
     "excluded:cai tao": 26,
-    "excluded:bao hiem": 12,
+    "excluded:bao hiem": 11,
     "excluded:may tinh": 8,
     "excluded:bao ve": 5,
     "excluded:trang phuc": 5,
-    "excluded:tham dinh": 4,
     "excluded:cong nghe thong tin": 4,
     "excluded:van phong pham": 4,
+    "excluded:tham dinh": 3,
     "excluded:giam sat thi cong": 3,
     "excluded:may in": 3,
     "excluded:phan bon": 3,
@@ -928,6 +928,64 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600252958",
+      "name": "Tư vấn thẩm tra thiết kế bản vẽ thi công và dự toán công trình: Trường Tiểu học số 2 Phù Mỹ, Hạng mục: Xây dựng mới Nhà bộ môn 02 tầng 08 phòng",
+      "investor": "Ủy ban nhân dân xã Phù Mỹ, tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600246544",
+      "name": "Mua thiết bị phòng cháy, chữa cháy cho Đội dân phòng PCCC trên địa bàn xã năm 2026",
+      "investor": "CÔNG AN XÃ PHÚ TÚC, TỈNH GIA LAI",
+      "accepted": false,
+      "score": 10,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "mua"
+      ]
+    },
+    {
+      "notifyNo": "DC2600241233",
+      "name": "Tư vấn thẩm tra thiết kế bản vẽ thi công, dự toán và thẩm tra ATGT giai đoạn thiết kế bản vẽ thi công",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
+      "notifyNo": "DC2600240818",
+      "name": "Tư vấn kiểm định chất lượng công trình xây dựng",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "tu van",
+        "kiem dinh"
+      ]
+    },
+    {
+      "notifyNo": "DC2600237546",
+      "name": "Tư vấn giám sát khảo sát bước lập thiết kế bản vẽ thi công",
+      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:tu van",
+      "matched": [
+        "tu van"
+      ]
+    },
+    {
       "notifyNo": "DC2600241201",
       "name": "Tư vấn khảo sát, lập thiết kế bản vẽ thi công, dự toán và cắm cọc GPMB",
       "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
@@ -1335,63 +1393,12 @@
       "matched": [
         "so y te"
       ]
-    },
-    {
-      "notifyNo": "DC2600241941",
-      "name": "Dịch vụ xuất bản, in và phát hành ấn phẩm “Kết quả Tổng điều tra nông thôn, nông nghiệp năm 2025 tỉnh Gia Lai”",
-      "investor": "Thống kê tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "DC2600241968",
-      "name": "Dịch vụ xuất bản, in và phát hành ấn phẩm “Kết quả Tổng điều tra kinh tế năm 2026 tỉnh Gia Lai”",
-      "investor": "Thống kê tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": []
-    },
-    {
-      "notifyNo": "IB2600649846",
-      "name": "10102640_CĐTRG_VTNet_TV2026: Khảo sát, thiết kế bản vẽ thi công và lập dự toán công trình: cải tạo nâng cấp hệ thống điện lưới cho trạm BTS năm 2026 tại tỉnh Gia Lai",
-      "investor": "TỔNG CÔNG TY MẠNG LƯỚI VIETTEL - CHI NHÁNH TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:cai tao",
-      "matched": [
-        "cai tao"
-      ]
-    },
-    {
-      "notifyNo": "IB2600648445",
-      "name": "Mua Báo Đại biểu Nhân dân năm 2027",
-      "investor": "Văn phòng Đoàn ĐBQH và HĐND tỉnh Gia Lai",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "mua"
-      ]
-    },
-    {
-      "notifyNo": "DC2600248418",
-      "name": "Cung cấp dịch vụ bảo vệ, vệ sinh năm 2027",
-      "investor": "Ngân hàng Phát triển Việt Nam - Chi nhánh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:bao ve",
-      "matched": [
-        "bao ve"
-      ]
     }
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1215,
-  "afterCount": 1215,
+  "beforeCount": 1217,
+  "afterCount": 1217,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }

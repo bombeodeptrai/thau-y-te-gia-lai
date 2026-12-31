@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-31T02:47:19.780Z",
+  "rescuedAt": "2026-12-31T06:20:48.836Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -18,7 +18,7 @@
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 632,
+      "count": 631,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 26,
+      "count": 24,
       "error": ""
     },
     {
@@ -84,13 +84,13 @@
     {
       "name": "Địa danh Chư Pưh",
       "success": true,
-      "count": 16,
+      "count": 15,
       "error": ""
     },
     {
       "name": "Địa danh Đak Đoa",
       "success": true,
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -102,7 +102,7 @@
     {
       "name": "Địa danh Đak Pơ",
       "success": true,
-      "count": 12,
+      "count": 11,
       "error": ""
     },
     {
@@ -120,7 +120,7 @@
     {
       "name": "Địa danh Ia Grai",
       "success": true,
-      "count": 10,
+      "count": 5,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 122,
+      "count": 118,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 125,
+      "count": 124,
       "error": ""
     },
     {
@@ -210,7 +210,7 @@
     {
       "name": "Địa danh Phù Mỹ",
       "success": true,
-      "count": 91,
+      "count": 89,
       "error": ""
     },
     {
@@ -281,27 +281,27 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1550,
-  "acceptedCount": 58,
-  "rejectedCount": 1492,
+  "candidateCount": 1536,
+  "acceptedCount": 60,
+  "rejectedCount": 1476,
   "rejectedReasons": {
-    "excluded:xay dung": 565,
-    "insufficient-medical-context": 423,
-    "excluded:tu van": 287,
+    "excluded:xay dung": 563,
+    "insufficient-medical-context": 413,
+    "excluded:tu van": 286,
     "excluded:sua chua": 57,
-    "excluded:xay lap": 54,
+    "excluded:xay lap": 53,
     "excluded:cai tao": 26,
-    "excluded:bao hiem": 13,
+    "excluded:bao hiem": 12,
     "excluded:may tinh": 8,
     "excluded:bao ve": 7,
     "excluded:cong nghe thong tin": 6,
     "excluded:trang phuc": 5,
-    "excluded:tham dinh": 4,
     "excluded:van phong pham": 4,
     "excluded:bao tri": 3,
     "excluded:phan bon": 3,
     "excluded:suat an": 3,
     "excluded:may in": 3,
+    "excluded:tham dinh": 3,
     "excluded:giam sat thi cong": 3,
     "excluded:ve sinh cong nghiep": 2,
     "excluded:thiet bi tuong lua": 2,
@@ -316,6 +316,33 @@
     "excluded:chat thai": 1
   },
   "acceptedDiagnostics": [
+    {
+      "notifyNo": "IB2600651342",
+      "name": "Lựa chọn đơn vị cung cấp dịch vụ tổ chức các khóa đào tạo Bồi dưỡng về Y học gia đình cho nhân viên y tế làm việc tại các TYT xã/phường trọng điểm thuộc 06 tỉnh, thành phố của Chương trình",
+      "investor": "Ban quản lý chương trình đầu tư phát triển mạng lưới y tế cơ sở vùng khó khăn",
+      "accepted": true,
+      "score": 100,
+      "reason": "explicit-medical-title",
+      "matched": [
+        "y hoc gia dinh",
+        "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600649465",
+      "name": "Mua sắm Que thử ma túy tổng hợp 5 loại",
+      "investor": "Bệnh Viện Đa Khoa Khu Vực Bồng Sơn",
+      "accepted": true,
+      "score": 135,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "que thu ma tuy",
+        "benh vien",
+        "da khoa",
+        "mua",
+        "mua sam"
+      ]
+    },
     {
       "notifyNo": "IB2600650321",
       "name": "Mua sắm vật tư, công cụ, dụng cụ y tế, hóa chất, vật tư dùng trong xét nghiệm, sinh phẩm chẩn đoán in vitro phục vụ công tác khám chữa bệnh của Trung tâm Y tế Quy Nhơn năm 2027-2028 (Đấu thầu lại)",
@@ -926,36 +953,6 @@
         "mua",
         "mua sam"
       ]
-    },
-    {
-      "notifyNo": "IB2600627092",
-      "name": "Mua hơi Oxy y tế lớn và hơi CO2 y tế phục vụ khám chữa bệnh giai đoạn năm 2027-2029",
-      "investor": "Bệnh viện Quân y 211",
-      "accepted": true,
-      "score": 155,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "oxy y te",
-        "benh vien",
-        "mua",
-        "kham chua benh",
-        "chua benh"
-      ]
-    },
-    {
-      "notifyNo": "IB2600619666",
-      "name": "Mua sắm Vật tư y tế năm 2026-2027 để phục vụ công tác chuyên môn của Trung Tâm Y Tế Phú Thiện",
-      "investor": "TRUNG TÂM Y TẾ PHÚ THIỆN",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "trung tam y te",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
     }
   ],
   "rejectedDiagnostics": [
@@ -1411,8 +1408,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1215,
-  "afterCount": 1215,
+  "beforeCount": 1217,
+  "afterCount": 1217,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v28"
 }
