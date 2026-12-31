@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2026-12-31T11:42:06.405Z",
+  "rescuedAt": "2026-12-31T16:17:24.199Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,7 +12,7 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 312,
+      "count": 311,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 23,
+      "count": 22,
       "error": ""
     },
     {
@@ -102,7 +102,7 @@
     {
       "name": "Địa danh Đak Pơ",
       "success": true,
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
@@ -138,7 +138,7 @@
     {
       "name": "Địa danh Kông Chro",
       "success": true,
-      "count": 24,
+      "count": 25,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 98,
+      "count": 97,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 27,
+      "count": 37,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1545,
-  "acceptedCount": 58,
-  "rejectedCount": 1487,
+  "candidateCount": 1552,
+  "acceptedCount": 57,
+  "rejectedCount": 1495,
   "rejectedReasons": {
-    "excluded:xay dung": 557,
-    "insufficient-medical-context": 414,
-    "excluded:tu van": 303,
+    "excluded:xay dung": 558,
+    "insufficient-medical-context": 415,
+    "excluded:tu van": 310,
     "excluded:sua chua": 56,
     "excluded:xay lap": 51,
     "excluded:cai tao": 26,
@@ -295,7 +295,7 @@
     "excluded:may tinh": 8,
     "excluded:bao ve": 8,
     "excluded:cong nghe thong tin": 6,
-    "excluded:trang phuc": 5,
+    "excluded:trang phuc": 4,
     "excluded:van phong pham": 4,
     "excluded:phan bon": 3,
     "excluded:ve sinh cong nghiep": 3,
@@ -956,6 +956,41 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600644268",
+      "name": "Thuê phần mềm quản lý bệnh viện, phần mềm quản lý bệnh án điện tử, phần mềm quản lý chẩn đoán hình ảnh cho Trung tâm Y tế Kông Chro",
+      "investor": "Trung tâm y tế Kông Chro",
+      "accepted": false,
+      "score": 90,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "trung tam y te",
+        "chan doan"
+      ]
+    },
+    {
+      "notifyNo": "IB2600614719",
+      "name": "Gói thầu số 3: Thi công xây dựng",
+      "investor": "Khu Quản lý đường bộ III",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung"
+      ]
+    },
+    {
+      "notifyNo": "IB2600616214",
+      "name": "Gói thầu số 3: Thi công xây dựng Dự án: Sửa chữa mặt đường các đoạn Km1568+800 - Km1569+300; Km1569+900 - Km1571+00, Km1574+00 - Km1574+800, Km1587 - Km1588; Sửa chữa các cầu: cầu Dốc Đoạn Km1596+450, Cầu Ia Tô Ven 2 Km1569+584 đường Hồ Chí Minh; cầu Ia Thông Km13+709 (Tuyến tránh Pleiku), tỉnh Gia Lai",
+      "investor": "Khu Quản lý đường bộ III",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:xay dung",
+      "matched": [
+        "xay dung",
+        "sua chua"
+      ]
+    },
+    {
       "notifyNo": "IB2600651151",
       "name": "In các ấn phẩm Báo Xuân Đinh Mùi 2027",
       "investor": "Báo Nhân Dân",
@@ -1364,40 +1399,6 @@
       "matched": [
         "may tinh",
         "may in"
-      ]
-    },
-    {
-      "notifyNo": "IB2600645676",
-      "name": "Thi công nâng cấp, sửa chữa CHXD Đak Đoa",
-      "investor": "CÔNG TY CP XĂNG DẦU DẦU KHÍ PV OIL MIỀN TRUNG",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:sua chua",
-      "matched": [
-        "sua chua"
-      ]
-    },
-    {
-      "notifyNo": "IB2600640387",
-      "name": "Tư vấn lập các tài liệu chính sách an toàn môi trường và xã hội",
-      "investor": "Ban Quản lý dự án đầu tư xây dựng các công trình nông nghiệp và phát triển nông thôn tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:tu van",
-      "matched": [
-        "tu van"
-      ]
-    },
-    {
-      "notifyNo": "IB2600645707",
-      "name": "Toàn bộ khối lượng xây dựng nền, mặt đường, công trình thoát nước hạng mục: Sửa chữa, hoàn trả các tuyến đường địa phương bị ảnh hưởng do vận chuyển vật liệu phục vụ thi công",
-      "investor": "Ban Quản lý dự án các công trình Giao thông và Dân dụng tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung",
-        "sua chua"
       ]
     }
   ],
