@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2027-01-01T01:25:28.482Z",
+  "auditedAt": "2027-01-01T06:00:42.412Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 627,
+      "count": 620,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 20,
+      "count": 19,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
     {
       "term": "Đak Pơ",
       "success": true,
-      "count": 9,
+      "count": 8,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 119,
+      "count": 116,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 97,
+      "count": 82,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 120,
+      "count": 116,
       "error": ""
     },
     {
@@ -218,7 +218,7 @@
     {
       "term": "Vĩnh Thạnh",
       "success": true,
-      "count": 37,
+      "count": 35,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1484,
-  "acceptedCount": 45,
-  "rejectedCount": 1439,
+  "candidateCount": 1451,
+  "acceptedCount": 43,
+  "rejectedCount": 1408,
   "rejectedReasons": {
-    "excluded:xay dung": 539,
-    "insufficient-medical-context": 390,
-    "excluded:tu van": 307,
+    "excluded:xay dung": 527,
+    "insufficient-medical-context": 388,
+    "excluded:tu van": 291,
     "excluded:sua chua": 55,
     "excluded:xay lap": 49,
     "excluded:cai tao": 26,
@@ -295,11 +295,11 @@
     "excluded:phan bon": 3,
     "excluded:suat an": 3,
     "excluded:thiet bi tuong lua": 2,
-    "excluded:waste-operations": 2,
     "excluded:cay xanh": 2,
     "excluded:rac thai": 2,
     "excluded:bao duong": 2,
     "excluded:in an": 1,
+    "excluded:waste-operations": 1,
     "excluded:tham tra bao cao kinh te": 1,
     "excluded:kiem dinh": 1,
     "excluded:chat thai": 1,
@@ -817,40 +817,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600625055",
-      "name": "Mua sắm hóa chất, sinh phẩm chẩn đoán in vitro",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 280,
-      "reason": "explicit-medical-title+medical-investor+laboratory-supply+laboratory-analyzer-context+medical-supply-bundle+medical-laboratory-supply-bundle",
-      "matched": [
-        "sinh pham chan doan",
-        "chan doan in vitro",
-        "trung tam y te",
-        "hoa chat",
-        "sinh pham",
-        "chan doan",
-        "in vitro",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
-      "notifyNo": "IB2600624918",
-      "name": "Mua sắm vật tư y tế, công cụ, dụng cụ",
-      "investor": "TRUNG TÂM Y TẾ AN NHƠN",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "trung tam y te",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
       "notifyNo": "IB2600650210",
       "name": "Mua sắm Máy lọc nước RO cho phòng xét nghiệm",
       "investor": "Trung tâm Y tế Phù Cát",
@@ -926,6 +892,36 @@
         "sua chua",
         "chan doan",
         "cung cap"
+      ]
+    },
+    {
+      "notifyNo": "IB2600636373",
+      "name": "Mua sắm hóa chất y tế, sinh phẩm để phục vụ công tác khám bệnh, chữa bệnh của Trung tâm Y tế Vĩnh Thạnh năm 2027 - 2028",
+      "investor": "TRUNG TÂM Y TẾ VĨNH THẠNH",
+      "accepted": true,
+      "score": 245,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "hoa chat y te",
+        "trung tam y te",
+        "hoa chat",
+        "sinh pham",
+        "mua",
+        "mua sam",
+        "kham benh",
+        "chua benh"
+      ]
+    },
+    {
+      "notifyNo": "IB2600635857",
+      "name": "Thuê dịch vụ di dời và lắp đặt thiết bị y tế tại Trung tâm Y tế Vĩnh Thạnh",
+      "investor": "TRUNG TÂM Y TẾ VĨNH THẠNH",
+      "accepted": true,
+      "score": 145,
+      "reason": "explicit-medical-title+medical-investor",
+      "matched": [
+        "thiet bi y te",
+        "trung tam y te"
       ]
     }
   ],
@@ -1393,8 +1389,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1218,
-  "afterCount": 1218,
+  "beforeCount": 1216,
+  "afterCount": 1216,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v29"
 }

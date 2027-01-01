@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2027-01-01T01:26:02.709Z",
+  "rescuedAt": "2027-01-01T06:01:21.149Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 311,
+      "count": 307,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 627,
+      "count": 620,
       "error": ""
     },
     {
@@ -72,7 +72,7 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 20,
+      "count": 19,
       "error": ""
     },
     {
@@ -102,7 +102,7 @@
     {
       "name": "Địa danh Đak Pơ",
       "success": true,
-      "count": 9,
+      "count": 8,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 119,
+      "count": 116,
       "error": ""
     },
     {
@@ -174,7 +174,7 @@
     {
       "name": "Địa danh An Nhơn",
       "success": true,
-      "count": 97,
+      "count": 82,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 120,
+      "count": 116,
       "error": ""
     },
     {
@@ -228,7 +228,7 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 37,
+      "count": 35,
       "error": ""
     },
     {
@@ -281,13 +281,13 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1550,
-  "acceptedCount": 57,
-  "rejectedCount": 1493,
+  "candidateCount": 1517,
+  "acceptedCount": 55,
+  "rejectedCount": 1462,
   "rejectedReasons": {
-    "excluded:xay dung": 557,
-    "insufficient-medical-context": 415,
-    "excluded:tu van": 308,
+    "excluded:xay dung": 545,
+    "insufficient-medical-context": 413,
+    "excluded:tu van": 292,
     "excluded:sua chua": 56,
     "excluded:xay lap": 51,
     "excluded:cai tao": 26,
@@ -306,12 +306,12 @@
     "excluded:giam sat thi cong": 3,
     "excluded:bao tri": 2,
     "excluded:thiet bi tuong lua": 2,
-    "excluded:waste-operations": 2,
     "excluded:cay xanh": 2,
     "excluded:rac thai": 2,
     "excluded:bao duong": 2,
     "excluded:cap dien": 1,
     "excluded:in an": 1,
+    "excluded:waste-operations": 1,
     "excluded:tham tra bao cao kinh te": 1,
     "excluded:kiem dinh": 1,
     "excluded:chat thai": 1,
@@ -1405,8 +1405,8 @@
   ],
   "removedManualCount": 0,
   "removedRejectedStoredCount": 0,
-  "beforeCount": 1218,
-  "afterCount": 1218,
+  "beforeCount": 1216,
+  "afterCount": 1216,
   "newCount": 0,
   "filterStrategy": "unified-medical-scope-v29"
 }
