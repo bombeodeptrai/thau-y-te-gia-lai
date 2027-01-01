@@ -1,14 +1,14 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2027-01-01T06:00:42.412Z",
+  "auditedAt": "2027-01-01T10:46:09.786Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 620,
+      "count": 610,
       "error": ""
     },
     {
@@ -32,7 +32,7 @@
     {
       "term": "An Khê",
       "success": true,
-      "count": 25,
+      "count": 23,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 19,
+      "count": 18,
       "error": ""
     },
     {
@@ -104,7 +104,7 @@
     {
       "term": "Đức Cơ",
       "success": true,
-      "count": 28,
+      "count": 26,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 116,
+      "count": 109,
       "error": ""
     },
     {
@@ -164,7 +164,7 @@
     {
       "term": "An Nhơn",
       "success": true,
-      "count": 82,
+      "count": 76,
       "error": ""
     },
     {
@@ -176,7 +176,7 @@
     {
       "term": "Hoài Nhơn",
       "success": true,
-      "count": 116,
+      "count": 113,
       "error": ""
     },
     {
@@ -271,15 +271,15 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1451,
+  "candidateCount": 1421,
   "acceptedCount": 43,
-  "rejectedCount": 1408,
+  "rejectedCount": 1378,
   "rejectedReasons": {
-    "excluded:xay dung": 527,
-    "insufficient-medical-context": 388,
-    "excluded:tu van": 291,
-    "excluded:sua chua": 55,
-    "excluded:xay lap": 49,
+    "excluded:xay dung": 519,
+    "insufficient-medical-context": 384,
+    "excluded:tu van": 277,
+    "excluded:sua chua": 52,
+    "excluded:xay lap": 48,
     "excluded:cai tao": 26,
     "excluded:bao hiem": 9,
     "excluded:may tinh": 8,
@@ -927,6 +927,33 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "DC2600250154",
+      "name": "Gói thầu số 03",
+      "investor": "Bộ Chỉ huy Quân Sự tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600250201",
+      "name": "Gói thầu số 01",
+      "investor": "Bộ Chỉ huy Quân Sự tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
+      "notifyNo": "DC2600250189",
+      "name": "Gói thầu số 02",
+      "investor": "Bộ Chỉ huy Quân Sự tỉnh Gia Lai",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": []
+    },
+    {
       "notifyNo": "DC2600247679",
       "name": "In ấn tài liệu tuyên truyền văn hóa công vụ, đạo đức công vụ năm 2026",
       "investor": "Sở Nội vụ tỉnh Gia Lai",
@@ -1351,39 +1378,6 @@
         "xay dung",
         "tu van",
         "giam sat thi cong"
-      ]
-    },
-    {
-      "notifyNo": "IB2600649806",
-      "name": "27.04.HH Cung cấp keo bọt nở, keo silicon các loại",
-      "investor": "CÔNG TY ĐIỆN LỰC GIA LAI",
-      "accepted": false,
-      "score": 0,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "DC2600241756",
-      "name": "Cung cấp, lắp đặt thiết bị phục vụ công tác quản lý, sinh hoạt và hoạt động chung",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "DC2600241776",
-      "name": "Cung cấp, lắp đặt thiết bị rèm cửa",
-      "investor": "Ban Quản lý các dự án đầu tư xây dựng tỉnh Gia Lai",
-      "accepted": false,
-      "score": 10,
-      "reason": "insufficient-medical-context",
-      "matched": [
-        "cung cap"
       ]
     }
   ],
