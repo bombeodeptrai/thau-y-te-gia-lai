@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2027-01-02T09:49:10.059Z",
+  "rescuedAt": "2027-01-02T12:33:56.625Z",
   "rescueDays": 14,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,7 +12,7 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 80,
+      "count": 81,
       "error": ""
     },
     {
@@ -281,9 +281,9 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 599,
+  "candidateCount": 600,
   "acceptedCount": 35,
-  "rejectedCount": 564,
+  "rejectedCount": 565,
   "rejectedReasons": {
     "insufficient-medical-context": 179,
     "excluded:xay dung": 167,
@@ -292,13 +292,13 @@
     "excluded:sua chua": 21,
     "excluded:cai tao": 11,
     "excluded:bao ve": 5,
+    "excluded:rac thai": 3,
     "excluded:may tinh": 3,
     "excluded:trang phuc": 3,
     "excluded:bao hiem": 3,
     "excluded:bao tri": 2,
     "excluded:tham dinh": 2,
     "excluded:cong nghe thong tin": 2,
-    "excluded:rac thai": 2,
     "excluded:may in": 2,
     "excluded:suat an": 2,
     "excluded:in an": 1,
@@ -841,6 +841,18 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600651337",
+      "name": "Thu gom rác thải, chất thải tại mặt nước tại cảng cá",
+      "investor": "BAN QUẢN LÝ CẢNG CÁ TAM QUAN",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:rac thai",
+      "matched": [
+        "rac thai",
+        "chat thai"
+      ]
+    },
+    {
       "notifyNo": "IB2600651888",
       "name": "Mua thuốc phòng, trị bệnh phấn trắng trên vườn cây kinh doanh năm 2027",
       "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
@@ -1273,17 +1285,6 @@
       "reason": "insufficient-medical-context",
       "matched": [
         "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641422",
-      "name": "Toàn bộ khối lượng xây dựng, thiết bị và nhà tạm để ở điều hành thi công",
-      "investor": "Ban Quản Lý xã Bình Phú",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
       ]
     }
   ],
