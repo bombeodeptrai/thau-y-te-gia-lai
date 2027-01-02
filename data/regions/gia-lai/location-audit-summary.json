@@ -1,20 +1,20 @@
 {
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
-  "auditedAt": "2027-01-02T03:00:50.277Z",
+  "auditedAt": "2027-01-02T06:11:22.008Z",
   "auditDays": 30,
   "pageSize": 10,
   "termResults": [
     {
       "term": "Gia Lai",
       "success": true,
-      "count": 604,
+      "count": 602,
       "error": ""
     },
     {
       "term": "Bình Định",
       "success": true,
-      "count": 29,
+      "count": 28,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
     {
       "term": "Chư Prông",
       "success": true,
-      "count": 18,
+      "count": 16,
       "error": ""
     },
     {
@@ -92,7 +92,7 @@
     {
       "term": "Đak Pơ",
       "success": true,
-      "count": 8,
+      "count": 7,
       "error": ""
     },
     {
@@ -146,13 +146,13 @@
     {
       "term": "Phú Thiện",
       "success": true,
-      "count": 11,
+      "count": 10,
       "error": ""
     },
     {
       "term": "Quy Nhơn",
       "success": true,
-      "count": 109,
+      "count": 111,
       "error": ""
     },
     {
@@ -206,7 +206,7 @@
     {
       "term": "Tây Sơn",
       "success": true,
-      "count": 74,
+      "count": 73,
       "error": ""
     },
     {
@@ -260,7 +260,7 @@
     {
       "term": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai",
       "success": true,
-      "count": 18,
+      "count": 16,
       "error": ""
     },
     {
@@ -271,13 +271,13 @@
     }
   ],
   "successfulTermCount": 44,
-  "candidateCount": 1414,
-  "acceptedCount": 43,
-  "rejectedCount": 1371,
+  "candidateCount": 1408,
+  "acceptedCount": 42,
+  "rejectedCount": 1366,
   "rejectedReasons": {
-    "excluded:xay dung": 517,
-    "insufficient-medical-context": 381,
-    "excluded:tu van": 276,
+    "excluded:xay dung": 514,
+    "insufficient-medical-context": 380,
+    "excluded:tu van": 275,
     "excluded:sua chua": 52,
     "excluded:xay lap": 48,
     "excluded:cai tao": 26,
@@ -678,21 +678,6 @@
       ]
     },
     {
-      "notifyNo": "IB2600619666",
-      "name": "Mua sắm Vật tư y tế năm 2026-2027 để phục vụ công tác chuyên môn của Trung Tâm Y Tế Phú Thiện",
-      "investor": "TRUNG TÂM Y TẾ PHÚ THIỆN",
-      "accepted": true,
-      "score": 145,
-      "reason": "explicit-medical-title+medical-investor",
-      "matched": [
-        "vat tu y te",
-        "trung tam y te",
-        "vat tu",
-        "mua",
-        "mua sam"
-      ]
-    },
-    {
       "notifyNo": "IB2600650321",
       "name": "Mua sắm vật tư, công cụ, dụng cụ y tế, hóa chất, vật tư dùng trong xét nghiệm, sinh phẩm chẩn đoán in vitro phục vụ công tác khám chữa bệnh của Trung tâm Y tế Quy Nhơn năm 2027-2028 (Đấu thầu lại)",
       "investor": "Trung tâm Y tế Quy Nhơn",
@@ -922,6 +907,24 @@
       "matched": [
         "thiet bi y te",
         "trung tam y te"
+      ]
+    },
+    {
+      "notifyNo": "IB2600633984",
+      "name": "Mua sắm hóa chất y tế, sinh phẩm để phục vụ công tác khám bệnh, chữa bệnh của Trung tâm Y tế Vĩnh Thạnh năm 2027 - 2028",
+      "investor": "TRUNG TÂM Y TẾ VĨNH THẠNH",
+      "accepted": true,
+      "score": 245,
+      "reason": "explicit-medical-title+medical-investor+laboratory-supply+medical-supply-bundle+medical-laboratory-supply-bundle",
+      "matched": [
+        "hoa chat y te",
+        "trung tam y te",
+        "hoa chat",
+        "sinh pham",
+        "mua",
+        "mua sam",
+        "kham benh",
+        "chua benh"
       ]
     }
   ],
