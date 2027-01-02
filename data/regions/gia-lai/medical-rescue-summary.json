@@ -2,7 +2,7 @@
   "schemaVersion": 5,
   "regionSlug": "gia-lai",
   "region": "Gia Lai",
-  "rescuedAt": "2027-01-02T06:11:53.788Z",
+  "rescuedAt": "2027-01-02T10:46:18.104Z",
   "rescueDays": 30,
   "pageSize": 10,
   "maxAttempts": 3,
@@ -12,13 +12,13 @@
     {
       "name": "Mã tỉnh 52,64",
       "success": true,
-      "count": 295,
+      "count": 292,
       "error": ""
     },
     {
       "name": "Địa danh Gia Lai",
       "success": true,
-      "count": 602,
+      "count": 592,
       "error": ""
     },
     {
@@ -30,7 +30,7 @@
     {
       "name": "Địa danh Pleiku",
       "success": true,
-      "count": 22,
+      "count": 21,
       "error": ""
     },
     {
@@ -72,13 +72,13 @@
     {
       "name": "Địa danh Chư Prông",
       "success": true,
-      "count": 16,
+      "count": 15,
       "error": ""
     },
     {
       "name": "Địa danh Chư Sê",
       "success": true,
-      "count": 18,
+      "count": 19,
       "error": ""
     },
     {
@@ -162,7 +162,7 @@
     {
       "name": "Địa danh Quy Nhơn",
       "success": true,
-      "count": 111,
+      "count": 109,
       "error": ""
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Địa danh Hoài Nhơn",
       "success": true,
-      "count": 112,
+      "count": 106,
       "error": ""
     },
     {
@@ -198,13 +198,13 @@
     {
       "name": "Địa danh Tuy Phước",
       "success": true,
-      "count": 36,
+      "count": 35,
       "error": ""
     },
     {
       "name": "Địa danh Phù Cát",
       "success": true,
-      "count": 45,
+      "count": 44,
       "error": ""
     },
     {
@@ -216,7 +216,7 @@
     {
       "name": "Địa danh Tây Sơn",
       "success": true,
-      "count": 73,
+      "count": 71,
       "error": ""
     },
     {
@@ -228,13 +228,13 @@
     {
       "name": "Địa danh Vĩnh Thạnh",
       "success": true,
-      "count": 35,
+      "count": 34,
       "error": ""
     },
     {
       "name": "Địa danh An Lão",
       "success": true,
-      "count": 29,
+      "count": 28,
       "error": ""
     },
     {
@@ -281,22 +281,23 @@
     }
   ],
   "successfulStrategyCount": 45,
-  "candidateCount": 1469,
+  "candidateCount": 1443,
   "acceptedCount": 52,
-  "rejectedCount": 1417,
+  "rejectedCount": 1391,
   "rejectedReasons": {
-    "excluded:xay dung": 531,
-    "insufficient-medical-context": 405,
-    "excluded:tu van": 276,
-    "excluded:sua chua": 53,
-    "excluded:xay lap": 50,
+    "excluded:xay dung": 523,
+    "insufficient-medical-context": 400,
+    "excluded:tu van": 270,
+    "excluded:sua chua": 50,
+    "excluded:xay lap": 49,
     "excluded:cai tao": 26,
     "excluded:bao hiem": 10,
     "excluded:may tinh": 8,
     "excluded:bao ve": 7,
-    "excluded:cong nghe thong tin": 5,
     "excluded:trang phuc": 4,
+    "excluded:cong nghe thong tin": 4,
     "excluded:van phong pham": 4,
+    "excluded:rac thai": 3,
     "excluded:phan bon": 3,
     "excluded:ve sinh cong nghiep": 3,
     "excluded:suat an": 3,
@@ -306,17 +307,15 @@
     "excluded:bao tri": 2,
     "excluded:thiet bi tuong lua": 2,
     "excluded:tham dinh": 2,
-    "excluded:cay xanh": 2,
-    "excluded:rac thai": 2,
-    "excluded:bao duong": 2,
     "excluded:cap dien": 1,
     "excluded:in an": 1,
     "excluded:waste-operations": 1,
     "excluded:tham tra bao cao kinh te": 1,
-    "excluded:kiem dinh": 1,
+    "excluded:cay xanh": 1,
     "excluded:chat thai": 1,
     "excluded:security-camera-site": 1,
-    "excluded:may chu": 1
+    "excluded:may chu": 1,
+    "excluded:bao duong": 1
   },
   "acceptedDiagnostics": [
     {
@@ -957,6 +956,30 @@
   ],
   "rejectedDiagnostics": [
     {
+      "notifyNo": "IB2600651337",
+      "name": "Thu gom rác thải, chất thải tại mặt nước tại cảng cá",
+      "investor": "BAN QUẢN LÝ CẢNG CÁ TAM QUAN",
+      "accepted": false,
+      "score": -100,
+      "reason": "excluded:rac thai",
+      "matched": [
+        "rac thai",
+        "chat thai"
+      ]
+    },
+    {
+      "notifyNo": "IB2600651888",
+      "name": "Mua thuốc phòng, trị bệnh phấn trắng trên vườn cây kinh doanh năm 2027",
+      "investor": "CÔNG TY TNHH MỘT THÀNH VIÊN CAO SU CHƯ SÊ.",
+      "accepted": false,
+      "score": 0,
+      "reason": "insufficient-medical-context",
+      "matched": [
+        "thuoc",
+        "mua"
+      ]
+    },
+    {
       "notifyNo": "IB2600648865",
       "name": "Gói thầu số 05: Thi công xây dựng toàn bộ khối lượng công trình (kể cả cung cấp và lắp đặt thiết bị PCCC)",
       "investor": "Ban Quản lý phường Quy Nhơn Nam",
@@ -1377,28 +1400,6 @@
       "reason": "insufficient-medical-context",
       "matched": [
         "cung cap"
-      ]
-    },
-    {
-      "notifyNo": "IB2600641422",
-      "name": "Toàn bộ khối lượng xây dựng, thiết bị và nhà tạm để ở điều hành thi công",
-      "investor": "Ban Quản Lý xã Bình Phú",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:xay dung",
-      "matched": [
-        "xay dung"
-      ]
-    },
-    {
-      "notifyNo": "IB2600646962",
-      "name": "Mua sắm máy tính phục vụ triển khai Phần mềm Quản lý văn bản và điều hành, thực hiện nhiệm vụ chuyển đổi số của Công an tỉnh Gia Lai",
-      "investor": "Công an tỉnh Gia Lai",
-      "accepted": false,
-      "score": -100,
-      "reason": "excluded:may tinh",
-      "matched": [
-        "may tinh"
       ]
     }
   ],
